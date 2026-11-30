@@ -2,7 +2,7 @@ export function BrandLogo({ size = "md" }: { size?: "sm" | "md" }) {
   const box = size === "sm" ? "h-8 w-8 rounded-xl" : "h-10 w-10 rounded-2xl";
   return (
     <span
-      className={`inline-flex shrink-0 items-center justify-center bg-gradient-to-br from-[var(--accent)] to-[var(--m3-tertiary)] text-white shadow-sm transition-transform duration-200 group-hover:scale-105 ${box}`}
+      className={`inline-flex shrink-0 items-center justify-center bg-[var(--accent)] text-white shadow-xs transition-transform duration-200 group-hover:scale-105 ${box}`}
       aria-hidden="true"
     >
       <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">

@@ -20,13 +20,7 @@ export default async function HomePage() {
 
   return (
     <div className="space-y-8 sm:space-y-10 animate-m3-up">
-      <section
-        className="relative overflow-hidden rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-6 sm:p-9 shadow-sm"
-        style={{
-          backgroundImage:
-            "radial-gradient(circle at 92% 14%, color-mix(in srgb, var(--accent) 16%, transparent) 0%, transparent 55%), radial-gradient(circle at 12% 88%, color-mix(in srgb, var(--m3-tertiary) 12%, transparent) 0%, transparent 50%)",
-        }}
-      >
+      <section className="relative overflow-hidden rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-6 sm:p-9 shadow-xs">
         <div className="max-w-2xl">
           <span className="inline-flex items-center rounded-full bg-[var(--accent-soft)] px-3.5 py-1 text-xs font-bold text-[var(--accent)]">
             Шкільна бібліотека 1–11 класів
