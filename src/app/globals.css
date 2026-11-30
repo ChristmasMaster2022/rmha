@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #faf9f5;
+  --surface: #ffffff;
+  --surface-muted: #f2f0ea;
+  --text: #18181b;
+  --text-muted: #52525b;
+  --border: #e5e3dc;
+  --accent: #1e40af;
+  --accent-hover: #1e3a8a;
+  --accent-soft: #eff4ff;
+  --badge-textbook-bg: #eff4ff;
+  --badge-textbook-fg: #1e40af;
+  --badge-workbook-bg: #fef3c7;
+  --badge-workbook-fg: #92400e;
+  --badge-gdz-bg: #ecfdf5;
+  --badge-gdz-fg: #166534;
+}
+
+.dark {
+  --bg: #0f1115;
+  --surface: #161920;
+  --surface-muted: #1e222b;
+  --text: #f4f4f5;
+  --text-muted: #a1a1aa;
+  --border: #272b36;
+  --accent: #60a5fa;
+  --accent-hover: #93c5fd;
+  --accent-soft: #172554;
+  --badge-textbook-bg: #172554;
+  --badge-textbook-fg: #93c5fd;
+  --badge-workbook-bg: #451a03;
+  --badge-workbook-fg: #fcd34d;
+  --badge-gdz-bg: #052e16;
+  --badge-gdz-fg: #86efac;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-text: var(--text);
+  --color-text-muted: var(--text-muted);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --font-sans: var(--font-manrope), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+}
+
+html {
+  overflow-x: clip;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.tap-target {
+  min-width: 44px;
+  min-height: 44px;
+}
