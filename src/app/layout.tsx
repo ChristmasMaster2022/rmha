@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { JetBrains_Mono, Manrope } from "next/font/google";
+import { PwaRegister } from "@/components/pwa-register";
 import "./globals.css";
 
 const manrope = Manrope({
@@ -23,6 +24,7 @@ export const metadata: Metadata = {
   },
   description:
     "Чистий каталог шкільних підручників, робочих зошитів і готових домашніх завдань (ГДЗ) для 1–11 класів. Швидкий доступ до потрібної вправи без зайвого шуму.",
+  manifest: "/manifest.webmanifest",
 };
 
 export const viewport: Viewport = {
@@ -56,6 +58,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>
       <body className="min-h-full flex flex-col bg-[var(--bg)] text-[var(--text)]">
+        <PwaRegister />
         {children}
       </body>
     </html>

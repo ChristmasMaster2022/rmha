@@ -748,6 +748,15 @@ export async function incrementGdzTaskView(taskId: string): Promise<void> {
   }
 }
 
+export async function getBooksBySlugs(slugs: string[]): Promise<CatalogBook[]> {
+  if (slugs.length === 0) return [];
+  const allBooks = await getAllPublishedBooks();
+  const bySlug = new Map(allBooks.map((b) => [b.slug, b]));
+  return slugs
+    .map((slug) => bySlug.get(slug))
+    .filter((b): b is CatalogBook => Boolean(b));
+}
+
 export function formatFileSize(bytes: number | null): string {
   if (!bytes || bytes <= 0) return "";
   const mb = bytes / (1024 * 1024);

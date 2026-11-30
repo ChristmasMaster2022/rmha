@@ -1,6 +1,6 @@
 "use client";
 
-import { Bookmark, Home, Search } from "lucide-react";
+import { Bookmark, Home, Search, User } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
@@ -8,6 +8,7 @@ const ITEMS = [
   { href: "/", label: "Головна", icon: Home },
   { href: "/poshuk", label: "Пошук", icon: Search },
   { href: "/obrane", label: "Обране", icon: Bookmark },
+  { href: "/account", label: "Акаунт", icon: User },
 ];
 
 export function MobileBottomNav() {
@@ -18,7 +19,7 @@ export function MobileBottomNav() {
       aria-label="Мобільна навігація"
       className="fixed inset-x-0 bottom-0 z-40 border-t border-[var(--border)] bg-[var(--surface)]/95 backdrop-blur-sm md:hidden"
     >
-      <div className="mx-auto grid max-w-md grid-cols-3">
+      <div className="mx-auto grid max-w-md grid-cols-4">
         {ITEMS.map((item) => {
           const Icon = item.icon;
           const isActive =

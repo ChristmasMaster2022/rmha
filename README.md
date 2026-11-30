@@ -1,36 +1,77 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# RMHA — Ready-Made Homework Assignments
 
-## Getting Started
+Чистий mobile-first каталог шкільних підручників, робочих зошитів і готових домашніх завдань (ГДЗ) для 1–11 класів з адмін-панеллю, посторінковою читалкою PDF та профілем учня («Мої підручники»).
 
-First, run the development server:
+## Можливості
+- **Публічний сайт (mobile-first 360px+):**
+  - Навігація `клас → предмет → книга → завдання` або миттєвий нечіткий пошук (з урахуванням одруківок).
+  - Посторінкова читалка PDF (`pdfjs-dist` + HTTP `Range` або нарізані WebP-сторінки) із зумом, повноекранним режимом і запам'ятовуванням позиції.
+  - ГДЗ із сіткою вправ, швидким переходом до номера, рендером формул **KaTeX**, **pinch-zoom** на зображеннях і свайпами однією рукою.
+  - **Вкладка «Акаунт» (`/account`):** реєстрація / вхід учня та вибір своїх підручників, які закріплюються зверху на головній сторінці.
+  - Локальне «Обране» та «Нещодавно переглянуті» (`localStorage`), світла й темна теми, PWA.
+- **Адмін-панель (`/admin`, закрита від індексації `noindex`):**
+  - Захист `httpOnly`-кукою, `bcrypt`, rate-limit (5 спроб → блок 15 хв), ролі `SUPER_ADMIN` і `EDITOR`.
+  - Дашборд, таблиця книг із швидким приховуванням в 1 клік, форма книги з чанковим завантаженням PDF та нарізкою сторінок у WebP.
+  - Drag & drop менеджер ГДЗ із автовизначенням номерів із назв файлів (`345.jpg`, `3.15.png`, `345-1.jpg + 345-2.jpg`), KaTeX-редактором і масовим видаленням.
+  - Довідники предметів/авторів/видавництв, черга скарг правовласників, керування адмінами.
 
+---
+
+## 1. Запуск локально
+
+### Варіант А. Без Docker (для швидкого перегляду на 86 підручниках 8 класу)
 ```bash
+npm install
+cp .env.example .env
+# За потреби вкажіть шлях до папки з PDF у LOCAL_PDF_DIR у файлі .env
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+```
+Відкрийте `http://localhost:3000`. Без підключеної БД публічний каталог працює на реальних 86 підручниках 8 класу, а для адмінки та акаунтів учнів потрібна PostgreSQL.
+
+### Варіант Б. Повний запуск із PostgreSQL (Docker Compose)
+```bash
+cp .env.example .env
+docker compose up -d
+npx prisma db push
+npm run db:seed
+```
+Для індексів нечіткого пошуку `pg_trgm` виконайте `prisma/search-indexes.sql` у своїй БД.
+
+---
+
+## 2. Деплой на Vercel
+1. Створіть безкоштовну базу **PostgreSQL** (наприклад, **Neon** або **Supabase**) та увімкніть розширення `pg_trgm` (`CREATE EXTENSION IF NOT EXISTS pg_trgm;`).
+2. Для збереження завантажених обкладинок, PDF і зображень ГДЗ у продакшні налаштуйте **Cloudflare R2** або **AWS S3** (змінні `STORAGE_DRIVER="s3"`, `S3_BUCKET`, `S3_ENDPOINT`, `S3_ACCESS_KEY_ID`, `S3_SECRET_ACCESS_KEY`, `S3_PUBLIC_URL`).
+3. Підключіть GitHub-репозиторій у Vercel, задайте змінні середовища з `.env.example` (обов'язково змініть `AUTH_SECRET` та `ADMIN_PASSWORD`).
+4. Після першого деплою прогоніть міграцію та початковий seed:
+   ```bash
+   npx prisma db push
+   npm run db:seed
+   ```
+
+---
+
+## 3. Як створити адміністратора
+Першого `SUPER_ADMIN` створює `npm run db:seed` із змінних `ADMIN_EMAIL` та `ADMIN_PASSWORD` у `.env` (дефолт у `.env.example`: `admin@rmha.local` / `Admin12345!`).
+
+Додаткового адміністратора можна створити через CLI або в розділі `/admin/users`:
+```bash
+npm run admin:create -- --email=editor@example.com --password=StrongPassword123 --role=EDITOR
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 4. Як додати нову книгу та ГДЗ
+1. Увійдіть в `/admin/login`.
+2. Перейдіть у **Книги → Додати книгу**, заповніть назву, рік, предмет, класи й авторів та збережіть.
+3. Завантажте обкладинку (автоматично оптимізується в WebP) та PDF-файл (завантажується чанками по 2 МБ; за бажанням одразу нарізається у WebP-сторінки для швидкої читалки).
+4. Натисніть **Менеджер ГДЗ**, перетягніть папку із зображеннями розв'язків (`345.jpg`, `3.15.png`, `345-1.jpg`) або додайте текстові розв'язки з формулами KaTeX.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 5. Бекапи та тести
+- Бекап БД і локальних файлів:
+  - Linux/macOS: `./scripts/backup.sh`
+  - Windows: `./scripts/backup.ps1`
+- Запуск тестів: `npm test`
+- Перевірка коду та збірка: `npm run lint && npm run build`

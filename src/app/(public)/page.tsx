@@ -1,16 +1,35 @@
-import { ArrowRight, Flame, Sparkles } from "lucide-react";
+import { ArrowRight, BookCheck, Flame, Sparkles } from "lucide-react";
 import Link from "next/link";
 import { BookCard } from "@/components/public/book-card";
 import { RecentBooksSection } from "@/components/public/recent-books-section";
 import { SearchBar } from "@/components/public/search-bar";
 import { SubjectIcon } from "@/components/public/subject-icon";
-import { getHomeCatalogData } from "@/lib/catalog";
+import { getUserSession } from "@/lib/auth/user-session";
+import { type CatalogBook, getBooksBySlugs, getHomeCatalogData } from "@/lib/catalog";
+import { isDatabaseConfigured, prisma, withDbTimeout } from "@/lib/db";
 
 export const dynamic = "force-dynamic";
 
 export default async function HomePage() {
-  const { grades, subjects8, popularBooks, newestBooks, totalBooks, totalSubjects } =
-    await getHomeCatalogData();
+  const [{ grades, subjects8, popularBooks, newestBooks, totalBooks, totalSubjects }, userSession] =
+    await Promise.all([getHomeCatalogData(), getUserSession()]);
+
+  let myBooks: CatalogBook[] = [];
+  if (userSession && isDatabaseConfigured()) {
+    try {
+      const rows = await withDbTimeout(
+        prisma.userBook.findMany({
+          where: { userId: userSession.sub },
+          orderBy: { createdAt: "desc" },
+          select: { bookSlug: true },
+        }),
+        600
+      );
+      myBooks = await getBooksBySlugs(rows.map((r) => r.bookSlug));
+    } catch {
+      // ignore if DB unreachable
+    }
+  }
 
   return (
     <div className="space-y-8 sm:space-y-10">
@@ -62,6 +81,37 @@ export default async function HomePage() {
         </div>
       </section>
 
+      {userSession && (
+        <section>
+          <div className="mb-4 flex items-center justify-between gap-2">
+            <h2 className="inline-flex items-center gap-2 text-lg font-bold tracking-tight">
+              <BookCheck className="h-4 w-4 text-[var(--accent)]" aria-hidden="true" />
+              Мої підручники ({userSession.name})
+            </h2>
+            <Link
+              href="/account"
+              className="text-xs font-semibold text-[var(--accent)] hover:underline"
+            >
+              Налаштувати
+            </Link>
+          </div>
+          {myBooks.length > 0 ? (
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+              {myBooks.map((book) => (
+                <BookCard key={book.slug} book={book} />
+              ))}
+            </div>
+          ) : (
+            <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5 text-sm text-[var(--text-muted)]">
+              Ти ще не вибрав свої підручники.{" "}
+              <Link href="/account" className="font-semibold text-[var(--accent)] hover:underline">
+                Обрати книжки в акаунті →
+              </Link>
+            </div>
+          )}
+        </section>
+      )}
+
       <RecentBooksSection />
 
       <section>
@@ -94,7 +144,8 @@ export default async function HomePage() {
                   {subject.name}
                 </p>
                 <p className="text-[11px] text-[var(--text-muted)]">
-                  {subject.booksCount} {subject.booksCount === 1 ? "книга" : subject.booksCount < 5 ? "книги" : "книг"}
+                  {subject.booksCount}{" "}
+                  {subject.booksCount === 1 ? "книга" : subject.booksCount < 5 ? "книги" : "книг"}
                 </p>
               </div>
             </Link>

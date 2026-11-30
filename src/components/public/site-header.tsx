@@ -1,4 +1,4 @@
-import { Bookmark } from "lucide-react";
+import { Bookmark, User } from "lucide-react";
 import Link from "next/link";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { SearchBar } from "./search-bar";
@@ -39,6 +39,14 @@ export function SiteHeader() {
           >
             <Bookmark className="h-4 w-4 text-[var(--accent)]" aria-hidden="true" />
             <span>Обране</span>
+          </Link>
+          <Link
+            href="/account"
+            aria-label="Акаунт"
+            className="tap-target hidden md:inline-flex items-center gap-1.5 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-semibold text-[var(--text)] transition-colors hover:border-[var(--accent)]"
+          >
+            <User className="h-4 w-4 text-[var(--accent)]" aria-hidden="true" />
+            <span>Акаунт</span>
           </Link>
           <ThemeToggle />
         </nav>

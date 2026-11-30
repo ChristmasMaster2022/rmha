@@ -6,6 +6,7 @@ import { BookCover } from "@/components/public/book-cover";
 import { BookVisitTracker } from "@/components/public/book-visit-tracker";
 import { Breadcrumbs } from "@/components/public/breadcrumbs";
 import { FavoriteButton } from "@/components/public/favorite-button";
+import { JsonLd } from "@/components/public/json-ld";
 import { SubjectPatternBackground } from "@/components/public/subject-pattern-bg";
 import { formatFileSize, getBookDetail } from "@/lib/catalog";
 
@@ -46,8 +47,34 @@ export default async function BookDetailPage({
     book.sections.reduce((acc, sec) => acc + sec.tasks.length, 0) +
     book.unsectionedTasks.length;
 
+  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://rmha.ua").replace(/\/+$/, "");
+
   return (
     <div className="space-y-8">
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Book",
+              name: book.title,
+              author: book.authorNames.map((name) => ({ "@type": "Person", name })),
+              datePublished: String(book.year),
+              inLanguage: "uk",
+              url: `${siteUrl}${basePath}`,
+            },
+            {
+              "@type": "BreadcrumbList",
+              itemListElement: [
+                { "@type": "ListItem", position: 1, name: "Головна", item: `${siteUrl}/` },
+                { "@type": "ListItem", position: 2, name: `${primaryGrade} клас`, item: `${siteUrl}/${primaryGrade}-klas` },
+                { "@type": "ListItem", position: 3, name: book.subjectName, item: `${siteUrl}/${primaryGrade}-klas/${book.subjectSlug}` },
+                { "@type": "ListItem", position: 4, name: book.title, item: `${siteUrl}${basePath}` },
+              ],
+            },
+          ],
+        }}
+      />
       <BookVisitTracker
         book={{
           slug: book.slug,

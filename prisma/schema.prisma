@@ -228,3 +228,24 @@ model UploadSession {
 
   @@index([status, expiresAt])
 }
+
+model User {
+  id           String     @id @default(cuid())
+  email        String     @unique
+  name         String
+  passwordHash String
+  gradeNumber  Int        @default(8)
+  books        UserBook[]
+  createdAt    DateTime   @default(now())
+  updatedAt    DateTime   @updatedAt
+}
+
+model UserBook {
+  userId    String
+  bookSlug  String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+
+  @@id([userId, bookSlug])
+  @@index([userId])
+}
