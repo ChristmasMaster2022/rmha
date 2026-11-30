@@ -150,6 +150,40 @@ function main() {
     });
   }
 
+  // Дедуплікація: прибираємо точні копії (однаковий розмір у межах клас+предмет+автор) та дублюючі _partN файли
+  const dedupedBooks: typeof books = [];
+  const byGroup = new Map<string, typeof books>();
+  for (const b of books) {
+    const k = `${b.gradeNumbers[0]}|${b.subjectSlug}|${b.authorNames[0]}`;
+    const arr = byGroup.get(k) ?? [];
+    arr.push(b);
+    byGroup.set(k, arr);
+  }
+  for (const [, group] of byGroup) {
+    const hasMain = group.some((b) => !/_part\d+\.pdf$/i.test(b.fileName));
+    const seenSizes = new Set<number>();
+    // Спочатку сортуємо так, щоб основні файли з роком і без _part йшли першими
+    const sorted = [...group].sort((a, b) => {
+      const aPart = /_part\d+\.pdf$/i.test(a.fileName) ? 1 : 0;
+      const bPart = /_part\d+\.pdf$/i.test(b.fileName) ? 1 : 0;
+      if (aPart !== bPart) return aPart - bPart;
+      const aHasYearInName = /\b20\d{2}\b/.test(a.fileName) ? 0 : 1;
+      const bHasYearInName = /\b20\d{2}\b/.test(b.fileName) ? 0 : 1;
+      return aHasYearInName - bHasYearInName || b.year - a.year;
+    });
+    for (const b of sorted) {
+      if (hasMain && /_part\d+\.pdf$/i.test(b.fileName)) continue;
+      if (seenSizes.has(b.fileSizeBytes)) continue;
+      seenSizes.add(b.fileSizeBytes);
+      dedupedBooks.push(b);
+    }
+  }
+  dedupedBooks.sort((a, b) => a.gradeNumbers[0] - b.gradeNumbers[0] || a.title.localeCompare(b.title, "uk"));
+  const finalBooks = dedupedBooks.map((b, idx) => ({
+    ...b,
+    id: `book-${b.gradeNumbers[0]}-${String(idx + 1).padStart(3, "0")}`,
+  }));
+
   const subjects = Array.from(subjectsMap.values()).sort(
     (a, b) => a.sortOrder - b.sortOrder || a.name.localeCompare(b.name, "uk")
   );
@@ -163,7 +197,7 @@ function main() {
     };
   });
 
-  const authors = Array.from(new Set(books.map((b) => b.authorNames[0])))
+  const authors = Array.from(new Set(finalBooks.map((b) => b.authorNames[0])))
     .sort((a, b) => a.localeCompare(b, "uk"))
     .map((name) => ({ name, slug: slugifyUk(name) }));
 
@@ -214,11 +248,11 @@ export const REAL_SUBJECTS: RealSubject[] = ${JSON.stringify(subjects, null, 2)}
 
 export const REAL_AUTHORS: RealAuthor[] = ${JSON.stringify(authors, null, 2)};
 
-export const REAL_BOOKS_8: RealBookItem[] = ${JSON.stringify(books, null, 2)};
+export const REAL_BOOKS_8: RealBookItem[] = ${JSON.stringify(finalBooks, null, 2)};
 `;
 
   fs.writeFileSync(OUT_FILE, output, "utf8");
-  console.log(`Generated ${OUT_FILE}: ${subjects.length} subjects, ${books.length} books.`);
+  console.log(`Generated ${OUT_FILE}: ${subjects.length} subjects, ${finalBooks.length} books (deduped from ${books.length}).`);
 }
 
 main();

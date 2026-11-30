@@ -178,6 +178,9 @@ const FALLBACK_CACHE_TTL_MS = 60_000;
 let cachedFallbackBooks: CatalogBook[] | null = null;
 let fallbackCacheExpiresAt = 0;
 
+const R2_PUBLIC_URL =
+  process.env.S3_PUBLIC_URL || "https://pub-19c818fb7b514e2d8a3293912ad5e0da.r2.dev";
+
 function mapFallbackBook(
   b: (typeof REAL_BOOKS_8)[number],
   localFilesSet: Set<string> | null
@@ -186,6 +189,7 @@ function mapFallbackBook(
   const hasLocal = localFilesSet
     ? localFilesSet.has(path.basename(b.fileName))
     : Boolean(resolveLocalPdfPath(b.fileName));
+  const hasR2 = b.gradeNumbers.some((g) => g >= 5 && g <= 9);
 
   return {
     id: b.id,
@@ -198,7 +202,7 @@ function mapFallbackBook(
     description: b.description,
     coverUrl: null,
     coverThumbUrl: null,
-    pdfUrl: `/api/books/${b.slug}/pdf`,
+    pdfUrl: hasR2 ? `${R2_PUBLIC_URL}/books/${b.slug}.pdf` : `/api/books/${b.slug}/pdf`,
     pdfPagesCount: 0,
     pdfStatus: "NONE",
     viewsCount: b.viewsCount,
@@ -211,7 +215,7 @@ function mapFallbackBook(
     publisherName: null,
     fileName: b.fileName,
     fileSizeBytes: b.fileSizeBytes,
-    hasPdf: hasLocal || Boolean(b.fileName),
+    hasPdf: hasLocal || hasR2 || Boolean(b.fileName),
   };
 }
 
@@ -234,7 +238,7 @@ async function tryGetDbBooks(whereExtra?: Record<string, unknown>): Promise<Cata
   try {
     const count = await withDbTimeout(
       prisma.book.count({ where: { status: "PUBLISHED" } }),
-      400
+      4000
     );
     if (count === 0) return null;
 
@@ -250,7 +254,7 @@ async function tryGetDbBooks(whereExtra?: Record<string, unknown>): Promise<Cata
         },
         orderBy: [{ viewsCount: "desc" }, { createdAt: "desc" }],
       }),
-      400
+      4000
     );
 
     return rows.map((row) => {
@@ -341,7 +345,7 @@ export async function getSubjectBySlug(subjectSlug: string): Promise<CatalogSubj
       try {
         const dbSubj = await withDbTimeout(
           prisma.subject.findUnique({ where: { slug: subjectSlug } }),
-          400
+          4000
         );
         if (dbSubj) {
           return {
@@ -458,7 +462,7 @@ export async function getBookDetail(
             },
           },
         }),
-        400
+        4000
       );
       if (dbBook) {
         sections = dbBook.sections.map((s) => ({
@@ -537,7 +541,7 @@ export async function getBookReaderData(
             height: true,
           },
         }),
-        400
+        4000
       );
       pages = dbPages;
     } catch {
@@ -606,7 +610,7 @@ export async function getBookGdzTask(
             images: { orderBy: { sortOrder: "asc" } },
           },
         }),
-        400
+        4000
       );
       if (dbTask) {
         detailTask = {
@@ -752,7 +756,7 @@ export async function incrementBookView(bookSlug: string): Promise<void> {
         where: { slug: bookSlug },
         data: { viewsCount: { increment: 1 } },
       }),
-      400
+      4000
     );
   } catch {
     markDbUnavailable();
@@ -767,7 +771,7 @@ export async function incrementGdzTaskView(taskId: string): Promise<void> {
         where: { id: taskId },
         data: { viewsCount: { increment: 1 } },
       }),
-      400
+      4000
     );
   } catch {
     markDbUnavailable();

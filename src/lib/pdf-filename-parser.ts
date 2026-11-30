@@ -60,7 +60,7 @@ export function parsePdfBookFilename(fileName: string): ParsedPdfBookFilename | 
     /^(?:Завантажити|Переглянути)\s+підручник\s+(.+?)\s+(\d{1,2})\s+клас\s+([^\d]+?)\s+(\d{4})(?:\s+(.+))?\.pdf$/i
   );
 
-  if (strictMatch && !/\s+в\s+pdf\s+форматі$/i.test(strictMatch[5] ?? "")) {
+  if (strictMatch && !/(?:^|\s)в\s+pdf\s+форматі$/i.test(strictMatch[5] ?? "")) {
     const rawSubject = strictMatch[1].trim().replace(/\s+/g, " ");
     const subjectName = SUBJECT_TYPO_MAP[rawSubject] ?? rawSubject;
     const gradeNumber = Number.parseInt(strictMatch[2], 10);
