@@ -29,7 +29,9 @@ export class LocalStorageProvider implements StorageProvider {
   private readonly baseDir: string;
 
   constructor(baseDir?: string) {
-    this.baseDir = path.resolve(baseDir ?? process.env.STORAGE_LOCAL_DIR ?? "./storage");
+    this.baseDir = path.resolve(
+      /*turbopackIgnore: true*/ baseDir ?? process.env.STORAGE_LOCAL_DIR ?? "./storage"
+    );
   }
 
   private resolvePath(rawKey: string): { key: string; fullPath: string } {
