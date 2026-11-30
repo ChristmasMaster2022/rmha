@@ -22,8 +22,8 @@ const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://rmha-one.vercel.ap
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Шкільна Полиця — Підручники, робочі зошити та ГДЗ (1–11 класи)",
-    template: "%s | Шкільна Полиця",
+    default: "RMHA — Готові домашні завдання та підручники (1–11 класи)",
+    template: "%s | RMHA",
   },
   description:
     "Чистий каталог шкільних підручників, робочих зошитів і готових домашніх завдань (ГДЗ) для 1–11 класів. Швидкий доступ до потрібної вправи без зайвого шуму.",

@@ -12,10 +12,10 @@ export function SiteHeader() {
           <BrandLogo />
           <div>
             <span className="block text-base font-extrabold leading-none tracking-tight text-[var(--text)]">
-              Шкільна Полиця
+              RMHA
             </span>
             <span className="hidden sm:block text-[11px] font-medium text-[var(--text-muted)]">
-              Підручники та ГДЗ
+              Готові домашні завдання
             </span>
           </div>
         </Link>
