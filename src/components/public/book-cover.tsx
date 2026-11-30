@@ -49,6 +49,9 @@ export function BookCover({
   return (
     <div
       className={`relative overflow-hidden border border-[var(--border)] bg-[var(--surface)] shrink-0 flex flex-col justify-between select-none shadow-xs ${sizeClasses}`}
+      style={{
+        backgroundImage: `linear-gradient(155deg, ${subjectColor}16 0%, var(--surface) 52%, ${subjectColor}0d 100%)`,
+      }}
       aria-hidden="true"
     >
       {subjectSlug && size !== "sm" && (

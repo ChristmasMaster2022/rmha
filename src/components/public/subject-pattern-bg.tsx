@@ -361,35 +361,44 @@ export function SubjectPatternBackground({
   const width = patternNode.props.width;
   const height = patternNode.props.height;
 
+  const accentColor = color || "var(--accent)";
+
   return (
     <div
       aria-hidden="true"
-      className={`pointer-events-none absolute inset-0 overflow-hidden select-none ${
-        subtle
-          ? "opacity-[0.055] dark:opacity-[0.075]"
-          : "opacity-[0.07] dark:opacity-[0.09]"
-      }`}
+      className="pointer-events-none absolute inset-0 overflow-hidden select-none"
       style={{
-        color: color || "var(--accent)",
-        maskImage:
-          "radial-gradient(ellipse at top right, rgba(0,0,0,0.95) 20%, rgba(0,0,0,0.35) 75%, transparent 100%)",
-        WebkitMaskImage:
-          "radial-gradient(ellipse at top right, rgba(0,0,0,0.95) 20%, rgba(0,0,0,0.35) 75%, transparent 100%)",
+        background: `radial-gradient(circle at 86% 16%, color-mix(in srgb, ${accentColor} 16%, transparent) 0%, transparent 58%), linear-gradient(135deg, color-mix(in srgb, ${accentColor} 6%, transparent) 0%, transparent 65%)`,
       }}
     >
-      <svg className="h-full w-full" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <pattern
-            id={patternId}
-            width={width}
-            height={height}
-            patternUnits="userSpaceOnUse"
-          >
-            {patternNode.props.children}
-          </pattern>
-        </defs>
-        <rect width="100%" height="100%" fill={`url(#${patternId})`} />
-      </svg>
+      <div
+        className={`h-full w-full ${
+          subtle
+            ? "opacity-[0.13] dark:opacity-[0.17]"
+            : "opacity-[0.16] dark:opacity-[0.21]"
+        }`}
+        style={{
+          color: accentColor,
+          maskImage:
+            "radial-gradient(ellipse at top right, rgba(0,0,0,0.98) 28%, rgba(0,0,0,0.5) 78%, rgba(0,0,0,0.12) 100%)",
+          WebkitMaskImage:
+            "radial-gradient(ellipse at top right, rgba(0,0,0,0.98) 28%, rgba(0,0,0,0.5) 78%, rgba(0,0,0,0.12) 100%)",
+        }}
+      >
+        <svg className="h-full w-full" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern
+              id={patternId}
+              width={width}
+              height={height}
+              patternUnits="userSpaceOnUse"
+            >
+              {patternNode.props.children}
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill={`url(#${patternId})`} />
+        </svg>
+      </div>
     </div>
   );
 }
