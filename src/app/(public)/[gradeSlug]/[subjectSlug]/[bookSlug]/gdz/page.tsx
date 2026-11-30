@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/public/breadcrumbs";
+import { GdzGrid } from "@/components/public/gdz-grid";
+import { SubjectPatternBackground } from "@/components/public/subject-pattern-bg";
 import { getBookDetail } from "@/lib/catalog";
 
 export const dynamic = "force-dynamic";
@@ -15,7 +17,10 @@ export async function generateMetadata({
   const { gradeSlug, subjectSlug, bookSlug } = await params;
   const book = await getBookDetail(gradeSlug, subjectSlug, bookSlug);
   if (!book) return { title: "ГДЗ" };
-  return { title: `ГДЗ ${book.title}` };
+  return {
+    title: `ГДЗ ${book.title}`,
+    description: `Готові домашні завдання до підручника ${book.title}: швидкий перехід до потрібної вправи.`,
+  };
 }
 
 export default async function BookGdzIndexPage({
@@ -45,30 +50,39 @@ export default async function BookGdzIndexPage({
         ]}
       />
 
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <div>
-          <h1 className="text-2xl font-bold tracking-tight">ГДЗ · {book.title}</h1>
-          <p className="mt-1 text-sm text-[var(--text-muted)]">
-            {totalTasks > 0
-              ? `Доступно завдань: ${totalTasks}`
-              : "Розв'язки до цього підручника ще наповнюються"}
-          </p>
+      <div className="relative overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-6 shadow-xs">
+        <SubjectPatternBackground subjectSlug={book.subjectSlug} color={book.subjectColor} subtle />
+        <div className="relative z-10 flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h1 className="text-2xl font-bold tracking-tight">ГДЗ · {book.title}</h1>
+            <p className="mt-1 text-sm text-[var(--text-muted)]">
+              {totalTasks > 0
+                ? `Доступно розв'язків: ${totalTasks}`
+                : "Розв'язки до цієї книги ще додаються через адмін-панель"}
+            </p>
+          </div>
+          <Link
+            href={bookPath}
+            className="tap-target inline-flex items-center gap-1.5 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-4 text-xs font-semibold hover:border-[var(--accent)]"
+          >
+            <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+            На сторінку книги
+          </Link>
         </div>
-        <Link
-          href={bookPath}
-          className="tap-target inline-flex items-center gap-1.5 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-4 text-xs font-semibold hover:border-[var(--accent)]"
-        >
-          <ArrowLeft className="h-4 w-4" aria-hidden="true" />
-          На сторінку книги
-        </Link>
       </div>
 
-      {totalTasks === 0 && (
+      {totalTasks > 0 ? (
+        <GdzGrid
+          basePath={bookPath}
+          sections={book.sections}
+          unsectionedTasks={book.unsectionedTasks}
+        />
+      ) : (
         <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-8 text-center">
-          <h2 className="text-base font-bold">Для цієї книги ще немає ГДЗ</h2>
+          <h2 className="text-base font-bold">Для цієї книги ще немає завантажених ГДЗ</h2>
           <p className="mt-1 text-sm text-[var(--text-muted)]">
-            Повноцінна сітка вправ, швидкий перехід до номера, pinch-zoom та завантаження розв&apos;язків
-            через адмінку будуть додані на наступному етапі.
+            Масове завантаження зображень розв&apos;язків через адмін-панель з&apos;явиться на Етапі 4.
+            Поки що ти можеш читати сам підручник онлайн.
           </p>
           <Link
             href={`${bookPath}/chytaty`}

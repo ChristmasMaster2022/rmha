@@ -16,6 +16,7 @@ export function BookCard({ book }: { book: CatalogBook }) {
           <BookCover
             title={book.title}
             subjectName={book.subjectName}
+            subjectSlug={book.subjectSlug}
             subjectColor={book.subjectColor}
             authorNames={book.authorNames}
             gradeNumber={primaryGrade}

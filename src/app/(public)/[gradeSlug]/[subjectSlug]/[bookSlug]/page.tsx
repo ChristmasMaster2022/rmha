@@ -6,6 +6,7 @@ import { BookCover } from "@/components/public/book-cover";
 import { BookVisitTracker } from "@/components/public/book-visit-tracker";
 import { Breadcrumbs } from "@/components/public/breadcrumbs";
 import { FavoriteButton } from "@/components/public/favorite-button";
+import { SubjectPatternBackground } from "@/components/public/subject-pattern-bg";
 import { formatFileSize, getBookDetail } from "@/lib/catalog";
 
 export const dynamic = "force-dynamic";
@@ -73,12 +74,14 @@ export default async function BookDetailPage({
         ]}
       />
 
-      <section className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-8 shadow-xs">
-        <div className="flex flex-col sm:flex-row gap-6">
+      <section className="relative overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-8 shadow-xs">
+        <SubjectPatternBackground subjectSlug={book.subjectSlug} color={book.subjectColor} subtle />
+        <div className="relative z-10 flex flex-col sm:flex-row gap-6">
           <div className="mx-auto sm:mx-0">
             <BookCover
               title={book.title}
               subjectName={book.subjectName}
+              subjectSlug={book.subjectSlug}
               subjectColor={book.subjectColor}
               authorNames={book.authorNames}
               gradeNumber={primaryGrade}

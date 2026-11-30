@@ -1,7 +1,13 @@
 import fs from "node:fs";
 import path from "node:path";
 import { REAL_BOOKS_8, REAL_GRADES, REAL_SUBJECTS } from "./catalog-8-klas";
-import { isDatabaseConfigured, prisma } from "./db";
+import {
+  isDatabaseConfigured,
+  isDbTemporarilyUnavailable,
+  markDbUnavailable,
+  prisma,
+  withDbTimeout,
+} from "./db";
 import { scoreBookQuery } from "./fuzzy-search";
 
 export interface CatalogGrade {
@@ -65,6 +71,37 @@ export interface CatalogBookDetail extends CatalogBook {
   hasLocalPdf: boolean;
 }
 
+export interface CatalogBookPageItem {
+  pageNumber: number;
+  imageUrl: string;
+  thumbUrl: string | null;
+  width: number | null;
+  height: number | null;
+}
+
+export interface CatalogReaderData {
+  book: CatalogBook;
+  pages: CatalogBookPageItem[];
+  pdfApiUrl: string;
+  hasLocalPdf: boolean;
+}
+
+export interface CatalogGdzTaskDetail {
+  id: string;
+  number: string;
+  slug: string;
+  bookPage: number | null;
+  textMarkdown: string | null;
+  sectionTitle: string | null;
+  images: {
+    id: string;
+    imageUrl: string;
+    thumbUrl: string | null;
+    width: number | null;
+    height: number | null;
+  }[];
+}
+
 export interface BookListFilters {
   type?: "TEXTBOOK" | "WORKBOOK";
   year?: number;
@@ -103,9 +140,19 @@ function resolveLocalPdfPath(fileName: string | null): string | null {
 const subjectBySlug = new Map(REAL_SUBJECTS.map((s) => [s.slug, s]));
 const fallbackBookBySlug = new Map(REAL_BOOKS_8.map((b) => [b.slug, b]));
 
-function mapFallbackBook(b: (typeof REAL_BOOKS_8)[number]): CatalogBook {
+const FALLBACK_CACHE_TTL_MS = 60_000;
+let cachedFallbackBooks: CatalogBook[] | null = null;
+let fallbackCacheExpiresAt = 0;
+
+function mapFallbackBook(
+  b: (typeof REAL_BOOKS_8)[number],
+  localFilesSet: Set<string> | null
+): CatalogBook {
   const subject = subjectBySlug.get(b.subjectSlug);
-  const hasLocal = Boolean(resolveLocalPdfPath(b.fileName));
+  const hasLocal = localFilesSet
+    ? localFilesSet.has(path.basename(b.fileName))
+    : Boolean(resolveLocalPdfPath(b.fileName));
+
   return {
     id: b.id,
     slug: b.slug,
@@ -130,34 +177,41 @@ function mapFallbackBook(b: (typeof REAL_BOOKS_8)[number]): CatalogBook {
     publisherName: null,
     fileName: b.fileName,
     fileSizeBytes: b.fileSizeBytes,
-    hasPdf: hasLocal || true,
+    hasPdf: hasLocal || Boolean(b.fileName),
   };
 }
 
 function getFallbackBooks(): CatalogBook[] {
-  return REAL_BOOKS_8.map(mapFallbackBook);
-}
+  const now = Date.now();
+  if (cachedFallbackBooks && now < fallbackCacheExpiresAt) {
+    return cachedFallbackBooks;
+  }
 
-let dbUnavailableUntil = 0;
-const DB_RETRY_COOLDOWN_MS = 30_000;
+  let localFilesSet: Set<string> | null = null;
+  const dir = process.env.LOCAL_PDF_DIR;
+  if (dir && fs.existsSync(dir)) {
+    try {
+      localFilesSet = new Set(fs.readdirSync(dir));
+    } catch {
+      localFilesSet = null;
+    }
+  }
 
-function withTimeout<T>(promise: Promise<T>, ms = 1200): Promise<T> {
-  return Promise.race([
-    promise,
-    new Promise<never>((_, reject) =>
-      setTimeout(() => reject(new Error("DB_TIMEOUT")), ms)
-    ),
-  ]);
+  cachedFallbackBooks = REAL_BOOKS_8.map((b) => mapFallbackBook(b, localFilesSet));
+  fallbackCacheExpiresAt = now + FALLBACK_CACHE_TTL_MS;
+  return cachedFallbackBooks;
 }
 
 async function tryGetDbBooks(whereExtra?: Record<string, unknown>): Promise<CatalogBook[] | null> {
-  if (!isDatabaseConfigured()) return null;
-  if (Date.now() < dbUnavailableUntil) return null;
+  if (!isDatabaseConfigured() || isDbTemporarilyUnavailable()) return null;
   try {
-    const count = await withTimeout(prisma.book.count({ where: { status: "PUBLISHED" } }));
+    const count = await withDbTimeout(
+      prisma.book.count({ where: { status: "PUBLISHED" } }),
+      400
+    );
     if (count === 0) return null;
 
-    const rows = await withTimeout(
+    const rows = await withDbTimeout(
       prisma.book.findMany({
         where: { status: "PUBLISHED", ...whereExtra },
         include: {
@@ -168,7 +222,8 @@ async function tryGetDbBooks(whereExtra?: Record<string, unknown>): Promise<Cata
           _count: { select: { tasks: true } },
         },
         orderBy: [{ viewsCount: "desc" }, { createdAt: "desc" }],
-      })
+      }),
+      400
     );
 
     return rows.map((row) => {
@@ -201,7 +256,7 @@ async function tryGetDbBooks(whereExtra?: Record<string, unknown>): Promise<Cata
       };
     });
   } catch {
-    dbUnavailableUntil = Date.now() + DB_RETRY_COOLDOWN_MS;
+    markDbUnavailable();
     return null;
   }
 }
@@ -212,8 +267,7 @@ async function getAllPublishedBooks(): Promise<CatalogBook[]> {
   return getFallbackBooks();
 }
 
-export async function getGradesWithCounts(): Promise<CatalogGrade[]> {
-  const books = await getAllPublishedBooks();
+function computeGradesFromBooks(books: CatalogBook[]): CatalogGrade[] {
   const counts = new Map<number, number>();
   for (const book of books) {
     for (const g of book.gradeNumbers) {
@@ -226,32 +280,42 @@ export async function getGradesWithCounts(): Promise<CatalogGrade[]> {
   }));
 }
 
-export async function getGradeBySlug(gradeSlug: string): Promise<CatalogGrade | null> {
-  const grades = await getGradesWithCounts();
-  return grades.find((g) => g.slug === gradeSlug) ?? null;
-}
-
-export async function getSubjectsByGrade(gradeNumber: number): Promise<CatalogSubject[]> {
-  const books = (await getAllPublishedBooks()).filter((b) =>
-    b.gradeNumbers.includes(gradeNumber)
-  );
+function computeSubjectsFromBooks(books: CatalogBook[], gradeNumber: number): CatalogSubject[] {
   const counts = new Map<string, number>();
   for (const book of books) {
+    if (!book.gradeNumbers.includes(gradeNumber)) continue;
     counts.set(book.subjectSlug, (counts.get(book.subjectSlug) ?? 0) + 1);
   }
-
   return REAL_SUBJECTS.filter((s) => (counts.get(s.slug) ?? 0) > 0).map((s) => ({
     ...s,
     booksCount: counts.get(s.slug) ?? 0,
   }));
 }
 
+export async function getGradesWithCounts(): Promise<CatalogGrade[]> {
+  const books = await getAllPublishedBooks();
+  return computeGradesFromBooks(books);
+}
+
+export async function getGradeBySlug(gradeSlug: string): Promise<CatalogGrade | null> {
+  const grades = await getGradesWithCounts();
+  return grades.find((g) => g.slug === gradeSlug) ?? null;
+}
+
+export async function getSubjectsByGrade(gradeNumber: number): Promise<CatalogSubject[]> {
+  const books = await getAllPublishedBooks();
+  return computeSubjectsFromBooks(books, gradeNumber);
+}
+
 export async function getSubjectBySlug(subjectSlug: string): Promise<CatalogSubject | null> {
   const subj = subjectBySlug.get(subjectSlug);
   if (!subj) {
-    if (isDatabaseConfigured()) {
+    if (isDatabaseConfigured() && !isDbTemporarilyUnavailable()) {
       try {
-        const dbSubj = await prisma.subject.findUnique({ where: { slug: subjectSlug } });
+        const dbSubj = await withDbTimeout(
+          prisma.subject.findUnique({ where: { slug: subjectSlug } }),
+          400
+        );
         if (dbSubj) {
           return {
             name: dbSubj.name,
@@ -263,6 +327,7 @@ export async function getSubjectBySlug(subjectSlug: string): Promise<CatalogSubj
           };
         }
       } catch {
+        markDbUnavailable();
         return null;
       }
     }
@@ -327,13 +392,15 @@ export async function getBookDetail(
   subjectSlug: string,
   bookSlug: string
 ): Promise<CatalogBookDetail | null> {
-  const grade = await getGradeBySlug(gradeSlug);
-  if (!grade) return null;
+  const match = /^(\d{1,2})-klas$/.exec(gradeSlug);
+  if (!match) return null;
+  const gradeNumber = Number.parseInt(match[1], 10);
+  if (gradeNumber < 1 || gradeNumber > 11) return null;
 
   const books = await getAllPublishedBooks();
   const matched = books.find(
     (b) =>
-      b.gradeNumbers.includes(grade.number) &&
+      b.gradeNumbers.includes(gradeNumber) &&
       b.subjectSlug === subjectSlug &&
       (b.urlSlug === bookSlug || b.slug === bookSlug)
   );
@@ -342,27 +409,30 @@ export async function getBookDetail(
   let sections: CatalogBookDetail["sections"] = [];
   let unsectionedTasks: CatalogGdzTaskSummary[] = [];
 
-  if (isDatabaseConfigured()) {
+  if (isDatabaseConfigured() && !isDbTemporarilyUnavailable()) {
     try {
-      const dbBook = await prisma.book.findUnique({
-        where: { slug: matched.slug },
-        include: {
-          sections: {
-            orderBy: { sortOrder: "asc" },
-            include: {
-              tasks: {
-                orderBy: { sortOrder: "asc" },
-                select: { id: true, number: true, slug: true, bookPage: true },
+      const dbBook = await withDbTimeout(
+        prisma.book.findUnique({
+          where: { slug: matched.slug },
+          include: {
+            sections: {
+              orderBy: { sortOrder: "asc" },
+              include: {
+                tasks: {
+                  orderBy: { sortOrder: "asc" },
+                  select: { id: true, number: true, slug: true, bookPage: true },
+                },
               },
             },
+            tasks: {
+              where: { sectionId: null },
+              orderBy: { sortOrder: "asc" },
+              select: { id: true, number: true, slug: true, bookPage: true },
+            },
           },
-          tasks: {
-            where: { sectionId: null },
-            orderBy: { sortOrder: "asc" },
-            select: { id: true, number: true, slug: true, bookPage: true },
-          },
-        },
-      });
+        }),
+        400
+      );
       if (dbBook) {
         sections = dbBook.sections.map((s) => ({
           id: s.id,
@@ -384,7 +454,7 @@ export async function getBookDetail(
         }));
       }
     } catch {
-      // ignore if DB not reachable
+      markDbUnavailable();
     }
   }
 
@@ -393,6 +463,125 @@ export async function getBookDetail(
     sections,
     unsectionedTasks,
     hasLocalPdf: Boolean(resolveLocalPdfPath(matched.fileName)),
+  };
+}
+
+export async function getBookReaderData(
+  gradeSlug: string,
+  subjectSlug: string,
+  bookSlug: string
+): Promise<CatalogReaderData | null> {
+  const detail = await getBookDetail(gradeSlug, subjectSlug, bookSlug);
+  if (!detail) return null;
+
+  let pages: CatalogBookPageItem[] = [];
+  if (isDatabaseConfigured() && !isDbTemporarilyUnavailable()) {
+    try {
+      const dbPages = await withDbTimeout(
+        prisma.bookPage.findMany({
+          where: { book: { slug: detail.slug } },
+          orderBy: { pageNumber: "asc" },
+          select: {
+            pageNumber: true,
+            imageUrl: true,
+            thumbUrl: true,
+            width: true,
+            height: true,
+          },
+        }),
+        400
+      );
+      pages = dbPages;
+    } catch {
+      markDbUnavailable();
+    }
+  }
+
+  return {
+    book: detail,
+    pages,
+    pdfApiUrl:
+      detail.pdfUrl && /^https?:\/\//i.test(detail.pdfUrl)
+        ? detail.pdfUrl
+        : `/api/books/${encodeURIComponent(detail.slug)}/pdf`,
+    hasLocalPdf: detail.hasLocalPdf,
+  };
+}
+
+export async function getBookGdzTask(
+  gradeSlug: string,
+  subjectSlug: string,
+  bookSlug: string,
+  taskSlug: string
+): Promise<{
+  book: CatalogBookDetail;
+  task: CatalogGdzTaskDetail;
+  prevTask: CatalogGdzTaskSummary | null;
+  nextTask: CatalogGdzTaskSummary | null;
+} | null> {
+  const book = await getBookDetail(gradeSlug, subjectSlug, bookSlug);
+  if (!book) return null;
+
+  const flatTasks: CatalogGdzTaskSummary[] = [
+    ...book.sections.flatMap((s) => s.tasks),
+    ...book.unsectionedTasks,
+  ];
+  const currentIdx = flatTasks.findIndex((t) => t.slug === taskSlug);
+  if (currentIdx === -1) return null;
+
+  const currentSummary = flatTasks[currentIdx];
+  const prevTask = currentIdx > 0 ? flatTasks[currentIdx - 1] : null;
+  const nextTask = currentIdx < flatTasks.length - 1 ? flatTasks[currentIdx + 1] : null;
+
+  let detailTask: CatalogGdzTaskDetail = {
+    id: currentSummary.id,
+    number: currentSummary.number,
+    slug: currentSummary.slug,
+    bookPage: currentSummary.bookPage,
+    textMarkdown: null,
+    sectionTitle: currentSummary.sectionTitle,
+    images: [],
+  };
+
+  if (isDatabaseConfigured() && !isDbTemporarilyUnavailable()) {
+    try {
+      const dbTask = await withDbTimeout(
+        prisma.gdzTask.findUnique({
+          where: { id: currentSummary.id },
+          include: {
+            section: { select: { title: true } },
+            images: { orderBy: { sortOrder: "asc" } },
+          },
+        }),
+        400
+      );
+      if (dbTask) {
+        detailTask = {
+          id: dbTask.id,
+          number: dbTask.number,
+          slug: dbTask.slug,
+          bookPage: dbTask.bookPage,
+          textMarkdown: dbTask.textMarkdown,
+          sectionTitle: dbTask.section?.title ?? null,
+          images: dbTask.images.map((img) => ({
+            id: img.id,
+            imageUrl: img.imageUrl,
+            thumbUrl: img.thumbUrl,
+            width: img.width,
+            height: img.height,
+          })),
+        };
+      }
+    } catch {
+      markDbUnavailable();
+    }
+  }
+
+  return {
+    book,
+    task: detailTask,
+    prevTask,
+    nextTask,
   };
 }
 
@@ -417,11 +606,9 @@ export async function getHomeCatalogData(): Promise<{
   totalBooks: number;
   totalSubjects: number;
 }> {
-  const [grades, subjects8, books] = await Promise.all([
-    getGradesWithCounts(),
-    getSubjectsByGrade(8),
-    getAllPublishedBooks(),
-  ]);
+  const books = await getAllPublishedBooks();
+  const grades = computeGradesFromBooks(books);
+  const subjects8 = computeSubjectsFromBooks(books, 8);
 
   const popularBooks = [...books]
     .sort((a, b) => b.viewsCount - a.viewsCount || a.title.localeCompare(b.title, "uk"))
@@ -443,7 +630,8 @@ export async function getHomeCatalogData(): Promise<{
 
 export async function searchCatalog(params: SearchParamsInput): Promise<SearchResults> {
   const limit = Math.min(Math.max(params.limit ?? 24, 1), 100);
-  let books = await getAllPublishedBooks();
+  const allBooks = await getAllPublishedBooks();
+  let books = allBooks;
 
   if (params.grade) {
     books = books.filter((b) => b.gradeNumbers.includes(params.grade!));
@@ -478,7 +666,7 @@ export async function searchCatalog(params: SearchParamsInput): Promise<SearchRe
 
     books = scoredBooks.map((item) => item.book);
 
-    const allSubjects = await getSubjectsByGrade(params.grade ?? 8);
+    const allSubjects = computeSubjectsFromBooks(allBooks, params.grade ?? 8);
     matchedSubjects = allSubjects
       .map((subject) => ({
         subject,
@@ -504,14 +692,32 @@ export async function searchCatalog(params: SearchParamsInput): Promise<SearchRe
 }
 
 export async function incrementBookView(bookSlug: string): Promise<void> {
-  if (!isDatabaseConfigured()) return;
+  if (!isDatabaseConfigured() || isDbTemporarilyUnavailable()) return;
   try {
-    await prisma.book.updateMany({
-      where: { slug: bookSlug },
-      data: { viewsCount: { increment: 1 } },
-    });
+    await withDbTimeout(
+      prisma.book.updateMany({
+        where: { slug: bookSlug },
+        data: { viewsCount: { increment: 1 } },
+      }),
+      400
+    );
   } catch {
-    // non-fatal
+    markDbUnavailable();
+  }
+}
+
+export async function incrementGdzTaskView(taskId: string): Promise<void> {
+  if (!isDatabaseConfigured() || isDbTemporarilyUnavailable()) return;
+  try {
+    await withDbTimeout(
+      prisma.gdzTask.updateMany({
+        where: { id: taskId },
+        data: { viewsCount: { increment: 1 } },
+      }),
+      400
+    );
+  } catch {
+    markDbUnavailable();
   }
 }
 

@@ -32,11 +32,13 @@ export interface StoredTaskItem {
 const FAV_BOOKS_KEY = "rmha_fav_books_v1";
 const FAV_TASKS_KEY = "rmha_fav_tasks_v1";
 const RECENT_BOOKS_KEY = "rmha_recent_books_v1";
+const READER_PROGRESS_KEY = "rmha_reader_progress_v1";
 const STORAGE_EVENT = "rmha-storage-update";
 const MAX_RECENT = 12;
 
 const EMPTY_BOOKS: StoredBookItem[] = [];
 const EMPTY_TASKS: StoredTaskItem[] = [];
+const EMPTY_PROGRESS: Record<string, number> = {};
 
 const snapshotCache = new Map<string, { raw: string | null; parsed: unknown }>();
 
@@ -147,4 +149,49 @@ export function recordRecentBook(item: Omit<StoredBookItem, "savedAt">): void {
 export function clearAllFavorites(): void {
   writeArray(FAV_BOOKS_KEY, EMPTY_BOOKS);
   writeArray(FAV_TASKS_KEY, EMPTY_TASKS);
+}
+
+function readProgressMap(): Record<string, number> {
+  if (typeof window === "undefined") return EMPTY_PROGRESS;
+  try {
+    const raw = localStorage.getItem(READER_PROGRESS_KEY);
+    const cached = snapshotCache.get(READER_PROGRESS_KEY);
+    if (cached && cached.raw === raw) {
+      return cached.parsed as Record<string, number>;
+    }
+    const parsed = raw ? (JSON.parse(raw) as Record<string, number>) : EMPTY_PROGRESS;
+    const safeObj =
+      parsed && typeof parsed === "object" && !Array.isArray(parsed)
+        ? parsed
+        : EMPTY_PROGRESS;
+    snapshotCache.set(READER_PROGRESS_KEY, { raw, parsed: safeObj });
+    return safeObj;
+  } catch {
+    return EMPTY_PROGRESS;
+  }
+}
+
+export function useSavedBookPage(bookSlug: string): number | null {
+  const map = useSyncExternalStore(
+    subscribeStorage,
+    readProgressMap,
+    () => EMPTY_PROGRESS
+  );
+  const page = map[bookSlug];
+  return typeof page === "number" && page >= 1 ? page : null;
+}
+
+export function saveBookReaderPage(bookSlug: string, pageNumber: number): void {
+  if (typeof window === "undefined" || pageNumber < 1) return;
+  const current = readProgressMap();
+  if (current[bookSlug] === pageNumber) return;
+  const next = { ...current, [bookSlug]: pageNumber };
+  try {
+    const raw = JSON.stringify(next);
+    localStorage.setItem(READER_PROGRESS_KEY, raw);
+    snapshotCache.set(READER_PROGRESS_KEY, { raw, parsed: next });
+    window.dispatchEvent(new Event(STORAGE_EVENT));
+  } catch {
+    // ignore
+  }
 }

@@ -12,6 +12,7 @@
     "db:push": "prisma db push",
     "db:seed": "tsx prisma/seed.ts",
     "admin:create": "tsx scripts/create-admin.ts",
+    "copy:pdf-worker": "node -e \"require('fs').copyFileSync('node_modules/pdfjs-dist/build/pdf.worker.min.mjs', 'public/pdf.worker.min.mjs')\"",
     "postinstall": "prisma generate"
   },
   "dependencies": {
@@ -22,6 +23,7 @@
     "katex": "^0.19.1",
     "lucide-react": "^1.84.0",
     "next": "16.4.6",
+    "pdfjs-dist": "^6.5.438",
     "prisma": "^6.19.3",
     "react": "19.3.0",
     "react-dom": "19.3.0",

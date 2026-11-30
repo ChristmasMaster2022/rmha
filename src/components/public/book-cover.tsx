@@ -1,7 +1,10 @@
+import { SubjectPatternBackground } from "./subject-pattern-bg";
+
 /* eslint-disable @next/next/no-img-element */
 export function BookCover({
   title,
   subjectName,
+  subjectSlug,
   subjectColor,
   authorNames,
   gradeNumber,
@@ -12,6 +15,7 @@ export function BookCover({
 }: {
   title: string;
   subjectName: string;
+  subjectSlug?: string;
   subjectColor: string;
   authorNames: string[];
   gradeNumber: number;
@@ -47,9 +51,12 @@ export function BookCover({
       className={`relative overflow-hidden border border-[var(--border)] bg-[var(--surface)] shrink-0 flex flex-col justify-between select-none shadow-xs ${sizeClasses}`}
       aria-hidden="true"
     >
+      {subjectSlug && size !== "sm" && (
+        <SubjectPatternBackground subjectSlug={subjectSlug} color={subjectColor} subtle />
+      )}
       {/* Корінець книги */}
       <div
-        className="absolute inset-y-0 left-0 w-1.5 sm:w-2"
+        className="absolute inset-y-0 left-0 w-1.5 sm:w-2 z-10"
         style={{ backgroundColor: subjectColor }}
       />
 

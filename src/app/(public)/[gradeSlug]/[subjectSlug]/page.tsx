@@ -5,6 +5,7 @@ import { Suspense } from "react";
 import { BookCard } from "@/components/public/book-card";
 import { Breadcrumbs } from "@/components/public/breadcrumbs";
 import { CatalogFilters } from "@/components/public/catalog-filters";
+import { SubjectPatternBackground } from "@/components/public/subject-pattern-bg";
 import {
   getBooksByGradeAndSubject,
   getGradeBySlug,
@@ -86,21 +87,24 @@ export default async function SubjectPage({
         ]}
       />
 
-      <div className="flex flex-wrap items-baseline justify-between gap-2">
-        <div>
-          <h1 className="text-2xl sm:text-3xl font-bold tracking-tight">
-            {subject.name} · {grade.name}
-          </h1>
-          <p className="mt-1 text-sm text-[var(--text-muted)]">
-            Доступно видань: {books.length}
-          </p>
+      <div className="relative overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-6 shadow-xs">
+        <SubjectPatternBackground subjectSlug={subject.slug} color={subject.color} />
+        <div className="relative z-10 flex flex-wrap items-baseline justify-between gap-2">
+          <div>
+            <h1 className="text-2xl sm:text-3xl font-bold tracking-tight">
+              {subject.name} · {grade.name}
+            </h1>
+            <p className="mt-1 text-sm text-[var(--text-muted)]">
+              Доступно видань: {books.length}
+            </p>
+          </div>
+          <Link
+            href={`/${grade.slug}`}
+            className="text-xs font-semibold text-[var(--accent)] hover:underline"
+          >
+            ← Інші предмети {grade.number} класу
+          </Link>
         </div>
-        <Link
-          href={`/${grade.slug}`}
-          className="text-xs font-semibold text-[var(--accent)] hover:underline"
-        >
-          ← Інші предмети {grade.number} класу
-        </Link>
       </div>
 
       <Suspense fallback={null}>
