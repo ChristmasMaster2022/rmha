@@ -18,21 +18,25 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${siteUrl}/${grade.slug}`,
       lastModified: now,
       changeFrequency: "weekly",
-      priority: grade.number === 8 ? 0.9 : 0.5,
+      priority: grade.number >= 5 && grade.number <= 9 ? 0.9 : 0.6,
     });
   }
 
-  for (const subject of REAL_SUBJECTS) {
-    entries.push({
-      url: `${siteUrl}/8-klas/${subject.slug}`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    });
-  }
-
+  const seenSubjectPairs = new Set<string>();
   for (const book of REAL_BOOKS_8) {
-    const base = `${siteUrl}/8-klas/${book.subjectSlug}/${book.urlSlug}`;
+    const grade = book.gradeNumbers[0] ?? 8;
+    const subjKey = `${grade}:${book.subjectSlug}`;
+    if (!seenSubjectPairs.has(subjKey)) {
+      seenSubjectPairs.add(subjKey);
+      entries.push({
+        url: `${siteUrl}/${grade}-klas/${book.subjectSlug}`,
+        lastModified: now,
+        changeFrequency: "weekly",
+        priority: 0.8,
+      });
+    }
+
+    const base = `${siteUrl}/${grade}-klas/${book.subjectSlug}/${book.urlSlug}`;
     entries.push({
       url: base,
       lastModified: now,

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { CatalogBook } from "@/lib/catalog";
-import { formatFileSize } from "@/lib/catalog";
+import { formatFileSize } from "@/lib/format";
 import { BookCover } from "./book-cover";
 import { FavoriteButton } from "./favorite-button";
 
@@ -22,7 +22,7 @@ export function BookCard({ book }: { book: CatalogBook }) {
             gradeNumber={primaryGrade}
             year={book.year}
             type={book.type}
-            coverUrl={book.coverUrl}
+            coverUrl={book.coverThumbUrl ?? book.coverUrl}
             size="md"
           />
         </Link>

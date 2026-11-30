@@ -5,6 +5,7 @@ import { Suspense } from "react";
 import { BookCard } from "@/components/public/book-card";
 import { Breadcrumbs } from "@/components/public/breadcrumbs";
 import { CatalogFilters } from "@/components/public/catalog-filters";
+import { JsonLd } from "@/components/public/json-ld";
 import { SubjectPatternBackground } from "@/components/public/subject-pattern-bg";
 import {
   getBooksByGradeAndSubject,
@@ -12,7 +13,7 @@ import {
   getSubjectBySlug,
 } from "@/lib/catalog";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 300;
 
 export async function generateMetadata({
   params,
@@ -29,6 +30,7 @@ export async function generateMetadata({
   return {
     title: `${subject.name} ${grade.name} — підручники та ГДЗ`,
     description: `Список підручників, зошитів і розв'язків ГДЗ: ${subject.name} для ${grade.number} класу.`,
+    alternates: { canonical: `/${grade.slug}/${subject.slug}` },
   };
 }
 
@@ -77,8 +79,26 @@ export default async function SubjectPage({
       sort: sortFilter,
     });
 
+  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://rmha-one.vercel.app").replace(/\/+$/, "");
+
   return (
     <div className="space-y-6">
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Головна", item: `${siteUrl}/` },
+            { "@type": "ListItem", position: 2, name: grade.name, item: `${siteUrl}/${grade.slug}` },
+            {
+              "@type": "ListItem",
+              position: 3,
+              name: subject.name,
+              item: `${siteUrl}/${grade.slug}/${subject.slug}`,
+            },
+          ],
+        }}
+      />
       <Breadcrumbs
         items={[
           { label: "Головна", href: "/" },

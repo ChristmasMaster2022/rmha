@@ -367,34 +367,41 @@ export const REAL_SUBJECTS: RealSubject[] = [
   {
     "name": "Довкілля",
     "slug": "dovkillia",
-    "color": "#1E40AF",
-    "icon": "BookOpen",
-    "sortOrder": 99
+    "color": "#15803D",
+    "icon": "Sprout",
+    "sortOrder": 41
+  },
+  {
+    "name": "Природознавство",
+    "slug": "pryrodoznavstvo",
+    "color": "#15803D",
+    "icon": "Sprout",
+    "sortOrder": 42
+  },
+  {
+    "name": "Основи здоров'я",
+    "slug": "osnovy-zdorovia",
+    "color": "#0F766E",
+    "icon": "HeartPulse",
+    "sortOrder": 43
   },
   {
     "name": "Досліджуємо історію і суспільство",
     "slug": "doslidzhuiemo-istoriiu-i-suspilstvo",
-    "color": "#1E40AF",
-    "icon": "BookOpen",
-    "sortOrder": 99
-  },
-  {
-    "name": "Завантажити Я досліджую світ",
-    "slug": "zavantazhyty-ya-doslidzhuiu-svit",
-    "color": "#1E40AF",
-    "icon": "BookOpen",
-    "sortOrder": 99
-  },
-  {
-    "name": "Історії України",
-    "slug": "istorii-ukrainy",
-    "color": "#1E40AF",
-    "icon": "BookOpen",
-    "sortOrder": 99
+    "color": "#A16207",
+    "icon": "Landmark",
+    "sortOrder": 44
   },
   {
     "name": "Історія України. Всесвітня історія",
     "slug": "istoriia-ukrainy-vsesvitnia-istoriia",
+    "color": "#A16207",
+    "icon": "ScrollText",
+    "sortOrder": 45
+  },
+  {
+    "name": "Завантажити Я досліджую світ",
+    "slug": "zavantazhyty-ya-doslidzhuiu-svit",
     "color": "#1E40AF",
     "icon": "BookOpen",
     "sortOrder": 99
@@ -407,36 +414,8 @@ export const REAL_SUBJECTS: RealSubject[] = [
     "sortOrder": 99
   },
   {
-    "name": "Основи здоров’я",
-    "slug": "osnovy-zdorovia",
-    "color": "#1E40AF",
-    "icon": "BookOpen",
-    "sortOrder": 99
-  },
-  {
-    "name": "Основи правознавства",
-    "slug": "osnovy-pravoznavstva",
-    "color": "#1E40AF",
-    "icon": "BookOpen",
-    "sortOrder": 99
-  },
-  {
-    "name": "Природознавство",
-    "slug": "pryrodoznavstvo",
-    "color": "#1E40AF",
-    "icon": "BookOpen",
-    "sortOrder": 99
-  },
-  {
     "name": "Українська мова Буквар",
     "slug": "ukrainska-mova-bukvar",
-    "color": "#1E40AF",
-    "icon": "BookOpen",
-    "sortOrder": 99
-  },
-  {
-    "name": "Українська мова, укр. та зар. літ.",
-    "slug": "ukrainska-mova-ukr-ta-zar-lit",
     "color": "#1E40AF",
     "icon": "BookOpen",
     "sortOrder": 99
@@ -8743,9 +8722,9 @@ export const REAL_BOOKS_8: RealBookItem[] = [
   },
   {
     "id": "book-6-354",
-    "slug": "matematyka-6-klas-ister-2023-v-pdf-formati-chastyna-1",
-    "urlSlug": "ister-2023-v-pdf-formati-chastyna-1",
-    "title": "Математика 6 клас (Істер, 2023, в pdf форматі частина 1)",
+    "slug": "matematyka-6-klas-ister-2023-chastyna-1",
+    "urlSlug": "ister-2023-chastyna-1",
+    "title": "Математика 6 клас (Істер, 2023, Частина 1)",
     "type": "TEXTBOOK",
     "subjectName": "Математика",
     "subjectSlug": "matematyka",
@@ -8756,8 +8735,8 @@ export const REAL_BOOKS_8: RealBookItem[] = [
       "Істер"
     ],
     "year": 2023,
-    "part": "в pdf форматі частина 1",
-    "description": "Офіційний шкільний підручник «Математика» для 6 класу (Істер, 2023, в pdf форматі частина 1). Доступний для читання онлайн та завантаження у PDF.",
+    "part": "Частина 1",
+    "description": "Офіційний шкільний підручник «Математика» для 6 класу (Істер, 2023, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Завантажити підручник Математика 6 клас Істер 2023 в pdf форматі частина 1.pdf",
     "fileSizeBytes": 93806765,
     "gdzCount": 0,
@@ -8765,9 +8744,9 @@ export const REAL_BOOKS_8: RealBookItem[] = [
   },
   {
     "id": "book-6-355",
-    "slug": "matematyka-6-klas-ister-2023-v-pdf-formati-chastyna-2",
-    "urlSlug": "ister-2023-v-pdf-formati-chastyna-2",
-    "title": "Математика 6 клас (Істер, 2023, в pdf форматі частина 2)",
+    "slug": "matematyka-6-klas-ister-2023-chastyna-2",
+    "urlSlug": "ister-2023-chastyna-2",
+    "title": "Математика 6 клас (Істер, 2023, Частина 2)",
     "type": "TEXTBOOK",
     "subjectName": "Математика",
     "subjectSlug": "matematyka",
@@ -8778,8 +8757,8 @@ export const REAL_BOOKS_8: RealBookItem[] = [
       "Істер"
     ],
     "year": 2023,
-    "part": "в pdf форматі частина 2",
-    "description": "Офіційний шкільний підручник «Математика» для 6 класу (Істер, 2023, в pdf форматі частина 2). Доступний для читання онлайн та завантаження у PDF.",
+    "part": "Частина 2",
+    "description": "Офіційний шкільний підручник «Математика» для 6 класу (Істер, 2023, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Завантажити підручник Математика 6 клас Істер 2023 в pdf форматі частина 2.pdf",
     "fileSizeBytes": 86934293,
     "gdzCount": 0,
@@ -12067,9 +12046,9 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "id": "book-8-505",
     "slug": "osnovy-zdorovia-8-klas-polishchuk-2016",
     "urlSlug": "polishchuk-2016",
-    "title": "Основи здоров’я 8 клас (Поліщук, 2016)",
+    "title": "Основи здоров'я 8 клас (Поліщук, 2016)",
     "type": "TEXTBOOK",
-    "subjectName": "Основи здоров’я",
+    "subjectName": "Основи здоров'я",
     "subjectSlug": "osnovy-zdorovia",
     "gradeNumbers": [
       8
@@ -12079,7 +12058,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     ],
     "year": 2016,
     "part": null,
-    "description": "Офіційний шкільний підручник «Основи здоров’я» для 8 класу (Поліщук, 2016). Доступний для читання онлайн та завантаження у PDF.",
+    "description": "Офіційний шкільний підручник «Основи здоров'я» для 8 класу (Поліщук, 2016). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Скачати підручник Основи здоров’я 8 клас Поліщук 2016 в pdf форматі.pdf",
     "fileSizeBytes": 15449848,
     "gdzCount": 0,
@@ -12571,28 +12550,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
   },
   {
     "id": "book-8-528",
-    "slug": "ukrainska-mova-ukr-ta-zar-lit-8-klas-starahina-2023-ch-3",
-    "urlSlug": "starahina-2023-ch-3",
-    "title": "Українська мова, укр. та зар. літ. 8 клас (Старагіна, 2023, Частина 3)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова, укр. та зар. літ.",
-    "subjectSlug": "ukrainska-mova-ukr-ta-zar-lit",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Старагіна"
-    ],
-    "year": 2023,
-    "part": "Частина 3",
-    "description": "Офіційний шкільний підручник «Українська мова, укр. та зар. літ.» для 8 класу (Старагіна, 2023, Частина 3). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Українська мова, укр. та зар. літ. 8 клас Старагіна_part3.pdf",
-    "fileSizeBytes": 337708,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-529",
     "slug": "fizyka-8-klas-bariakhtar-2016",
     "urlSlug": "bariakhtar-2016",
     "title": "Фізика 8 клас (Бар’яхтар, 2016)",
@@ -12614,7 +12571,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-530",
+    "id": "book-8-529",
     "slug": "fizyka-8-klas-bariakhtar-2021",
     "urlSlug": "bariakhtar-2021",
     "title": "Фізика 8 клас (Бар'яхтар, 2021)",
@@ -12636,7 +12593,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-531",
+    "id": "book-8-530",
     "slug": "fizyka-8-klas-bariakhtar-2025",
     "urlSlug": "bariakhtar-2025",
     "title": "Фізика 8 клас (Бар'яхтар, 2025)",
@@ -12658,7 +12615,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-532",
+    "id": "book-8-531",
     "slug": "fizyka-8-klas-zasiekina-2016",
     "urlSlug": "zasiekina-2016",
     "title": "Фізика 8 клас (Засєкіна, 2016)",
@@ -12680,7 +12637,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-533",
+    "id": "book-8-532",
     "slug": "fizyka-8-klas-zasiekina-2021",
     "urlSlug": "zasiekina-2021",
     "title": "Фізика 8 клас (Засєкіна, 2021)",
@@ -12702,7 +12659,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-534",
+    "id": "book-8-533",
     "slug": "fizyka-8-klas-zasiekina-2025",
     "urlSlug": "zasiekina-2025",
     "title": "Фізика 8 клас (Засєкіна, 2025)",
@@ -12724,7 +12681,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-535",
+    "id": "book-8-534",
     "slug": "fizyka-8-klas-maksymovych-2025",
     "urlSlug": "maksymovych-2025",
     "title": "Фізика 8 клас (Максимович, 2025)",
@@ -12746,7 +12703,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-536",
+    "id": "book-8-535",
     "slug": "frantsuzka-mova-8-klas-uraieva-2025",
     "urlSlug": "uraieva-2025-2",
     "title": "Французька мова 8 клас (Ураєва, 2025)",
@@ -12768,7 +12725,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-537",
+    "id": "book-8-536",
     "slug": "frantsuzka-mova-8-klas-chumak-2016",
     "urlSlug": "chumak-2016",
     "title": "Французька мова 8 клас (Чумак, 2016)",
@@ -12790,7 +12747,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-538",
+    "id": "book-8-537",
     "slug": "frantsuzka-mova-8-klas-chumak-2025",
     "urlSlug": "chumak-2025",
     "title": "Французька мова 8 клас (Чумак, 2025)",
@@ -12812,7 +12769,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-539",
+    "id": "book-8-538",
     "slug": "khimiia-8-klas-hryhorovych-2016",
     "urlSlug": "hryhorovych-2016",
     "title": "Хімія 8 клас (Григорович, 2016)",
@@ -12834,7 +12791,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-540",
+    "id": "book-8-539",
     "slug": "khimiia-8-klas-hryhorovych-2021",
     "urlSlug": "hryhorovych-2021",
     "title": "Хімія 8 клас (Григорович, 2021)",
@@ -12856,7 +12813,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-541",
+    "id": "book-8-540",
     "slug": "khimiia-8-klas-hryhorovych-2025",
     "urlSlug": "hryhorovych-2025",
     "title": "Хімія 8 клас (Григорович, 2025)",
@@ -12878,7 +12835,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-542",
+    "id": "book-8-541",
     "slug": "khimiia-8-klas-lashevska-2016",
     "urlSlug": "lashevska-2016",
     "title": "Хімія 8 клас (Лашевська, 2016)",
@@ -12900,7 +12857,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-543",
+    "id": "book-8-542",
     "slug": "khimiia-8-klas-lashevska-2025",
     "urlSlug": "lashevska-2025",
     "title": "Хімія 8 клас (Лашевська, 2025)",
@@ -12922,7 +12879,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-544",
+    "id": "book-8-543",
     "slug": "khimiia-8-klas-popel-2021",
     "urlSlug": "popel-2021",
     "title": "Хімія 8 клас (Попель, 2021)",
@@ -12944,7 +12901,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-545",
+    "id": "book-8-544",
     "slug": "khimiia-8-klas-popel-2025",
     "urlSlug": "popel-2025",
     "title": "Хімія 8 клас (Попель, 2025)",
@@ -12966,7 +12923,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-546",
+    "id": "book-8-545",
     "slug": "khimiia-8-klas-yaroshenko-2021",
     "urlSlug": "yaroshenko-2021",
     "title": "Хімія 8 клас (Ярошенко, 2021)",
@@ -12988,7 +12945,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-547",
+    "id": "book-8-546",
     "slug": "khimiia-8-klas-yaroshenko-2025",
     "urlSlug": "yaroshenko-2025",
     "title": "Хімія 8 клас (Ярошенко, 2025)",
@@ -13010,7 +12967,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-548",
+    "id": "book-9-547",
     "slug": "alhebra-9-klas-ister-2017",
     "urlSlug": "ister-2017",
     "title": "Алгебра 9 клас (Істер, 2017)",
@@ -13032,7 +12989,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-549",
+    "id": "book-9-548",
     "slug": "alhebra-9-klas-ister-2022",
     "urlSlug": "ister-2022",
     "title": "Алгебра 9 клас (Істер, 2022)",
@@ -13054,7 +13011,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-550",
+    "id": "book-9-549",
     "slug": "alhebra-9-klas-ister-2026-z-vsho",
     "urlSlug": "ister-2026-z-vsho",
     "title": "Алгебра 9 клас (Істер, 2026, з ВШО)",
@@ -13076,7 +13033,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-551",
+    "id": "book-9-550",
     "slug": "alhebra-9-klas-merzliak-2017",
     "urlSlug": "merzliak-2017",
     "title": "Алгебра 9 клас (Мерзляк, 2017)",
@@ -13098,7 +13055,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-552",
+    "id": "book-9-551",
     "slug": "alhebra-9-klas-merzliak-2021",
     "urlSlug": "merzliak-2021-2",
     "title": "Алгебра 9 клас (Мерзляк, 2021)",
@@ -13120,7 +13077,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-553",
+    "id": "book-9-552",
     "slug": "alhebra-9-klas-merzliak-2026-z-vsho",
     "urlSlug": "merzliak-2026-z-vsho",
     "title": "Алгебра 9 клас (Мерзляк, 2026, з ВШО)",
@@ -13142,7 +13099,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-554",
+    "id": "book-9-553",
     "slug": "anhliiska-mova-9-klas-dzhozef-2026",
     "urlSlug": "dzhozef-2026",
     "title": "Англійська мова 9 клас (Джозеф, 2026)",
@@ -13164,7 +13121,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-555",
+    "id": "book-9-554",
     "slug": "anhliiska-mova-9-klas-mitchell-2026",
     "urlSlug": "mitchell-2026-2",
     "title": "Англійська мова 9 клас (Мітчелл, 2026)",
@@ -13186,7 +13143,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-556",
+    "id": "book-9-555",
     "slug": "biolohiia-9-klas-balan-2026-z-vsho",
     "urlSlug": "balan-2026-z-vsho",
     "title": "Біологія 9 клас (Балан, 2026, з ВШО)",
@@ -13208,7 +13165,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-557",
+    "id": "book-9-556",
     "slug": "biolohiia-9-klas-tahlina-2026",
     "urlSlug": "tahlina-2026",
     "title": "Біологія 9 клас (Тагліна, 2026)",
@@ -13230,7 +13187,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-558",
+    "id": "book-9-557",
     "slug": "vsesvitnia-istoriia-9-klas-hisem-2017",
     "urlSlug": "hisem-2017",
     "title": "Всесвітня історія 9 клас (Гісем, 2017)",
@@ -13252,7 +13209,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-559",
+    "id": "book-9-558",
     "slug": "vsesvitnia-istoriia-9-klas-hisem-2022",
     "urlSlug": "hisem-2022",
     "title": "Всесвітня історія 9 клас (Гісем, 2022)",
@@ -13274,7 +13231,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-560",
+    "id": "book-9-559",
     "slug": "vsesvitnia-istoriia-9-klas-hisem-2026",
     "urlSlug": "hisem-2026",
     "title": "Всесвітня історія 9 клас (Гісем, 2026)",
@@ -13296,7 +13253,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-561",
+    "id": "book-9-560",
     "slug": "vsesvitnia-istoriia-9-klas-shchupak-2017",
     "urlSlug": "shchupak-2017",
     "title": "Всесвітня історія 9 клас (Щупак, 2017)",
@@ -13318,7 +13275,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-562",
+    "id": "book-9-561",
     "slug": "vsesvitnia-istoriia-9-klas-shchupak-2022",
     "urlSlug": "shchupak-2022",
     "title": "Всесвітня історія 9 клас (Щупак, 2022)",
@@ -13340,7 +13297,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-563",
+    "id": "book-9-562",
     "slug": "vsesvitnia-istoriia-9-klas-shchupak-2026-z-vsho",
     "urlSlug": "shchupak-2026-z-vsho",
     "title": "Всесвітня історія 9 клас (Щупак, 2026, з ВШО)",
@@ -13362,7 +13319,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-564",
+    "id": "book-9-563",
     "slug": "vsesvitnia-istoriia-9-klas-shchupak-2026",
     "urlSlug": "shchupak-2026",
     "title": "Всесвітня історія 9 клас (Щупак, 2026)",
@@ -13384,7 +13341,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-565",
+    "id": "book-9-564",
     "slug": "heohrafiia-9-klas-hilberh-2017",
     "urlSlug": "hilberh-2017",
     "title": "Географія 9 клас (Гільберг, 2017)",
@@ -13406,7 +13363,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-566",
+    "id": "book-9-565",
     "slug": "heohrafiia-9-klas-hilberh-2022",
     "urlSlug": "hilberh-2022",
     "title": "Географія 9 клас (Гільберг, 2022)",
@@ -13428,7 +13385,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-567",
+    "id": "book-9-566",
     "slug": "heohrafiia-9-klas-hilberh-2026-z-vsho",
     "urlSlug": "hilberh-2026-z-vsho",
     "title": "Географія 9 клас (Гільберг, 2026, з ВШО)",
@@ -13450,7 +13407,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-568",
+    "id": "book-9-567",
     "slug": "heohrafiia-9-klas-zapototskyi-2026-z-vsho",
     "urlSlug": "zapototskyi-2026-z-vsho",
     "title": "Географія 9 клас (Запотоцький, 2026, з ВШО)",
@@ -13472,7 +13429,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-569",
+    "id": "book-9-568",
     "slug": "heometriia-9-klas-ister-2017",
     "urlSlug": "ister-2017",
     "title": "Геометрія 9 клас (Істер, 2017)",
@@ -13494,7 +13451,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-570",
+    "id": "book-9-569",
     "slug": "heometriia-9-klas-ister-2022",
     "urlSlug": "ister-2022",
     "title": "Геометрія 9 клас (Істер, 2022)",
@@ -13516,7 +13473,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-571",
+    "id": "book-9-570",
     "slug": "heometriia-9-klas-ister-2026-z-vsho",
     "urlSlug": "ister-2026-z-vsho",
     "title": "Геометрія 9 клас (Істер, 2026, з ВШО)",
@@ -13538,7 +13495,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-572",
+    "id": "book-9-571",
     "slug": "heometriia-9-klas-merzliak-2017",
     "urlSlug": "merzliak-2017",
     "title": "Геометрія 9 клас (Мерзляк, 2017)",
@@ -13560,7 +13517,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-573",
+    "id": "book-9-572",
     "slug": "heometriia-9-klas-merzliak-2021",
     "urlSlug": "merzliak-2021-2",
     "title": "Геометрія 9 клас (Мерзляк, 2021)",
@@ -13582,7 +13539,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-574",
+    "id": "book-9-573",
     "slug": "heometriia-9-klas-merzliak-2026-z-vsho",
     "urlSlug": "merzliak-2026-z-vsho",
     "title": "Геометрія 9 клас (Мерзляк, 2026, з ВШО)",
@@ -13604,7 +13561,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-575",
+    "id": "book-9-574",
     "slug": "hromadianska-osvita-9-klas-vasylkiv-2026-z-vsho",
     "urlSlug": "vasylkiv-2026-z-vsho",
     "title": "Громадянська освіта 9 клас (Васильків, 2026, з ВШО)",
@@ -13626,7 +13583,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-576",
+    "id": "book-9-575",
     "slug": "hromadianska-osvita-9-klas-pometun-2026-z-vsho",
     "urlSlug": "pometun-2026-z-vsho",
     "title": "Громадянська освіта 9 клас (Пометун, 2026, з ВШО)",
@@ -13648,7 +13605,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-577",
+    "id": "book-9-576",
     "slug": "zarubizhna-literatura-9-klas-milianovska-2017",
     "urlSlug": "milianovska-2017",
     "title": "Зарубіжна література 9 клас (Міляновська, 2017)",
@@ -13670,7 +13627,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-578",
+    "id": "book-9-577",
     "slug": "zarubizhna-literatura-9-klas-milianovska-2022",
     "urlSlug": "milianovska-2022",
     "title": "Зарубіжна література 9 клас (Міляновська, 2022)",
@@ -13692,7 +13649,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-579",
+    "id": "book-9-578",
     "slug": "zarubizhna-literatura-9-klas-milianovska-2026-z-vsho",
     "urlSlug": "milianovska-2026-z-vsho",
     "title": "Зарубіжна література 9 клас (Міляновська, 2026, з ВШО)",
@@ -13714,7 +13671,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-580",
+    "id": "book-9-579",
     "slug": "zarubizhna-literatura-9-klas-nikolenko-2017",
     "urlSlug": "nikolenko-2017",
     "title": "Зарубіжна література 9 клас (Ніколенко, 2017)",
@@ -13736,7 +13693,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-581",
+    "id": "book-9-580",
     "slug": "zarubizhna-literatura-9-klas-nikolenko-2022",
     "urlSlug": "nikolenko-2022-2",
     "title": "Зарубіжна література 9 клас (Ніколенко, 2022)",
@@ -13758,7 +13715,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-582",
+    "id": "book-9-581",
     "slug": "zarubizhna-literatura-9-klas-nikolenko-2026-z-vsho",
     "urlSlug": "nikolenko-2026-z-vsho",
     "title": "Зарубіжна література 9 клас (Ніколенко, 2026, з ВШО)",
@@ -13780,7 +13737,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-583",
+    "id": "book-9-582",
     "slug": "zarubizhna-literatura-9-klas-nikolenko-2026",
     "urlSlug": "nikolenko-2026",
     "title": "Зарубіжна література 9 клас (Ніколенко, 2026)",
@@ -13802,12 +13759,12 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-584",
+    "id": "book-9-583",
     "slug": "zdorovia-bezpeka-ta-dobrobut-9-klas-vorontsova-2026-z-vsho",
     "urlSlug": "vorontsova-2026-z-vsho",
-    "title": "Здоров’я, безпека та добробут 9 клас (Воронцова, 2026, з ВШО)",
+    "title": "Здоров'я, безпека та добробут 9 клас (Воронцова, 2026, з ВШО)",
     "type": "TEXTBOOK",
-    "subjectName": "Здоров’я, безпека та добробут",
+    "subjectName": "Здоров'я, безпека та добробут",
     "subjectSlug": "zdorovia-bezpeka-ta-dobrobut",
     "gradeNumbers": [
       9
@@ -13817,19 +13774,19 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     ],
     "year": 2026,
     "part": "з ВШО",
-    "description": "Офіційний шкільний підручник «Здоров’я, безпека та добробут» для 9 класу (Воронцова, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
+    "description": "Офіційний шкільний підручник «Здоров'я, безпека та добробут» для 9 класу (Воронцова, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Завантажити підручник Здоров’я, безпека та добробут 9 клас Воронцова 2026 з ВШО.pdf",
     "fileSizeBytes": 38669071,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-9-585",
+    "id": "book-9-584",
     "slug": "zdorovia-bezpeka-ta-dobrobut-9-klas-shyian-2026",
     "urlSlug": "shyian-2026",
-    "title": "Здоров’я, безпека та добробут 9 клас (Шиян, 2026)",
+    "title": "Здоров'я, безпека та добробут 9 клас (Шиян, 2026)",
     "type": "TEXTBOOK",
-    "subjectName": "Здоров’я, безпека та добробут",
+    "subjectName": "Здоров'я, безпека та добробут",
     "subjectSlug": "zdorovia-bezpeka-ta-dobrobut",
     "gradeNumbers": [
       9
@@ -13839,14 +13796,14 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     ],
     "year": 2026,
     "part": null,
-    "description": "Офіційний шкільний підручник «Здоров’я, безпека та добробут» для 9 класу (Шиян, 2026). Доступний для читання онлайн та завантаження у PDF.",
+    "description": "Офіційний шкільний підручник «Здоров'я, безпека та добробут» для 9 класу (Шиян, 2026). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Завантажити підручник Здоров’я, безпека та добробут 9 клас Шиян 2026.pdf",
     "fileSizeBytes": 20040438,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-9-586",
+    "id": "book-9-585",
     "slug": "informatyka-9-klas-morze-2017",
     "urlSlug": "morze-2017",
     "title": "Інформатика 9 клас (Морзе, 2017)",
@@ -13868,7 +13825,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-587",
+    "id": "book-9-586",
     "slug": "informatyka-9-klas-morze-2022",
     "urlSlug": "morze-2022",
     "title": "Інформатика 9 клас (Морзе, 2022)",
@@ -13890,7 +13847,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-588",
+    "id": "book-9-587",
     "slug": "informatyka-9-klas-morze-2026-z-vsho",
     "urlSlug": "morze-2026-z-vsho-2",
     "title": "Інформатика 9 клас (Морзе, 2026, з ВШО)",
@@ -13912,7 +13869,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-589",
+    "id": "book-9-588",
     "slug": "informatyka-9-klas-morze-2026",
     "urlSlug": "morze-2026-2",
     "title": "Інформатика 9 клас (Морзе, 2026)",
@@ -13934,7 +13891,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-590",
+    "id": "book-9-589",
     "slug": "informatyka-9-klas-ryvkind-2017",
     "urlSlug": "ryvkind-2017",
     "title": "Інформатика 9 клас (Ривкінд, 2017)",
@@ -13956,7 +13913,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-591",
+    "id": "book-9-590",
     "slug": "informatyka-9-klas-ryvkind-2022",
     "urlSlug": "ryvkind-2022-2",
     "title": "Інформатика 9 клас (Ривкінд, 2022)",
@@ -13978,7 +13935,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-592",
+    "id": "book-9-591",
     "slug": "informatyka-9-klas-ryvkind-2026-z-vsho",
     "urlSlug": "ryvkind-2026-z-vsho",
     "title": "Інформатика 9 клас (Ривкінд, 2026, з ВШО)",
@@ -14000,29 +13957,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-593",
-    "slug": "istorii-ukrainy-9-klas-shchupak-2021",
-    "urlSlug": "shchupak-2021",
-    "title": "Історії України 9 клас (Щупак, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Історії України",
-    "subjectSlug": "istorii-ukrainy",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Щупак"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Історії України» для 9 класу (Щупак, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Історії України 9 клас Щупак 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 93464712,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-594",
+    "id": "book-9-592",
     "slug": "istoriia-ukrainy-9-klas-halimov-2026",
     "urlSlug": "halimov-2026",
     "title": "Історія України 9 клас (Галімов, 2026)",
@@ -14044,7 +13979,29 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-595",
+    "id": "book-9-593",
+    "slug": "istoriia-ukrainy-9-klas-shchupak-2021",
+    "urlSlug": "shchupak-2021-2",
+    "title": "Історія України 9 клас (Щупак, 2021)",
+    "type": "TEXTBOOK",
+    "subjectName": "Історія України",
+    "subjectSlug": "istoriia-ukrainy",
+    "gradeNumbers": [
+      9
+    ],
+    "authorNames": [
+      "Щупак"
+    ],
+    "year": 2021,
+    "part": null,
+    "description": "Офіційний шкільний підручник «Історія України» для 9 класу (Щупак, 2021). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Історії України 9 клас Щупак 2021 в pdf форматі.pdf",
+    "fileSizeBytes": 93464712,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-9-594",
     "slug": "istoriia-ukrainy-9-klas-shchupak-2026-z-vsho",
     "urlSlug": "shchupak-2026-z-vsho",
     "title": "Історія України 9 клас (Щупак, 2026, з ВШО)",
@@ -14066,7 +14023,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-596",
+    "id": "book-9-595",
     "slug": "istoriia-ukrainy-9-klas-shchupak-2026",
     "urlSlug": "shchupak-2026",
     "title": "Історія України 9 клас (Щупак, 2026)",
@@ -14088,7 +14045,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-597",
+    "id": "book-9-596",
     "slug": "mystetstvo-9-klas-kondratova-2026-z-vsho",
     "urlSlug": "kondratova-2026-z-vsho",
     "title": "Мистецтво 9 клас (Кондратова, 2026, з ВШО)",
@@ -14110,7 +14067,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-598",
+    "id": "book-9-597",
     "slug": "mystetstvo-9-klas-masol-2017",
     "urlSlug": "masol-2017",
     "title": "Мистецтво 9 клас (Масол, 2017)",
@@ -14132,7 +14089,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-599",
+    "id": "book-9-598",
     "slug": "mystetstvo-9-klas-masol-2022",
     "urlSlug": "masol-2022-2",
     "title": "Мистецтво 9 клас (Масол, 2022)",
@@ -14154,7 +14111,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-600",
+    "id": "book-9-599",
     "slug": "mystetstvo-9-klas-masol-2026-z-vsho",
     "urlSlug": "masol-2026-z-vsho-2",
     "title": "Мистецтво 9 клас (Масол, 2026, з ВШО)",
@@ -14176,7 +14133,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-601",
+    "id": "book-9-600",
     "slug": "nimetska-mova-9-klas-sotnykova-2023-5-rik-navchannia-2026",
     "urlSlug": "sotnykova-2023-5-rik-navchannia-2026",
     "title": "Німецька мова 9 клас (Сотникова, 2023, 5 рік навчання 2026)",
@@ -14198,95 +14155,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-602",
-    "slug": "osnovy-pravoznavstva-9-klas-vasylkiv-2017",
-    "urlSlug": "vasylkiv-2017",
-    "title": "Основи правознавства 9 клас (Васильків, 2017)",
-    "type": "TEXTBOOK",
-    "subjectName": "Основи правознавства",
-    "subjectSlug": "osnovy-pravoznavstva",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Васильків"
-    ],
-    "year": 2017,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Основи правознавства» для 9 класу (Васильків, 2017). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Основи правознавства 9 клас Васильків 2017 в pdf форматі.pdf",
-    "fileSizeBytes": 13201811,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-603",
-    "slug": "osnovy-pravoznavstva-9-klas-vasylkiv-2022",
-    "urlSlug": "vasylkiv-2022",
-    "title": "Основи правознавства 9 клас (Васильків, 2022)",
-    "type": "TEXTBOOK",
-    "subjectName": "Основи правознавства",
-    "subjectSlug": "osnovy-pravoznavstva",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Васильків"
-    ],
-    "year": 2022,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Основи правознавства» для 9 класу (Васильків, 2022). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Основи правознавства 9 клас Васильків 2022 в pdf форматі.pdf",
-    "fileSizeBytes": 5848615,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-604",
-    "slug": "osnovy-pravoznavstva-9-klas-narovlianskyi-2017",
-    "urlSlug": "narovlianskyi-2017",
-    "title": "Основи правознавства 9 клас (Наровлянський, 2017)",
-    "type": "TEXTBOOK",
-    "subjectName": "Основи правознавства",
-    "subjectSlug": "osnovy-pravoznavstva",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Наровлянський"
-    ],
-    "year": 2017,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Основи правознавства» для 9 класу (Наровлянський, 2017). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Основи правознавства 9 клас Наровлянський 2017 в pdf форматі.pdf",
-    "fileSizeBytes": 6178520,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-605",
-    "slug": "osnovy-pravoznavstva-9-klas-narovlianskyi-2022",
-    "urlSlug": "narovlianskyi-2022",
-    "title": "Основи правознавства 9 клас (Наровлянський, 2022)",
-    "type": "TEXTBOOK",
-    "subjectName": "Основи правознавства",
-    "subjectSlug": "osnovy-pravoznavstva",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Наровлянський"
-    ],
-    "year": 2022,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Основи правознавства» для 9 класу (Наровлянський, 2022). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Основи правознавства 9 клас Наровлянський 2022 в pdf форматі.pdf",
-    "fileSizeBytes": 5056898,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-606",
+    "id": "book-9-601",
     "slug": "pidpryiemnytstvo-i-finansova-hramotnist-9-klas-plastun-2026",
     "urlSlug": "plastun-2026",
     "title": "Підприємництво і фінансова грамотність 9 клас (Пластун, 2026)",
@@ -14308,7 +14177,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-607",
+    "id": "book-9-602",
     "slug": "pidpryiemnytstvo-i-finansova-hramotnist-9-klas-rolik-2026-z-vsho",
     "urlSlug": "rolik-2026-z-vsho",
     "title": "Підприємництво і фінансова грамотність 9 клас (Ролік, 2026, з ВШО)",
@@ -14330,7 +14199,51 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-608",
+    "id": "book-9-603",
+    "slug": "pravoznavstvo-9-klas-vasylkiv-2017",
+    "urlSlug": "vasylkiv-2017",
+    "title": "Правознавство 9 клас (Васильків, 2017)",
+    "type": "TEXTBOOK",
+    "subjectName": "Правознавство",
+    "subjectSlug": "pravoznavstvo",
+    "gradeNumbers": [
+      9
+    ],
+    "authorNames": [
+      "Васильків"
+    ],
+    "year": 2017,
+    "part": null,
+    "description": "Офіційний шкільний підручник «Правознавство» для 9 класу (Васильків, 2017). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Основи правознавства 9 клас Васильків 2017 в pdf форматі.pdf",
+    "fileSizeBytes": 13201811,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-9-604",
+    "slug": "pravoznavstvo-9-klas-vasylkiv-2022",
+    "urlSlug": "vasylkiv-2022",
+    "title": "Правознавство 9 клас (Васильків, 2022)",
+    "type": "TEXTBOOK",
+    "subjectName": "Правознавство",
+    "subjectSlug": "pravoznavstvo",
+    "gradeNumbers": [
+      9
+    ],
+    "authorNames": [
+      "Васильків"
+    ],
+    "year": 2022,
+    "part": null,
+    "description": "Офіційний шкільний підручник «Правознавство» для 9 класу (Васильків, 2022). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Основи правознавства 9 клас Васильків 2022 в pdf форматі.pdf",
+    "fileSizeBytes": 5848615,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-9-605",
     "slug": "pravoznavstvo-9-klas-vasylkiv-2026-z-vsho",
     "urlSlug": "vasylkiv-2026-z-vsho",
     "title": "Правознавство 9 клас (Васильків, 2026, з ВШО)",
@@ -14352,7 +14265,51 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-609",
+    "id": "book-9-606",
+    "slug": "pravoznavstvo-9-klas-narovlianskyi-2017",
+    "urlSlug": "narovlianskyi-2017",
+    "title": "Правознавство 9 клас (Наровлянський, 2017)",
+    "type": "TEXTBOOK",
+    "subjectName": "Правознавство",
+    "subjectSlug": "pravoznavstvo",
+    "gradeNumbers": [
+      9
+    ],
+    "authorNames": [
+      "Наровлянський"
+    ],
+    "year": 2017,
+    "part": null,
+    "description": "Офіційний шкільний підручник «Правознавство» для 9 класу (Наровлянський, 2017). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Основи правознавства 9 клас Наровлянський 2017 в pdf форматі.pdf",
+    "fileSizeBytes": 6178520,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-9-607",
+    "slug": "pravoznavstvo-9-klas-narovlianskyi-2022",
+    "urlSlug": "narovlianskyi-2022",
+    "title": "Правознавство 9 клас (Наровлянський, 2022)",
+    "type": "TEXTBOOK",
+    "subjectName": "Правознавство",
+    "subjectSlug": "pravoznavstvo",
+    "gradeNumbers": [
+      9
+    ],
+    "authorNames": [
+      "Наровлянський"
+    ],
+    "year": 2022,
+    "part": null,
+    "description": "Офіційний шкільний підручник «Правознавство» для 9 класу (Наровлянський, 2022). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Основи правознавства 9 клас Наровлянський 2022 в pdf форматі.pdf",
+    "fileSizeBytes": 5056898,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-9-608",
     "slug": "pravoznavstvo-9-klas-narovlianskyi-2026-z-vsho",
     "urlSlug": "narovlianskyi-2026-z-vsho",
     "title": "Правознавство 9 клас (Наровлянський, 2026, з ВШО)",
@@ -14374,7 +14331,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-610",
+    "id": "book-9-609",
     "slug": "pryrodnychi-nauky-9-klas-mandrenko-2026",
     "urlSlug": "mandrenko-2026-2",
     "title": "Природничі науки 9 клас (Мандренко, 2026)",
@@ -14396,7 +14353,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-611",
+    "id": "book-9-610",
     "slug": "tekhnolohii-9-klas-tereshchuk-2026-z-vsho",
     "urlSlug": "tereshchuk-2026-z-vsho",
     "title": "Технології 9 клас (Терещук, 2026, з ВШО)",
@@ -14418,7 +14375,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-612",
+    "id": "book-9-611",
     "slug": "ukrainska-literatura-9-klas-avramenko-2017",
     "urlSlug": "avramenko-2017",
     "title": "Українська література 9 клас (Авраменко, 2017)",
@@ -14440,7 +14397,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-613",
+    "id": "book-9-612",
     "slug": "ukrainska-literatura-9-klas-avramenko-2022",
     "urlSlug": "avramenko-2022-2",
     "title": "Українська література 9 клас (Авраменко, 2022)",
@@ -14462,7 +14419,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-614",
+    "id": "book-9-613",
     "slug": "ukrainska-literatura-9-klas-avramenko-2026-z-vsho",
     "urlSlug": "avramenko-2026-z-vsho",
     "title": "Українська література 9 клас (Авраменко, 2026, з ВШО)",
@@ -14484,7 +14441,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-615",
+    "id": "book-9-614",
     "slug": "ukrainska-literatura-9-klas-zabolotnyi-2026-z-vsho",
     "urlSlug": "zabolotnyi-2026-z-vsho",
     "title": "Українська література 9 клас (Заболотний, 2026, з ВШО)",
@@ -14506,7 +14463,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-616",
+    "id": "book-9-615",
     "slug": "ukrainska-mova-9-klas-avramenko-2017",
     "urlSlug": "avramenko-2017",
     "title": "Українська мова 9 клас (Авраменко, 2017)",
@@ -14528,7 +14485,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-617",
+    "id": "book-9-616",
     "slug": "ukrainska-mova-9-klas-avramenko-2026-z-vsho",
     "urlSlug": "avramenko-2026-z-vsho",
     "title": "Українська мова 9 клас (Авраменко, 2026, з ВШО)",
@@ -14550,7 +14507,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-618",
+    "id": "book-9-617",
     "slug": "ukrainska-mova-9-klas-zabolotnyi-2017",
     "urlSlug": "zabolotnyi-2017",
     "title": "Українська мова 9 клас (Заболотний, 2017)",
@@ -14572,7 +14529,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-619",
+    "id": "book-9-618",
     "slug": "ukrainska-mova-9-klas-zabolotnyi-2022",
     "urlSlug": "zabolotnyi-2022-2",
     "title": "Українська мова 9 клас (Заболотний, 2022)",
@@ -14594,7 +14551,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-620",
+    "id": "book-9-619",
     "slug": "ukrainska-mova-9-klas-zabolotnyi-2026-z-vsho",
     "urlSlug": "zabolotnyi-2026-z-vsho",
     "title": "Українська мова 9 клас (Заболотний, 2026, з ВШО)",
@@ -14616,7 +14573,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-621",
+    "id": "book-9-620",
     "slug": "fizyka-9-klas-bariakhtar-2022",
     "urlSlug": "bariakhtar-2022",
     "title": "Фізика 9 клас (Бар’яхтар, 2022)",
@@ -14638,7 +14595,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-622",
+    "id": "book-9-621",
     "slug": "fizyka-9-klas-bariakhtar-2023-ch-2",
     "urlSlug": "bariakhtar-2023-ch-2-3",
     "title": "Фізика 9 клас (Бар'яхтар, 2023, Частина 2)",
@@ -14660,7 +14617,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-623",
+    "id": "book-9-622",
     "slug": "fizyka-9-klas-bariakhtar-2026",
     "urlSlug": "bariakhtar-2026",
     "title": "Фізика 9 клас (Бар’яхтар, 2026)",
@@ -14682,7 +14639,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-624",
+    "id": "book-9-623",
     "slug": "frantsuzka-mova-9-klas-chumak-2017",
     "urlSlug": "chumak-2017",
     "title": "Французька мова 9 клас (Чумак, 2017)",
@@ -14704,7 +14661,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-625",
+    "id": "book-9-624",
     "slug": "frantsuzka-mova-9-klas-chumak-2026-z-vsho",
     "urlSlug": "chumak-2026-z-vsho",
     "title": "Французька мова 9 клас (Чумак, 2026, з ВШО)",
@@ -14726,7 +14683,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-626",
+    "id": "book-9-625",
     "slug": "khimiia-9-klas-hryhorovych-2022",
     "urlSlug": "hryhorovych-2022",
     "title": "Хімія 9 клас (Григорович, 2022)",
@@ -14748,7 +14705,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-627",
+    "id": "book-9-626",
     "slug": "khimiia-9-klas-hryhorovych-2026-z-vsho",
     "urlSlug": "hryhorovych-2026-z-vsho",
     "title": "Хімія 9 клас (Григорович, 2026, з ВШО)",
@@ -14770,7 +14727,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-628",
+    "id": "book-9-627",
     "slug": "khimiia-9-klas-midak-2026-z-vsho",
     "urlSlug": "midak-2026-z-vsho",
     "title": "Хімія 9 клас (Мідак, 2026, з ВШО)",
@@ -14792,7 +14749,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-629",
+    "id": "book-9-628",
     "slug": "khimiia-9-klas-midak-2026",
     "urlSlug": "midak-2026",
     "title": "Хімія 9 клас (Мідак, 2026)",
@@ -14814,7 +14771,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-630",
+    "id": "book-10-629",
     "slug": "alhebra-10-klas-ister-2018",
     "urlSlug": "ister-2018",
     "title": "Алгебра 10 клас (Істер, 2018)",
@@ -14836,7 +14793,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-631",
+    "id": "book-10-630",
     "slug": "alhebra-10-klas-merzliak-2018",
     "urlSlug": "merzliak-2018",
     "title": "Алгебра 10 клас (Мерзляк, 2018)",
@@ -14858,7 +14815,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-632",
+    "id": "book-10-631",
     "slug": "anhliiska-mova-10-klas-burenko-2018",
     "urlSlug": "burenko-2018",
     "title": "Англійська мова 10 клас (Буренко, 2018)",
@@ -14880,7 +14837,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-633",
+    "id": "book-10-632",
     "slug": "anhliiska-mova-10-klas-karpiuk-2018",
     "urlSlug": "karpiuk-2018-2",
     "title": "Англійська мова 10 клас (Карпюк, 2018)",
@@ -14902,7 +14859,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-634",
+    "id": "book-10-633",
     "slug": "biolohiia-i-ekolohiia-10-klas-zadorozhnyi-2018-profilnyi-riven",
     "urlSlug": "zadorozhnyi-2018-profilnyi-riven",
     "title": "Біологія і екологія 10 клас (Задорожний, 2018, профільний рівень)",
@@ -14924,7 +14881,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-635",
+    "id": "book-10-634",
     "slug": "biolohiia-i-ekolohiia-10-klas-zadorozhnyi-2018-riven-standartu",
     "urlSlug": "zadorozhnyi-2018-riven-standartu",
     "title": "Біологія і екологія 10 клас (Задорожний, 2018, рівень стандарту)",
@@ -14946,7 +14903,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-636",
+    "id": "book-10-635",
     "slug": "biolohiia-i-ekolohiia-10-klas-sobol-2018",
     "urlSlug": "sobol-2018",
     "title": "Біологія і екологія 10 клас (Соболь, 2018)",
@@ -14968,7 +14925,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-637",
+    "id": "book-10-636",
     "slug": "vsesvitnia-istoriia-10-klas-hisem-2018-prof",
     "urlSlug": "hisem-2018-prof",
     "title": "Всесвітня історія 10 клас (Гісем, 2018, Профільний рівень)",
@@ -14990,7 +14947,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-638",
+    "id": "book-10-637",
     "slug": "vsesvitnia-istoriia-10-klas-hisem-2018-stand",
     "urlSlug": "hisem-2018-stand",
     "title": "Всесвітня історія 10 клас (Гісем, 2018, Рівень стандарту)",
@@ -15012,7 +14969,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-639",
+    "id": "book-10-638",
     "slug": "vsesvitnia-istoriia-10-klas-shchupak-2018",
     "urlSlug": "shchupak-2018",
     "title": "Всесвітня історія 10 клас (Щупак, 2018)",
@@ -15034,7 +14991,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-640",
+    "id": "book-10-639",
     "slug": "vsesvitnia-istoriia-10-klas-shchupak-2023",
     "urlSlug": "shchupak-2023",
     "title": "Всесвітня історія 10 клас (Щупак, 2023)",
@@ -15056,7 +15013,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-641",
+    "id": "book-10-640",
     "slug": "heohrafiia-10-klas-boiko-2018",
     "urlSlug": "boiko-2018",
     "title": "Географія 10 клас (Бойко, 2018)",
@@ -15078,7 +15035,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-642",
+    "id": "book-10-641",
     "slug": "heohrafiia-10-klas-boiko-2024",
     "urlSlug": "boiko-2024",
     "title": "Географія 10 клас (Бойко, 2024)",
@@ -15100,7 +15057,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-643",
+    "id": "book-10-642",
     "slug": "heohrafiia-10-klas-kobernik-2018",
     "urlSlug": "kobernik-2018",
     "title": "Географія 10 клас (Кобернік, 2018)",
@@ -15122,7 +15079,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-644",
+    "id": "book-10-643",
     "slug": "heohrafiia-10-klas-kobernik-2024",
     "urlSlug": "kobernik-2024",
     "title": "Географія 10 клас (Кобернік, 2024)",
@@ -15144,7 +15101,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-645",
+    "id": "book-10-644",
     "slug": "heometriia-10-klas-ister-2018",
     "urlSlug": "ister-2018",
     "title": "Геометрія 10 клас (Істер, 2018)",
@@ -15166,7 +15123,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-646",
+    "id": "book-10-645",
     "slug": "heometriia-10-klas-merzliak-2018",
     "urlSlug": "merzliak-2018",
     "title": "Геометрія 10 клас (Мерзляк, 2018)",
@@ -15188,7 +15145,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-647",
+    "id": "book-10-646",
     "slug": "hromadianska-osvita-10-klas-hisem-2018",
     "urlSlug": "hisem-2018",
     "title": "Громадянська освіта 10 клас (Гісем, 2018)",
@@ -15210,7 +15167,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-648",
+    "id": "book-10-647",
     "slug": "ekonomika-10-klas-krupska-2018",
     "urlSlug": "krupska-2018",
     "title": "Економіка 10 клас (Крупська, 2018)",
@@ -15232,7 +15189,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-649",
+    "id": "book-10-648",
     "slug": "zarubizhna-literatura-10-klas-kovbasenko-2018",
     "urlSlug": "kovbasenko-2018",
     "title": "Зарубіжна література 10 клас (Ковбасенко, 2018)",
@@ -15254,7 +15211,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-650",
+    "id": "book-10-649",
     "slug": "zakhyst-vitchyzny-10-klas-herasymiv-2018",
     "urlSlug": "herasymiv-2018",
     "title": "Захист Вітчизни 10 клас (Герасимів, 2018)",
@@ -15276,7 +15233,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-651",
+    "id": "book-10-650",
     "slug": "zakhyst-vitchyzny-10-klas-hudyma-2018",
     "urlSlug": "hudyma-2018",
     "title": "Захист Вітчизни 10 клас (Гудима, 2018)",
@@ -15298,7 +15255,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-652",
+    "id": "book-10-651",
     "slug": "istoriia-ukrainy-10-klas-hisem-2018",
     "urlSlug": "hisem-2018",
     "title": "Історія України 10 клас (Гісем, 2018)",
@@ -15320,7 +15277,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-653",
+    "id": "book-10-652",
     "slug": "istoriia-ukraina-i-svit-10-klas-hisem-2018",
     "urlSlug": "hisem-2018",
     "title": "Історія: Україна і світ 10 клас (Гісем, 2018)",
@@ -15342,7 +15299,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-654",
+    "id": "book-10-653",
     "slug": "matematyka-10-klas-ister-2018",
     "urlSlug": "ister-2018",
     "title": "Математика 10 клас (Істер, 2018)",
@@ -15364,7 +15321,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-655",
+    "id": "book-10-654",
     "slug": "matematyka-10-klas-merzliak-2018",
     "urlSlug": "merzliak-2018",
     "title": "Математика 10 клас (Мерзляк, 2018)",
@@ -15386,7 +15343,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-656",
+    "id": "book-10-655",
     "slug": "nimetska-mova-10-klas-sotnykova-2018-6-rik",
     "urlSlug": "sotnykova-2018-6-rik",
     "title": "Німецька мова 10 клас (Сотникова, 2018, 6 рік)",
@@ -15408,7 +15365,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-657",
+    "id": "book-10-656",
     "slug": "pravoznavstvo-10-klas-narovlianskyi-2018",
     "urlSlug": "narovlianskyi-2018",
     "title": "Правознавство 10 клас (Наровлянський, 2018)",
@@ -15430,7 +15387,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-658",
+    "id": "book-10-657",
     "slug": "ukrainska-literatura-10-klas-avramenko-2018",
     "urlSlug": "avramenko-2018",
     "title": "Українська література 10 клас (Авраменко, 2018)",
@@ -15452,7 +15409,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-659",
+    "id": "book-10-658",
     "slug": "ukrainska-mova-10-klas-avramenko-2018",
     "urlSlug": "avramenko-2018",
     "title": "Українська мова 10 клас (Авраменко, 2018)",
@@ -15474,7 +15431,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-660",
+    "id": "book-10-659",
     "slug": "ukrainska-mova-10-klas-hlazova-2018",
     "urlSlug": "hlazova-2018",
     "title": "Українська мова 10 клас (Глазова, 2018)",
@@ -15496,7 +15453,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-661",
+    "id": "book-10-660",
     "slug": "ukrainska-mova-10-klas-zabolotnyi-2018",
     "urlSlug": "zabolotnyi-2018",
     "title": "Українська мова 10 клас (Заболотний, 2018)",
@@ -15518,7 +15475,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-662",
+    "id": "book-10-661",
     "slug": "fizyka-10-klas-bariakhtar-2018",
     "urlSlug": "bariakhtar-2018",
     "title": "Фізика 10 клас (Бар’яхтар, 2018)",
@@ -15540,7 +15497,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-663",
+    "id": "book-10-662",
     "slug": "khimiia-10-klas-hryhorovych-2018",
     "urlSlug": "hryhorovych-2018",
     "title": "Хімія 10 клас (Григорович, 2018)",
@@ -15562,7 +15519,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-664",
+    "id": "book-10-663",
     "slug": "khimiia-10-klas-popel-2018",
     "urlSlug": "popel-2018",
     "title": "Хімія 10 клас (Попель, 2018)",
@@ -15584,7 +15541,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-665",
+    "id": "book-10-664",
     "slug": "khimiia-10-klas-savchyn-2018",
     "urlSlug": "savchyn-2018",
     "title": "Хімія 10 клас (Савчин, 2018)",
@@ -15606,7 +15563,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-666",
+    "id": "book-10-665",
     "slug": "khimiia-10-klas-yaroshenko-2018",
     "urlSlug": "yaroshenko-2018",
     "title": "Хімія 10 клас (Ярошенко, 2018)",
@@ -15628,7 +15585,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-667",
+    "id": "book-11-666",
     "slug": "alhebra-11-klas-ister-2019",
     "urlSlug": "ister-2019",
     "title": "Алгебра 11 клас (Істер, 2019)",
@@ -15650,7 +15607,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-668",
+    "id": "book-11-667",
     "slug": "alhebra-11-klas-merzliak-2019-pohlyblene",
     "urlSlug": "merzliak-2019-pohlyblene",
     "title": "Алгебра 11 клас (Мерзляк, 2019, поглиблене)",
@@ -15672,7 +15629,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-669",
+    "id": "book-11-668",
     "slug": "alhebra-11-klas-merzliak-2019",
     "urlSlug": "merzliak-2019",
     "title": "Алгебра 11 клас (Мерзляк, 2019)",
@@ -15694,7 +15651,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-670",
+    "id": "book-11-669",
     "slug": "anhliiska-mova-11-klas-burenko-2019",
     "urlSlug": "burenko-2019",
     "title": "Англійська мова 11 клас (Буренко, 2019)",
@@ -15716,7 +15673,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-671",
+    "id": "book-11-670",
     "slug": "anhliiska-mova-11-klas-karpiuk-2019",
     "urlSlug": "karpiuk-2019",
     "title": "Англійська мова 11 клас (Карпюк, 2019)",
@@ -15738,7 +15695,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-672",
+    "id": "book-11-671",
     "slug": "astronomiia-11-klas-pryshliak-2019-prof",
     "urlSlug": "pryshliak-2019-prof",
     "title": "Астрономія 11 клас (Пришляк, 2019, Профільний рівень)",
@@ -15760,7 +15717,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-673",
+    "id": "book-11-672",
     "slug": "astronomiia-11-klas-pryshliak-2019",
     "urlSlug": "pryshliak-2019",
     "title": "Астрономія 11 клас (Пришляк, 2019)",
@@ -15782,7 +15739,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-674",
+    "id": "book-11-673",
     "slug": "biolohiia-11-klas-zadorozhnyi-2019-prof",
     "urlSlug": "zadorozhnyi-2019-prof",
     "title": "Біологія 11 клас (Задорожний, 2019, Профільний рівень)",
@@ -15804,7 +15761,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-675",
+    "id": "book-11-674",
     "slug": "biolohiia-11-klas-sobol-2019",
     "urlSlug": "sobol-2019",
     "title": "Біологія 11 клас (Соболь, 2019)",
@@ -15826,7 +15783,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-676",
+    "id": "book-11-675",
     "slug": "biolohiia-11-klas-shalamov-2019",
     "urlSlug": "shalamov-2019",
     "title": "Біологія 11 клас (Шаламов, 2019)",
@@ -15848,7 +15805,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-677",
+    "id": "book-11-676",
     "slug": "vsesvitnia-istoriia-11-klas-hisem-2019-prof",
     "urlSlug": "hisem-2019-prof",
     "title": "Всесвітня історія 11 клас (Гісем, 2019, Профільний рівень)",
@@ -15870,7 +15827,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-678",
+    "id": "book-11-677",
     "slug": "vsesvitnia-istoriia-11-klas-hisem-2019-stand",
     "urlSlug": "hisem-2019-stand",
     "title": "Всесвітня історія 11 клас (Гісем, 2019, Рівень стандарту)",
@@ -15892,7 +15849,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-679",
+    "id": "book-11-678",
     "slug": "vsesvitnia-istoriia-11-klas-shchupak-2019-riven-standartu",
     "urlSlug": "shchupak-2019-riven-standartu",
     "title": "Всесвітня історія 11 клас (Щупак, 2019, (рівень стандарту))",
@@ -15914,7 +15871,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-680",
+    "id": "book-11-679",
     "slug": "vsesvitnia-istoriia-11-klas-shchupak-2024-riven-standartu",
     "urlSlug": "shchupak-2024-riven-standartu",
     "title": "Всесвітня історія 11 клас (Щупак, 2024, (рівень стандарту))",
@@ -15936,7 +15893,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-681",
+    "id": "book-11-680",
     "slug": "heohrafiia-11-klas-kobernik-2019",
     "urlSlug": "kobernik-2019",
     "title": "Географія 11 клас (Кобернік, 2019)",
@@ -15958,7 +15915,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-682",
+    "id": "book-11-681",
     "slug": "heometriia-11-klas-ister-2019",
     "urlSlug": "ister-2019",
     "title": "Геометрія 11 клас (Істер, 2019)",
@@ -15980,7 +15937,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-683",
+    "id": "book-11-682",
     "slug": "heometriia-11-klas-merzliak-2019-pohlyblene",
     "urlSlug": "merzliak-2019-pohlyblene",
     "title": "Геометрія 11 клас (Мерзляк, 2019, поглиблене)",
@@ -16002,7 +15959,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-684",
+    "id": "book-11-683",
     "slug": "heometriia-11-klas-merzliak-2019",
     "urlSlug": "merzliak-2019",
     "title": "Геометрія 11 клас (Мерзляк, 2019)",
@@ -16024,7 +15981,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-685",
+    "id": "book-11-684",
     "slug": "ekonomika-11-klas-krupska-2019",
     "urlSlug": "krupska-2019",
     "title": "Економіка 11 клас (Крупська, 2019)",
@@ -16046,7 +16003,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-686",
+    "id": "book-11-685",
     "slug": "zarubizhna-literatura-11-klas-isaieva-2019",
     "urlSlug": "isaieva-2019",
     "title": "Зарубіжна література 11 клас (Ісаєва, 2019)",
@@ -16068,7 +16025,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-687",
+    "id": "book-11-686",
     "slug": "zarubizhna-literatura-11-klas-kovbasenko-2019",
     "urlSlug": "kovbasenko-2019",
     "title": "Зарубіжна література 11 клас (Ковбасенко, 2019)",
@@ -16090,7 +16047,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-688",
+    "id": "book-11-687",
     "slug": "zakhyst-vitchyzny-11-klas-hudyma-2019",
     "urlSlug": "hudyma-2019",
     "title": "Захист Вітчизни 11 клас (Гудима, 2019)",
@@ -16112,7 +16069,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-689",
+    "id": "book-11-688",
     "slug": "informatyka-11-klas-rudenko-2019",
     "urlSlug": "rudenko-2019",
     "title": "Інформатика 11 клас (Руденко, 2019)",
@@ -16134,29 +16091,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-690",
-    "slug": "istorii-ukrainy-11-klas-hisem-2019-stand",
-    "urlSlug": "hisem-2019-stand",
-    "title": "Історії України 11 клас (Гісем, 2019, Рівень стандарту)",
-    "type": "TEXTBOOK",
-    "subjectName": "Історії України",
-    "subjectSlug": "istorii-ukrainy",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Гісем"
-    ],
-    "year": 2019,
-    "part": "Рівень стандарту",
-    "description": "Офіційний шкільний підручник «Історії України» для 11 класу (Гісем, 2019, Рівень стандарту). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Історії України 11 клас Гісем 2019 станд в pdf форматі.pdf",
-    "fileSizeBytes": 4638434,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-691",
+    "id": "book-11-689",
     "slug": "istoriia-ukrainy-11-klas-vlasov-2019-profilnyi-riven",
     "urlSlug": "vlasov-2019-profilnyi-riven",
     "title": "Історія України 11 клас (Власов, 2019, (профільний рівень))",
@@ -16178,7 +16113,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-692",
+    "id": "book-11-690",
     "slug": "istoriia-ukrainy-11-klas-vlasov-2024-profilnyi-riven",
     "urlSlug": "vlasov-2024-profilnyi-riven",
     "title": "Історія України 11 клас (Власов, 2024, (профільний рівень))",
@@ -16200,7 +16135,29 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-693",
+    "id": "book-11-691",
+    "slug": "istoriia-ukrainy-11-klas-hisem-2019-stand",
+    "urlSlug": "hisem-2019-stand",
+    "title": "Історія України 11 клас (Гісем, 2019, Рівень стандарту)",
+    "type": "TEXTBOOK",
+    "subjectName": "Історія України",
+    "subjectSlug": "istoriia-ukrainy",
+    "gradeNumbers": [
+      11
+    ],
+    "authorNames": [
+      "Гісем"
+    ],
+    "year": 2019,
+    "part": "Рівень стандарту",
+    "description": "Офіційний шкільний підручник «Історія України» для 11 класу (Гісем, 2019, Рівень стандарту). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Скачати підручник Історії України 11 клас Гісем 2019 станд в pdf форматі.pdf",
+    "fileSizeBytes": 4638434,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-11-692",
     "slug": "matematyka-11-klas-bevz-2019",
     "urlSlug": "bevz-2019",
     "title": "Математика 11 клас (Бевз, 2019)",
@@ -16222,7 +16179,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-694",
+    "id": "book-11-693",
     "slug": "matematyka-11-klas-ister-2019",
     "urlSlug": "ister-2019",
     "title": "Математика 11 клас (Істер, 2019)",
@@ -16244,7 +16201,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-695",
+    "id": "book-11-694",
     "slug": "matematyka-11-klas-merzliak-2019",
     "urlSlug": "merzliak-2019",
     "title": "Математика 11 клас (Мерзляк, 2019)",
@@ -16266,7 +16223,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-696",
+    "id": "book-11-695",
     "slug": "nimetska-mova-11-klas-sotnykova-2019-11-y-rik",
     "urlSlug": "sotnykova-2019-11-y-rik",
     "title": "Німецька мова 11 клас (Сотникова, 2019, 11-й рік навчання)",
@@ -16288,7 +16245,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-697",
+    "id": "book-11-696",
     "slug": "pravoznavstvo-11-klas-narovlianskyi-2019",
     "urlSlug": "narovlianskyi-2019",
     "title": "Правознавство 11 клас (Наровлянський, 2019)",
@@ -16310,7 +16267,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-698",
+    "id": "book-11-697",
     "slug": "ukrainska-literatura-11-klas-avramenko-2019",
     "urlSlug": "avramenko-2019",
     "title": "Українська література 11 клас (Авраменко, 2019)",
@@ -16332,7 +16289,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-699",
+    "id": "book-11-698",
     "slug": "ukrainska-mova-11-klas-avramenko-2019",
     "urlSlug": "avramenko-2019",
     "title": "Українська мова 11 клас (Авраменко, 2019)",
@@ -16354,7 +16311,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-700",
+    "id": "book-11-699",
     "slug": "ukrainska-mova-11-klas-zabolotnyi-2019",
     "urlSlug": "zabolotnyi-2019",
     "title": "Українська мова 11 клас (Заболотний, 2019)",
@@ -16376,7 +16333,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-701",
+    "id": "book-11-700",
     "slug": "fizyka-11-klas-bariakhtar-2019",
     "urlSlug": "bariakhtar-2019",
     "title": "Фізика 11 клас (Бар'яхтар, 2019)",
@@ -16398,7 +16355,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-702",
+    "id": "book-11-701",
     "slug": "khimiia-11-klas-hryhorovych-2019",
     "urlSlug": "hryhorovych-2019",
     "title": "Хімія 11 клас (Григорович, 2019)",
@@ -16420,7 +16377,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-703",
+    "id": "book-11-702",
     "slug": "khimiia-11-klas-popel-2019",
     "urlSlug": "popel-2019",
     "title": "Хімія 11 клас (Попель, 2019)",
@@ -16442,7 +16399,7 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-11-704",
+    "id": "book-11-703",
     "slug": "khimiia-11-klas-yaroshenko-2019",
     "urlSlug": "yaroshenko-2019",
     "title": "Хімія 11 клас (Ярошенко, 2019)",

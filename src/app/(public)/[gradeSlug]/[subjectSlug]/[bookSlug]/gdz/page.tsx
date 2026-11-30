@@ -7,7 +7,7 @@ import { GdzGrid } from "@/components/public/gdz-grid";
 import { SubjectPatternBackground } from "@/components/public/subject-pattern-bg";
 import { getBookDetail } from "@/lib/catalog";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 300;
 
 export async function generateMetadata({
   params,
@@ -58,7 +58,7 @@ export default async function BookGdzIndexPage({
             <p className="mt-1 text-sm text-[var(--text-muted)]">
               {totalTasks > 0
                 ? `Доступно розв'язків: ${totalTasks}`
-                : "Розв'язки до цієї книги ще додаються через адмін-панель"}
+                : "Розв'язки до цієї книги ще готуються"}
             </p>
           </div>
           <Link
@@ -81,7 +81,7 @@ export default async function BookGdzIndexPage({
         <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-8 text-center">
           <h2 className="text-base font-bold">Для цієї книги ще немає завантажених ГДЗ</h2>
           <p className="mt-1 text-sm text-[var(--text-muted)]">
-            Масове завантаження зображень розв&apos;язків через адмін-панель з&apos;явиться на Етапі 4.
+            Розв&apos;язки для цієї книги з&apos;являться найближчим часом.
             Поки що ти можеш читати сам підручник онлайн.
           </p>
           <Link

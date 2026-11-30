@@ -200,8 +200,8 @@ function mapFallbackBook(
     year: b.year,
     part: b.part,
     description: b.description,
-    coverUrl: null,
-    coverThumbUrl: null,
+    coverUrl: hasR2 ? `${R2_PUBLIC_URL}/covers/${b.slug}.jpg` : null,
+    coverThumbUrl: hasR2 ? `${R2_PUBLIC_URL}/covers/${b.slug}.thumb.jpg` : null,
     pdfUrl: hasR2 ? `${R2_PUBLIC_URL}/books/${b.slug}.pdf` : `/api/books/${b.slug}/pdf`,
     pdfPagesCount: 0,
     pdfStatus: "NONE",
@@ -215,7 +215,7 @@ function mapFallbackBook(
     publisherName: null,
     fileName: b.fileName,
     fileSizeBytes: b.fileSizeBytes,
-    hasPdf: hasLocal || hasR2 || Boolean(b.fileName),
+    hasPdf: hasLocal || hasR2,
   };
 }
 
@@ -288,7 +288,10 @@ async function tryGetDbBooks(whereExtra?: Record<string, unknown>): Promise<Cata
         publisherName: row.publisher?.name ?? null,
         fileName: fb?.fileName ?? null,
         fileSizeBytes: fb?.fileSizeBytes ?? null,
-        hasPdf: Boolean(row.pdfUrl || fb?.fileName),
+        hasPdf: Boolean(
+          (row.pdfUrl && /^https?:\/\//i.test(row.pdfUrl)) ||
+            resolveLocalPdfPath(fb?.fileName ?? null)
+        ),
       };
     });
 
@@ -678,12 +681,13 @@ export async function getHomeCatalogData(): Promise<{
   const books = await getAllPublishedBooks();
   const grades = computeGradesFromBooks(books);
   const subjects8 = computeSubjectsFromBooks(books, 8);
+  const availableBooks = books.filter((b) => b.hasPdf);
 
-  const popularBooks = [...books]
+  const popularBooks = [...availableBooks]
     .sort((a, b) => b.viewsCount - a.viewsCount || a.title.localeCompare(b.title, "uk"))
     .slice(0, 8);
 
-  const newestBooks = [...books]
+  const newestBooks = [...availableBooks]
     .sort((a, b) => b.year - a.year || b.id.localeCompare(a.id))
     .slice(0, 8);
 
@@ -692,8 +696,8 @@ export async function getHomeCatalogData(): Promise<{
     subjects8,
     popularBooks,
     newestBooks,
-    totalBooks: books.length,
-    totalSubjects: subjects8.length,
+    totalBooks: availableBooks.length,
+    totalSubjects: REAL_SUBJECTS.length,
   };
 }
 
@@ -799,8 +803,4 @@ export async function getBooksBySlugs(slugs: string[]): Promise<CatalogBook[]> {
     .filter((b): b is CatalogBook => Boolean(b));
 }
 
-export function formatFileSize(bytes: number | null): string {
-  if (!bytes || bytes <= 0) return "";
-  const mb = bytes / (1024 * 1024);
-  return `${mb.toFixed(1)} МБ`;
-}
+export { formatFileSize } from "./format";

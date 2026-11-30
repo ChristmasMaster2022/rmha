@@ -14,7 +14,7 @@ import {
 import { isDatabaseConfigured, prisma } from "@/lib/db";
 
 const loginSchema = z.object({
-  email: z.string().trim().email("Вкажіть коректний email"),
+  email: z.string().trim().min(1, "Вкажіть логін або email"),
   password: z.string().min(1, "Введіть пароль"),
 });
 
@@ -47,7 +47,8 @@ export async function POST(request: NextRequest) {
     );
   }
 
-  const email = parsed.data.email.toLowerCase();
+  const rawLogin = parsed.data.email.toLowerCase();
+  const email = rawLogin.includes("@") ? rawLogin : `${rawLogin}@rmha.local`;
   const ip = getClientIp(request);
   const rateKey = `${ip}:${email}`;
 

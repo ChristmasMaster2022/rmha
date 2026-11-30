@@ -18,7 +18,15 @@ const SUBJECT_TYPO_MAP: Record<string, string> = {
   "Всесвітня історія мова": "Всесвітня історія",
   "Історія Україна і світ": "Історія: Україна і світ",
   "Українська мова, українська та зарубіжна література": "Українська мова та літератури",
+  "Українська мова, укр. та зар. літ.": "Українська мова та літератури",
+  "Історії України": "Історія України",
+  "Основи правознавства": "Правознавство",
 };
+
+function normalizeSubject(raw: string): string {
+  const cleaned = raw.replace(/[’ʼ`]/g, "'").replace(/\s+/g, " ").trim();
+  return SUBJECT_TYPO_MAP[cleaned] ?? cleaned;
+}
 
 function normalizePart(rawPart: string | undefined): string | null {
   if (!rawPart) return null;
@@ -54,15 +62,15 @@ export function parsePdfBookFilename(fileName: string): ParsedPdfBookFilename | 
   const baseName = fileName.split(/[/\\]/).pop()?.trim() ?? "";
   if (!baseName.toLowerCase().endsWith(".pdf")) return null;
   if (/^завантажити\.pdf$/i.test(baseName)) return null;
+  const matchName = baseName.replace(/\s+в\s+pdf\s+форматі(?=\s|\.pdf$)/gi, "");
 
-  // 1. Оригінальний суворий формат (зберігає 100% сумісність slug для вже існуючих 86 книг)
-  const strictMatch = baseName.match(
+  // 1. Оригінальний суворий формат (зберігає 100% сумісність slug для вже існуючих книг)
+  const strictMatch = matchName.match(
     /^(?:Завантажити|Переглянути)\s+підручник\s+(.+?)\s+(\d{1,2})\s+клас\s+([^\d]+?)\s+(\d{4})(?:\s+(.+))?\.pdf$/i
   );
 
-  if (strictMatch && !/(?:^|\s)в\s+pdf\s+форматі$/i.test(strictMatch[5] ?? "")) {
-    const rawSubject = strictMatch[1].trim().replace(/\s+/g, " ");
-    const subjectName = SUBJECT_TYPO_MAP[rawSubject] ?? rawSubject;
+  if (strictMatch) {
+    const subjectName = normalizeSubject(strictMatch[1]);
     const gradeNumber = Number.parseInt(strictMatch[2], 10);
     const authorSurname = strictMatch[3].trim().replace(/\s+/g, " ");
     const year = Number.parseInt(strictMatch[4], 10);
@@ -94,7 +102,7 @@ export function parsePdfBookFilename(fileName: string): ParsedPdfBookFilename | 
   }
 
   // 2. Розширений формат для всієї колекції 1–11 класів
-  let clean = baseName.slice(0, -4).trim();
+  let clean = matchName.slice(0, -4).trim();
   clean = clean.replace(/^(?:Завантажити|Переглянути|Скачати)\s+підручник\s+/i, "");
   clean = clean.replace(/^Підручник\s+/i, "");
   clean = clean.replace(/\s+в\s+pdf\s+форматі$/i, "").trim();
@@ -152,7 +160,7 @@ export function parsePdfBookFilename(fileName: string): ParsedPdfBookFilename | 
     rawSuffix = rawSuffix ? `${rawSuffix} ${partTag}` : partTag;
   }
 
-  const subjectName = SUBJECT_TYPO_MAP[rawSubject] ?? rawSubject;
+  const subjectName = normalizeSubject(rawSubject);
   const part = normalizePart(rawSuffix || undefined);
 
   const subjectSlug = slugifyUk(subjectName);

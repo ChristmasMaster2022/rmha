@@ -42,6 +42,11 @@ const SLUG_TO_VARIANT: Record<string, SubjectPatternVariant> = {
   "biolohiia-i-ekolohiia": "biology",
   "pryrodnychi-nauky": "biology",
   "piznaiemo-pryrodu": "biology",
+  dovkillia: "biology",
+  pryrodoznavstvo: "biology",
+  "osnovy-zdorovia": "finance",
+  "doslidzhuiemo-istoriiu-i-suspilstvo": "history",
+  "istoriia-ukrainy-vsesvitnia-istoriia": "history",
 
   // Географія та ЯДС
   heohrafiia: "geography",

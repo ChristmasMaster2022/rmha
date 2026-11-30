@@ -47,6 +47,11 @@ const SUBJECT_VISUALS: Record<string, { color: string; icon: string; sortOrder: 
   "Правознавство": { color: "#475569", icon: "Scale", sortOrder: 38 },
   "Астрономія": { color: "#0369A1", icon: "Atom", sortOrder: 39 },
   "Економіка": { color: "#3F6212", icon: "Coins", sortOrder: 40 },
+  "Довкілля": { color: "#15803D", icon: "Sprout", sortOrder: 41 },
+  "Природознавство": { color: "#15803D", icon: "Sprout", sortOrder: 42 },
+  "Основи здоров'я": { color: "#0F766E", icon: "HeartPulse", sortOrder: 43 },
+  "Досліджуємо історію і суспільство": { color: "#A16207", icon: "Landmark", sortOrder: 44 },
+  "Історія України. Всесвітня історія": { color: "#A16207", icon: "ScrollText", sortOrder: 45 },
 };
 
 function collectPdfFiles(rootDir: string): { fullPath: string; fileName: string; relPath: string }[] {

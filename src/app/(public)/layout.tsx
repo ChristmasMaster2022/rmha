@@ -1,3 +1,4 @@
+import { AdminSidebarPanel } from "@/components/public/admin-sidebar-panel";
 import { MobileBottomNav } from "@/components/public/mobile-bottom-nav";
 import { SiteFooter } from "@/components/public/site-footer";
 import { SiteHeader } from "@/components/public/site-header";
@@ -11,6 +12,7 @@ export default function PublicLayout({ children }: { children: React.ReactNode }
       </main>
       <SiteFooter />
       <MobileBottomNav />
+      <AdminSidebarPanel />
     </div>
   );
 }

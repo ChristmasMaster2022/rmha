@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BookCard } from "@/components/public/book-card";
 import { Breadcrumbs } from "@/components/public/breadcrumbs";
+import { JsonLd } from "@/components/public/json-ld";
 import { SubjectIcon } from "@/components/public/subject-icon";
 import {
   getGradeBySlug,
@@ -10,7 +11,7 @@ import {
   searchCatalog,
 } from "@/lib/catalog";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 300;
 
 export async function generateMetadata({
   params,
@@ -24,6 +25,7 @@ export async function generateMetadata({
   return {
     title: `${grade.name} — підручники, робочі зошити та ГДЗ`,
     description: `Усі предмети та шкільні підручники для ${grade.number} класу на сайті RMHA.`,
+    alternates: { canonical: `/${grade.slug}` },
   };
 }
 
@@ -47,8 +49,20 @@ export default async function GradePage({
     searchCatalog({ grade: grade.number, limit: 12 }),
   ]);
 
+  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://rmha-one.vercel.app").replace(/\/+$/, "");
+
   return (
     <div className="space-y-8">
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Головна", item: `${siteUrl}/` },
+            { "@type": "ListItem", position: 2, name: grade.name, item: `${siteUrl}/${grade.slug}` },
+          ],
+        }}
+      />
       <Breadcrumbs
         items={[
           { label: "Головна", href: "/" },
@@ -117,13 +131,13 @@ export default async function GradePage({
         <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-8 text-center">
           <h2 className="text-lg font-bold">Книги для {grade.name} ще не додані</h2>
           <p className="mt-1 text-sm text-[var(--text-muted)]">
-            Наразі наповнено повний 8 клас (86 підручників). Інші класи можна додавати через адмін-панель.
+            Матеріали для цього класу ще готуються до публікації.
           </p>
           <Link
-            href="/8-klas"
+            href="/poshuk"
             className="tap-target mt-5 inline-flex items-center rounded-xl bg-[var(--accent)] px-5 text-sm font-semibold text-white hover:bg-[var(--accent-hover)]"
           >
-            Перейти до 8 класу
+            Перейти до пошуку
           </Link>
         </div>
       )}

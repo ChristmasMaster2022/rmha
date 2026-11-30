@@ -56,7 +56,7 @@ export default function AdminLoginPage() {
             </label>
             <input
               id="admin-email"
-              type="email"
+              type="text"
               required
               autoComplete="email"
               value={email}

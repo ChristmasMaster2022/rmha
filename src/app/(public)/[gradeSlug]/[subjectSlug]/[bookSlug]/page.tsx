@@ -10,7 +10,7 @@ import { JsonLd } from "@/components/public/json-ld";
 import { SubjectPatternBackground } from "@/components/public/subject-pattern-bg";
 import { formatFileSize, getBookDetail } from "@/lib/catalog";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 300;
 
 export async function generateMetadata({
   params,
@@ -26,6 +26,7 @@ export async function generateMetadata({
     description:
       book.description ||
       `${book.title}: читати підручник онлайн, скачати PDF або переглянути готові домашні завдання.`,
+    alternates: { canonical: `/${gradeSlug}/${subjectSlug}/${book.urlSlug}` },
   };
 }
 
@@ -258,8 +259,7 @@ export default async function BookDetailPage({
         <section className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-6">
           <h2 className="text-base font-bold">Розв&apos;язки (ГДЗ) до цього підручника</h2>
           <p className="mt-1 text-sm text-[var(--text-muted)]">
-            Готові домашні завдання до цієї книги ще не додано — їх можна масово завантажити через
-            адмін-панель, перетягнувши зображення завдань. Поки що доступний сам підручник у PDF.
+            Готові домашні завдання до цієї книги ще готуються. Поки що доступний сам підручник у PDF.
           </p>
         </section>
       )}

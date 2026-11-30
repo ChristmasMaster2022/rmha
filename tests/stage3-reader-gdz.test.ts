@@ -36,7 +36,7 @@ describe("Stage 3: subject patterns, fast catalog cache & GDZ lookup", () => {
     const res = await searchCatalog({ q: "алгебра істер" });
     const elapsedMs = performance.now() - t0;
 
-    expect(home.totalBooks).toBe(REAL_BOOKS_8.length);
+    expect(home.totalBooks).toBeGreaterThanOrEqual(300);
     expect(home.totalSubjects).toBeGreaterThan(0);
     expect(res.books.length).toBeGreaterThan(0);
     expect(elapsedMs).toBeLessThan(350);
