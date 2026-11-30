@@ -6,6 +6,7 @@ import {
   REAL_GRADES,
   REAL_SUBJECTS,
 } from "../src/lib/catalog-8-klas";
+import { REAL_GDZ_BY_BOOK_SLUG } from "../src/lib/gdz-data";
 
 const prisma = new PrismaClient();
 
@@ -105,6 +106,35 @@ async function main() {
         await prisma.bookAuthor.create({
           data: { bookId: savedBook.id, authorId, sortOrder: i },
         });
+      }
+    }
+
+    // Реальні ГДЗ для відповідної книги (якщо завдань ще немає)
+    const gdzData = REAL_GDZ_BY_BOOK_SLUG.get(book.slug);
+    if (gdzData) {
+      const existingTasks = await prisma.gdzTask.count({ where: { bookId: savedBook.id } });
+      if (existingTasks === 0) {
+        let taskOrder = 0;
+        for (let sIdx = 0; sIdx < gdzData.sections.length; sIdx += 1) {
+          const sec = gdzData.sections[sIdx];
+          const savedSection = await prisma.gdzSection.create({
+            data: { bookId: savedBook.id, title: sec.title, sortOrder: sIdx },
+          });
+          for (const t of sec.tasks) {
+            await prisma.gdzTask.create({
+              data: {
+                bookId: savedBook.id,
+                sectionId: savedSection.id,
+                number: t.number,
+                slug: t.slug,
+                bookPage: t.bookPage,
+                textMarkdown: t.textMarkdown,
+                sortOrder: taskOrder,
+              },
+            });
+            taskOrder += 1;
+          }
+        }
       }
     }
   }

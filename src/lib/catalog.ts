@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { REAL_BOOKS_8, REAL_GRADES, REAL_SUBJECTS } from "./catalog-8-klas";
+import { getStaticGdzCount, getStaticGdzForBook } from "./gdz-data";
 import {
   isDatabaseConfigured,
   isDbTemporarilyUnavailable,
@@ -168,7 +169,7 @@ function mapFallbackBook(
     pdfPagesCount: 0,
     pdfStatus: "NONE",
     viewsCount: b.viewsCount,
-    gdzCount: b.gdzCount,
+    gdzCount: getStaticGdzCount(b.slug) || b.gdzCount,
     subjectName: b.subjectName,
     subjectSlug: b.subjectSlug,
     subjectColor: subject?.color ?? "#1E40AF",
@@ -458,8 +459,29 @@ export async function getBookDetail(
     }
   }
 
+  if (sections.length === 0 && unsectionedTasks.length === 0) {
+    const staticGdz = getStaticGdzForBook(matched.slug);
+    if (staticGdz) {
+      sections = staticGdz.sections.map((s, sIdx) => ({
+        id: `static-sec-${matched.slug}-${sIdx}`,
+        title: s.title,
+        tasks: s.tasks.map((t) => ({
+          id: `static-task-${matched.slug}-${t.slug}`,
+          number: t.number,
+          slug: t.slug,
+          bookPage: t.bookPage,
+          sectionTitle: s.title,
+        })),
+      }));
+    }
+  }
+
+  const totalGdz =
+    sections.reduce((acc, s) => acc + s.tasks.length, 0) + unsectionedTasks.length;
+
   return {
     ...matched,
+    gdzCount: totalGdz || matched.gdzCount,
     sections,
     unsectionedTasks,
     hasLocalPdf: Boolean(resolveLocalPdfPath(matched.fileName)),
@@ -533,13 +555,18 @@ export async function getBookGdzTask(
   const prevTask = currentIdx > 0 ? flatTasks[currentIdx - 1] : null;
   const nextTask = currentIdx < flatTasks.length - 1 ? flatTasks[currentIdx + 1] : null;
 
+  const staticGdz = getStaticGdzForBook(book.slug);
+  const staticMatch = staticGdz?.sections
+    .flatMap((s) => s.tasks.map((t) => ({ ...t, sectionTitle: s.title })))
+    .find((t) => t.slug === currentSummary.slug);
+
   let detailTask: CatalogGdzTaskDetail = {
     id: currentSummary.id,
     number: currentSummary.number,
     slug: currentSummary.slug,
-    bookPage: currentSummary.bookPage,
-    textMarkdown: null,
-    sectionTitle: currentSummary.sectionTitle,
+    bookPage: staticMatch?.bookPage ?? currentSummary.bookPage,
+    textMarkdown: staticMatch?.textMarkdown ?? null,
+    sectionTitle: staticMatch?.sectionTitle ?? currentSummary.sectionTitle,
     images: [],
   };
 
