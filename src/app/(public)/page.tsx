@@ -15,56 +15,33 @@ export const metadata: Metadata = {
 };
 
 export default async function HomePage() {
-  const { grades, subjects8, popularBooks, newestBooks, totalBooks, totalSubjects } =
+  const { subjects8, popularBooks, newestBooks, totalBooks, totalSubjects } =
     await getHomeCatalogData();
 
   return (
-    <div className="space-y-8 sm:space-y-10">
-      <section className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-8 shadow-xs">
+    <div className="space-y-8 sm:space-y-10 animate-m3-up">
+      <section
+        className="relative overflow-hidden rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-6 sm:p-9 shadow-sm"
+        style={{
+          backgroundImage:
+            "radial-gradient(circle at 92% 14%, color-mix(in srgb, var(--accent) 16%, transparent) 0%, transparent 55%), radial-gradient(circle at 12% 88%, color-mix(in srgb, var(--m3-tertiary) 12%, transparent) 0%, transparent 50%)",
+        }}
+      >
         <div className="max-w-2xl">
-          <p className="text-xs font-semibold uppercase tracking-wider text-[var(--accent)]">
+          <span className="inline-flex items-center rounded-full bg-[var(--accent-soft)] px-3.5 py-1 text-xs font-bold text-[var(--accent)]">
             Шкільна бібліотека 1–11 класів
-          </p>
-          <h1 className="mt-2 text-2xl sm:text-3xl font-bold tracking-tight text-[var(--text)]">
+          </span>
+          <h1 className="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight text-[var(--text)]">
             Підручники, зошити й ГДЗ за пару тапів
           </h1>
-          <p className="mt-2 text-sm sm:text-base text-[var(--text-muted)]">
-            Чистий каталог без спливаючої реклами. Зараз у базі {totalBooks} підручників для 1–11
-            класів по {totalSubjects} предметах.
+          <p className="mt-2.5 text-sm sm:text-base text-[var(--text-muted)]">
+            Чистий каталог без спливаючої реклами. Зараз відкрито {totalBooks} підручників із
+            швидким PDF-переглядом по {totalSubjects} предметах.
           </p>
-        </div>
-
-        <div className="mt-5">
-          <SearchBar />
         </div>
 
         <div className="mt-6">
-          <p className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-[var(--text-muted)]">
-            Оберіть клас
-          </p>
-          <div className="flex flex-wrap gap-2">
-            {grades.map((grade) => {
-              const hasBooks = grade.booksCount > 0;
-              return (
-                <Link
-                  key={grade.slug}
-                  href={`/${grade.slug}`}
-                  className={`tap-target inline-flex items-center gap-1.5 rounded-xl border px-3.5 text-sm font-semibold transition-colors ${
-                    hasBooks
-                      ? "border-[var(--accent)] bg-[var(--accent-soft)] text-[var(--accent)] hover:bg-[var(--accent)] hover:text-white"
-                      : "border-[var(--border)] bg-[var(--bg)] text-[var(--text-muted)] hover:border-[var(--accent)] hover:text-[var(--text)]"
-                  }`}
-                >
-                  <span>{grade.number} клас</span>
-                  {hasBooks && (
-                    <span className="rounded-md bg-white/80 px-1.5 py-0.5 font-mono text-[11px] text-[var(--accent)] dark:bg-black/30">
-                      {grade.booksCount}
-                    </span>
-                  )}
-                </Link>
-              );
-            })}
-          </div>
+          <SearchBar />
         </div>
       </section>
 

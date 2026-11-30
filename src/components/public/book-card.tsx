@@ -10,7 +10,7 @@ export function BookCard({ book }: { book: CatalogBook }) {
   const sizeLabel = formatFileSize(book.fileSizeBytes);
 
   return (
-    <article className="group relative flex flex-col rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-3.5 transition-colors hover:border-[var(--accent)]">
+    <article className="m3-card group relative flex flex-col rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-4">
       <div className="flex gap-3.5">
         <Link href={href} className="w-24 shrink-0" tabIndex={-1}>
           <BookCover
