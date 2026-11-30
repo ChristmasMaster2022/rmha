@@ -233,15 +233,18 @@ function getFallbackBooks(): CatalogBook[] {
   return cachedFallbackBooks;
 }
 
+const DB_BOOKS_CACHE_TTL_MS = 60_000;
+let cachedDbBooks: CatalogBook[] | null = null;
+let dbBooksCacheExpiresAt = 0;
+
 async function tryGetDbBooks(whereExtra?: Record<string, unknown>): Promise<CatalogBook[] | null> {
   if (!isDatabaseConfigured() || isDbTemporarilyUnavailable()) return null;
-  try {
-    const count = await withDbTimeout(
-      prisma.book.count({ where: { status: "PUBLISHED" } }),
-      4000
-    );
-    if (count === 0) return null;
+  const now = Date.now();
+  if (!whereExtra && cachedDbBooks && now < dbBooksCacheExpiresAt) {
+    return cachedDbBooks;
+  }
 
+  try {
     const rows = await withDbTimeout(
       prisma.book.findMany({
         where: { status: "PUBLISHED", ...whereExtra },
@@ -257,7 +260,9 @@ async function tryGetDbBooks(whereExtra?: Record<string, unknown>): Promise<Cata
       4000
     );
 
-    return rows.map((row) => {
+    if (rows.length === 0 && !whereExtra) return null;
+
+    const mapped = rows.map((row) => {
       const fb = fallbackBookBySlug.get(row.slug);
       return {
         id: row.id,
@@ -286,6 +291,13 @@ async function tryGetDbBooks(whereExtra?: Record<string, unknown>): Promise<Cata
         hasPdf: Boolean(row.pdfUrl || fb?.fileName),
       };
     });
+
+    if (!whereExtra) {
+      cachedDbBooks = mapped;
+      dbBooksCacheExpiresAt = now + DB_BOOKS_CACHE_TTL_MS;
+    }
+
+    return mapped;
   } catch {
     markDbUnavailable();
     return null;
@@ -527,7 +539,7 @@ export async function getBookReaderData(
   if (!detail) return null;
 
   let pages: CatalogBookPageItem[] = [];
-  if (isDatabaseConfigured() && !isDbTemporarilyUnavailable()) {
+  if (detail.pdfPagesCount > 0 && isDatabaseConfigured() && !isDbTemporarilyUnavailable()) {
     try {
       const dbPages = await withDbTimeout(
         prisma.bookPage.findMany({
