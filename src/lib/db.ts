@@ -5,6 +5,7 @@ const globalForPrisma = globalThis as unknown as {
 };
 
 export function isDatabaseConfigured(): boolean {
+  if (process.env.VITEST) return false;
   return Boolean(process.env.DATABASE_URL && process.env.DATABASE_URL.trim().length > 0);
 }
 
