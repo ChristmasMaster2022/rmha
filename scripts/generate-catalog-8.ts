@@ -32,17 +32,54 @@ const SUBJECT_VISUALS: Record<string, { color: string; icon: string; sortOrder: 
   "Підприємництво і фінансова грамотність": { color: "#3F6212", icon: "Coins", sortOrder: 23 },
   "Здоров'я, безпека та добробут": { color: "#0F766E", icon: "HeartPulse", sortOrder: 24 },
   "Мистецтво": { color: "#6D28D9", icon: "Palette", sortOrder: 25 },
+  "Буквар": { color: "#0F766E", icon: "BookOpen", sortOrder: 26 },
+  "Я досліджую світ": { color: "#059669", icon: "Globe", sortOrder: 27 },
+  "Українська мова та читання": { color: "#0F766E", icon: "BookOpen", sortOrder: 28 },
+  "Дизайн і технології": { color: "#57534E", icon: "Wrench", sortOrder: 29 },
+  "Пізнаємо природу": { color: "#15803D", icon: "Sprout", sortOrder: 30 },
+  "Етика": { color: "#6D28D9", icon: "Scale", sortOrder: 31 },
+  "Вступ до історії України": { color: "#B45309", icon: "Landmark", sortOrder: 32 },
+  "Іспанська мова": { color: "#4F46E5", icon: "Languages", sortOrder: 33 },
+  "Польська мова": { color: "#4338CA", icon: "Languages", sortOrder: 34 },
+  "Біологія і екологія": { color: "#166534", icon: "Leaf", sortOrder: 35 },
+  "Захист Вітчизни": { color: "#475569", icon: "Scale", sortOrder: 36 },
+  "Захист України": { color: "#475569", icon: "Scale", sortOrder: 37 },
+  "Правознавство": { color: "#475569", icon: "Scale", sortOrder: 38 },
+  "Астрономія": { color: "#0369A1", icon: "Atom", sortOrder: 39 },
+  "Економіка": { color: "#3F6212", icon: "Coins", sortOrder: 40 },
 };
+
+function collectPdfFiles(rootDir: string): { fullPath: string; fileName: string; relPath: string }[] {
+  const collected: { fullPath: string; fileName: string; relPath: string }[] = [];
+  for (const entry of fs.readdirSync(rootDir, { withFileTypes: true })) {
+    if (entry.isFile() && entry.name.toLowerCase().endsWith(".pdf")) {
+      collected.push({
+        fullPath: path.join(rootDir, entry.name),
+        fileName: entry.name,
+        relPath: entry.name,
+      });
+    } else if (entry.isDirectory()) {
+      const subDir = path.join(rootDir, entry.name);
+      for (const sub of fs.readdirSync(subDir, { withFileTypes: true })) {
+        if (sub.isFile() && sub.name.toLowerCase().endsWith(".pdf")) {
+          collected.push({
+            fullPath: path.join(subDir, sub.name),
+            fileName: sub.name,
+            relPath: `${entry.name}/${sub.name}`,
+          });
+        }
+      }
+    }
+  }
+  return collected.sort((a, b) => a.relPath.localeCompare(b.relPath, "uk"));
+}
 
 function main() {
   if (!fs.existsSync(PDF_DIR)) {
     throw new Error(`Directory not found: ${PDF_DIR}`);
   }
 
-  const entries = fs
-    .readdirSync(PDF_DIR, { withFileTypes: true })
-    .filter((d) => d.isFile() && d.name.toLowerCase().endsWith(".pdf"))
-    .sort((a, b) => a.name.localeCompare(b.name, "uk"));
+  const entries = collectPdfFiles(PDF_DIR);
 
   const books = [];
   const subjectsMap = new Map<
@@ -54,12 +91,13 @@ function main() {
 
   for (let i = 0; i < entries.length; i += 1) {
     const file = entries[i];
-    const parsed = parsePdfBookFilename(file.name);
+    const parsed = parsePdfBookFilename(file.fileName);
     if (!parsed) {
-      throw new Error(`Cannot parse PDF filename: ${file.name}`);
+      console.warn(`Skipping unparseable PDF filename: ${file.relPath}`);
+      continue;
     }
 
-    const stats = fs.statSync(path.join(PDF_DIR, file.name));
+    const stats = fs.statSync(file.fullPath);
 
     let urlSlug = parsed.urlSlug;
     let suffixNum = 2;
@@ -93,7 +131,7 @@ function main() {
     }
 
     books.push({
-      id: `book-8-${String(i + 1).padStart(3, "0")}`,
+      id: `book-${parsed.gradeNumber}-${String(books.length + 1).padStart(3, "0")}`,
       slug: globalSlug,
       urlSlug,
       title: parsed.title,

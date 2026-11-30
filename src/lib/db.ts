@@ -20,7 +20,7 @@ export function markDbUnavailable(): void {
   globalForPrisma.dbUnavailableUntil = Date.now() + DB_RETRY_COOLDOWN_MS;
 }
 
-export function withDbTimeout<T>(promise: Promise<T>, ms = 400): Promise<T> {
+export function withDbTimeout<T>(promise: Promise<T>, ms = 5000): Promise<T> {
   return Promise.race([
     promise,
     new Promise<never>((_, reject) =>

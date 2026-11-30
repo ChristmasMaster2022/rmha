@@ -126,16 +126,49 @@ export interface SearchResults {
   total: number;
 }
 
-function resolveLocalPdfPath(fileName: string | null): string | null {
-  if (!fileName) return null;
+let cachedLocalPdfMap: Map<string, string> | null = null;
+let localPdfMapDir: string | undefined;
+let localPdfMapExpiresAt = 0;
+
+function getLocalPdfMap(): Map<string, string> | null {
   const dir = process.env.LOCAL_PDF_DIR;
-  if (!dir) return null;
+  if (!dir || !fs.existsSync(dir)) return null;
+  const now = Date.now();
+  if (cachedLocalPdfMap && localPdfMapDir === dir && now < localPdfMapExpiresAt) {
+    return cachedLocalPdfMap;
+  }
+
   const baseDir = path.resolve(dir);
-  const fullPath = path.resolve(baseDir, path.basename(fileName));
-  if (!fullPath.startsWith(baseDir + path.sep) && fullPath !== baseDir) {
+  const map = new Map<string, string>();
+  try {
+    for (const entry of fs.readdirSync(baseDir, { withFileTypes: true })) {
+      if (entry.isFile() && entry.name.toLowerCase().endsWith(".pdf")) {
+        map.set(entry.name, path.join(baseDir, entry.name));
+      } else if (entry.isDirectory()) {
+        const subDir = path.join(baseDir, entry.name);
+        for (const sub of fs.readdirSync(subDir, { withFileTypes: true })) {
+          if (sub.isFile() && sub.name.toLowerCase().endsWith(".pdf")) {
+            if (!map.has(sub.name)) {
+              map.set(sub.name, path.join(subDir, sub.name));
+            }
+          }
+        }
+      }
+    }
+    cachedLocalPdfMap = map;
+    localPdfMapDir = dir;
+    localPdfMapExpiresAt = now + FALLBACK_CACHE_TTL_MS;
+    return map;
+  } catch {
     return null;
   }
-  return fs.existsSync(fullPath) ? fullPath : null;
+}
+
+function resolveLocalPdfPath(fileName: string | null): string | null {
+  if (!fileName) return null;
+  const map = getLocalPdfMap();
+  if (!map) return null;
+  return map.get(path.basename(fileName)) ?? null;
 }
 
 const subjectBySlug = new Map(REAL_SUBJECTS.map((s) => [s.slug, s]));
@@ -188,15 +221,8 @@ function getFallbackBooks(): CatalogBook[] {
     return cachedFallbackBooks;
   }
 
-  let localFilesSet: Set<string> | null = null;
-  const dir = process.env.LOCAL_PDF_DIR;
-  if (dir && fs.existsSync(dir)) {
-    try {
-      localFilesSet = new Set(fs.readdirSync(dir));
-    } catch {
-      localFilesSet = null;
-    }
-  }
+  const localMap = getLocalPdfMap();
+  const localFilesSet = localMap ? new Set(localMap.keys()) : null;
 
   cachedFallbackBooks = REAL_BOOKS_8.map((b) => mapFallbackBook(b, localFilesSet));
   fallbackCacheExpiresAt = now + FALLBACK_CACHE_TTL_MS;

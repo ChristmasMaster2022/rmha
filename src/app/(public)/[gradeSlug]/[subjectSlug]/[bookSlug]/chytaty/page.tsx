@@ -60,7 +60,7 @@ export default async function ReadBookPage({
         gdzPath={`${bookPath}/gdz`}
         gdzCount={book.gdzCount}
         pdfApiUrl={pdfApiUrl}
-        hasPdfSource={hasLocalPdf || hasExternalPdf || book.hasPdf}
+        hasPdfSource={hasLocalPdf || hasExternalPdf}
         pages={pages}
         initialPageParam={Number.isFinite(parsedPage) ? parsedPage : undefined}
       />

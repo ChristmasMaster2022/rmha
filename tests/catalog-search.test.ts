@@ -53,17 +53,17 @@ describe("Real 8th grade PDF filename parser and catalog", () => {
     expect(history?.subjectName).toBe("Всесвітня історія");
   });
 
-  it("contains all 86 real books with unique global slugs and unique per-subject URL slugs", () => {
-    expect(REAL_BOOKS_8).toHaveLength(86);
+  it("contains all real books with unique global slugs and unique per-subject URL slugs", () => {
+    expect(REAL_BOOKS_8.length).toBeGreaterThanOrEqual(831);
     expect(REAL_SUBJECTS.length).toBeGreaterThanOrEqual(20);
 
     const globalSlugs = new Set(REAL_BOOKS_8.map((b) => b.slug));
-    expect(globalSlugs.size).toBe(86);
+    expect(globalSlugs.size).toBe(REAL_BOOKS_8.length);
 
     const perSubjectSlugs = new Set(
       REAL_BOOKS_8.map((b) => `${b.subjectSlug}:${b.urlSlug}`)
     );
-    expect(perSubjectSlugs.size).toBe(86);
+    expect(perSubjectSlugs.size).toBe(REAL_BOOKS_8.length);
   });
 
   it("finds books with typos via fuzzy search", async () => {
