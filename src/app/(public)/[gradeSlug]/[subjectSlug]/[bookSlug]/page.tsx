@@ -66,7 +66,7 @@ export default async function BookDetailPage({
     book.sections.reduce((acc, sec) => acc + sec.tasks.length, 0) +
     book.unsectionedTasks.length;
 
-  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://rmha-one.vercel.app").replace(/\/+$/, "");
+  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://parahraf.vercel.app").replace(/\/+$/, "");
 
   return (
     <>

@@ -58,7 +58,7 @@ export default async function GradePage({
     searchCatalog({ grade: grade.number, limit: 12 }),
   ]);
 
-  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://rmha-one.vercel.app").replace(/\/+$/, "");
+  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://parahraf.vercel.app").replace(/\/+$/, "");
 
   return (
     <div className="space-y-8 animate-m3-up">

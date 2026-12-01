@@ -71,7 +71,7 @@ export default async function SubjectPage({
   const { books, availableYears, availableAuthors } =
     await getBooksByGradeAndSubject(grade.number, subject.slug, { sort: "newest" });
 
-  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://rmha-one.vercel.app").replace(/\/+$/, "");
+  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://parahraf.vercel.app").replace(/\/+$/, "");
 
   return (
     <>

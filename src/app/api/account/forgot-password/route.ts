@@ -40,7 +40,7 @@ export async function POST(request: NextRequest) {
       },
     });
 
-    const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://rmha-one.vercel.app").replace(/\/+$/, "");
+    const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://parahraf.vercel.app").replace(/\/+$/, "");
     const resetUrl = `${siteUrl}/account/reset-password?token=${rawToken}`;
 
     const apiKey = process.env.RESEND_API_KEY;
