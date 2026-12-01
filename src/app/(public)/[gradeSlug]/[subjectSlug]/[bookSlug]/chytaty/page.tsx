@@ -45,7 +45,10 @@ export default async function ReadBookPage({
   return (
     <>
       <SubjectPageBackdrop subjectSlug={book.subjectSlug} color={book.subjectColor} />
-      <div className="space-y-4 animate-m3-up">
+      <div
+        className="space-y-4 animate-m3-up"
+        style={{ "--accent": book.subjectColor } as React.CSSProperties}
+      >
         <Breadcrumbs
         items={[
           { label: "Головна", href: "/" },

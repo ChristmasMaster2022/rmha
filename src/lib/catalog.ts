@@ -9,7 +9,12 @@ import {
   prisma,
   withDbTimeout,
 } from "./db";
-import { scoreBookQuery } from "./fuzzy-search";
+import {
+  prepareSearchFields,
+  type PreparedSearchFields,
+  scoreBookQuery,
+  scorePreparedQuery,
+} from "./fuzzy-search";
 
 export interface CatalogGrade {
   number: number;
@@ -92,7 +97,9 @@ export interface CatalogGdzTaskDetail {
   number: string;
   slug: string;
   bookPage: number | null;
+  hintMarkdown: string | null;
   textMarkdown: string | null;
+  videoUrl: string | null;
   sectionTitle: string | null;
   images: {
     id: string;
@@ -236,6 +243,15 @@ function getFallbackBooks(): CatalogBook[] {
 const DB_BOOKS_CACHE_TTL_MS = 60_000;
 let cachedDbBooks: CatalogBook[] | null = null;
 let dbBooksCacheExpiresAt = 0;
+let cachedSearchPrep: WeakMap<CatalogBook, PreparedSearchFields> = new WeakMap();
+
+export function invalidateCatalogCache(): void {
+  cachedDbBooks = null;
+  dbBooksCacheExpiresAt = 0;
+  cachedFallbackBooks = null;
+  fallbackCacheExpiresAt = 0;
+  cachedSearchPrep = new WeakMap();
+}
 
 async function tryGetDbBooks(whereExtra?: Record<string, unknown>): Promise<CatalogBook[] | null> {
   if (!isDatabaseConfigured() || isDbTemporarilyUnavailable()) return null;
@@ -307,7 +323,7 @@ async function tryGetDbBooks(whereExtra?: Record<string, unknown>): Promise<Cata
   }
 }
 
-async function getAllPublishedBooks(): Promise<CatalogBook[]> {
+export async function getAllPublishedBooks(): Promise<CatalogBook[]> {
   const dbBooks = await tryGetDbBooks();
   const list = dbBooks ?? getFallbackBooks();
   return list.filter((b) => b.hasPdf);
@@ -643,12 +659,28 @@ export async function getBookGdzTask(
     .flatMap((s) => s.tasks.map((t) => ({ ...t, sectionTitle: s.title })))
     .find((t) => t.slug === currentSummary.slug);
 
+function deriveHintFromMarkdown(md: string | null): string | null {
+  if (!md) return null;
+  const cleaned = md
+    .split(/\n+/)
+    .map((l) => l.trim())
+    .filter((l) => l && !/^\*\*Відповідь:?\*\*/i.test(l));
+  if (cleaned.length === 0) return null;
+  const first = cleaned[0];
+  if (cleaned.length === 1 && first.length > 90) {
+    return `${first.slice(0, 90).trim()}…`;
+  }
+  return first;
+}
+
   let detailTask: CatalogGdzTaskDetail = {
     id: currentSummary.id,
     number: currentSummary.number,
     slug: currentSummary.slug,
     bookPage: staticMatch?.bookPage ?? currentSummary.bookPage,
+    hintMarkdown: deriveHintFromMarkdown(staticMatch?.textMarkdown ?? null),
     textMarkdown: staticMatch?.textMarkdown ?? null,
+    videoUrl: null,
     sectionTitle: staticMatch?.sectionTitle ?? currentSummary.sectionTitle,
     images: [],
   };
@@ -675,7 +707,9 @@ export async function getBookGdzTask(
           number: dbTask.number,
           slug: dbTask.slug,
           bookPage: dbTask.bookPage,
+          hintMarkdown: dbTask.hintMarkdown ?? deriveHintFromMarkdown(dbTask.textMarkdown),
           textMarkdown: dbTask.textMarkdown,
+          videoUrl: dbTask.videoUrl ?? null,
           sectionTitle: dbTask.section?.title ?? null,
           images: dbTask.images.map((img) => ({
             id: img.id,
@@ -715,6 +749,9 @@ export async function findPdfFileByBookSlug(slug: string): Promise<{
 export async function getHomeCatalogData(): Promise<{
   grades: CatalogGrade[];
   subjects8: CatalogSubject[];
+  subjectsByGrade: Record<number, CatalogSubject[]>;
+  availableGrades: number[];
+  validSlugs: string[];
   popularBooks: CatalogBook[];
   newestBooks: CatalogBook[];
   totalBooks: number;
@@ -723,6 +760,11 @@ export async function getHomeCatalogData(): Promise<{
   const books = await getAllPublishedBooks();
   const grades = computeGradesFromBooks(books);
   const subjects8 = computeSubjectsFromBooks(books, 8);
+  const availableGrades = grades.filter((g) => g.booksCount > 0).map((g) => g.number);
+  const subjectsByGrade: Record<number, CatalogSubject[]> = {};
+  for (const g of availableGrades) {
+    subjectsByGrade[g] = computeSubjectsFromBooks(books, g);
+  }
   const availableBooks = books.filter((b) => b.hasPdf);
 
   const popularBooks = [...availableBooks]
@@ -736,6 +778,9 @@ export async function getHomeCatalogData(): Promise<{
   return {
     grades,
     subjects8,
+    subjectsByGrade,
+    availableGrades,
+    validSlugs: availableBooks.map((b) => b.slug),
     popularBooks,
     newestBooks,
     totalBooks: availableBooks.length,
@@ -766,16 +811,23 @@ export async function searchCatalog(params: SearchParamsInput): Promise<SearchRe
 
   if (q) {
     const scoredBooks = books
-      .map((book) => ({
-        book,
-        score: scoreBookQuery(q, {
-          title: book.title,
-          subjectName: book.subjectName,
-          authors: book.authorNames,
-          grades: book.gradeNumbers,
-          year: book.year,
-        }),
-      }))
+      .map((book) => {
+        let prepared = cachedSearchPrep.get(book);
+        if (!prepared) {
+          prepared = prepareSearchFields({
+            title: book.title,
+            subjectName: book.subjectName,
+            authors: book.authorNames,
+            grades: book.gradeNumbers,
+            year: book.year,
+          });
+          cachedSearchPrep.set(book, prepared);
+        }
+        return {
+          book,
+          score: scorePreparedQuery(q, prepared),
+        };
+      })
       .filter((item) => item.score > 0)
       .sort((a, b) => b.score - a.score || b.book.viewsCount - a.book.viewsCount);
 

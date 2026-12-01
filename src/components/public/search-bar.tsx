@@ -23,6 +23,7 @@ export function SearchBar({
   const [loading, setLoading] = useState(false);
   const [books, setBooks] = useState<CatalogBook[]>([]);
   const [subjects, setSubjects] = useState<CatalogSubject[]>([]);
+  const [activeIndex, setActiveIndex] = useState(-1);
   const containerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -76,10 +77,34 @@ export function SearchBar({
 
   function handleChange(next: string) {
     setQuery(next);
+    setActiveIndex(-1);
     if (next.trim().length < 2) {
       setBooks([]);
       setSubjects([]);
       setOpen(false);
+    }
+  }
+
+  function handleKeyDown(e: React.KeyboardEvent<HTMLInputElement>) {
+    if (!showDropdown || books.length === 0) {
+      if (e.key === "Escape") setOpen(false);
+      return;
+    }
+    if (e.key === "ArrowDown") {
+      e.preventDefault();
+      setActiveIndex((prev) => (prev + 1) % books.length);
+    } else if (e.key === "ArrowUp") {
+      e.preventDefault();
+      setActiveIndex((prev) => (prev <= 0 ? books.length - 1 : prev - 1));
+    } else if (e.key === "Escape") {
+      setOpen(false);
+      setActiveIndex(-1);
+    } else if (e.key === "Enter" && activeIndex >= 0 && books[activeIndex]) {
+      e.preventDefault();
+      const b = books[activeIndex];
+      const grade = b.gradeNumbers[0] ?? 8;
+      setOpen(false);
+      router.push(`/${grade}-klas/${b.subjectSlug}/${b.urlSlug}`);
     }
   }
 
@@ -109,6 +134,7 @@ export function SearchBar({
           type="search"
           value={query}
           onChange={(e) => handleChange(e.target.value)}
+          onKeyDown={handleKeyDown}
           onFocus={() => {
             if (query.trim().length >= 2 && (books.length > 0 || subjects.length > 0)) {
               setOpen(true);
@@ -116,10 +142,10 @@ export function SearchBar({
           }}
           placeholder={placeholder}
           aria-label="Пошук підручників і ГДЗ"
-          className={`w-full rounded-xl border border-[var(--border)] bg-[var(--surface)] text-[var(--text)] placeholder:text-[var(--text-muted)] transition-colors focus:border-[var(--accent)] focus:outline-none ${
+          className={`w-full rounded-full border border-[var(--border)] bg-[var(--surface)] text-[var(--text)] placeholder:text-[var(--text-muted)] transition-colors focus:border-[var(--accent)] focus:outline-none ${
             compact
-              ? "h-11 pl-10 pr-20 text-sm"
-              : "h-12 sm:h-13 pl-11 pr-24 text-sm sm:text-base shadow-xs"
+              ? "h-11 pl-10 pr-24 text-sm"
+              : "h-12 sm:h-13 pl-11 pr-28 text-sm sm:text-base shadow-xs"
           }`}
         />
 
@@ -129,14 +155,14 @@ export function SearchBar({
               type="button"
               onClick={() => handleChange("")}
               aria-label="Очистити пошук"
-              className="inline-flex h-9 w-9 items-center justify-center rounded-lg text-[var(--text-muted)] hover:bg-[var(--surface-muted)] hover:text-[var(--text)]"
+              className="inline-flex h-9 w-9 items-center justify-center rounded-full text-[var(--text-muted)] hover:bg-[var(--surface-muted)] hover:text-[var(--text)]"
             >
               <X className="h-4 w-4" aria-hidden="true" />
             </button>
           )}
           <button
             type="submit"
-            className="inline-flex h-9 items-center justify-center rounded-lg bg-[var(--accent)] px-3 text-xs font-semibold text-white transition-colors hover:bg-[var(--accent-hover)]"
+            className="m3-pill-btn inline-flex h-9 items-center justify-center bg-[var(--accent)] px-4 text-xs font-bold text-white hover:bg-[var(--accent-hover)]"
           >
             {loading ? <Loader2 className="h-4 w-4 animate-spin" /> : "Знайти"}
           </button>
@@ -144,7 +170,7 @@ export function SearchBar({
       </form>
 
       {showDropdown && (
-        <div className="absolute left-0 right-0 top-full z-50 mt-2 overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--surface)] shadow-lg">
+        <div className="absolute left-0 right-0 top-full z-50 mt-2 overflow-hidden rounded-[28px] border border-[var(--border)] bg-[var(--surface)] shadow-xl">
           {subjects.length > 0 && (
             <div className="border-b border-[var(--border)] px-3 py-2">
               <p className="px-1.5 pb-1 text-[11px] font-semibold uppercase tracking-wider text-[var(--text-muted)]">
@@ -171,14 +197,19 @@ export function SearchBar({
 
           {books.length > 0 ? (
             <ul className="divide-y divide-[var(--border)]">
-              {books.map((book) => {
+              {books.map((book, idx) => {
                 const grade = book.gradeNumbers[0] ?? 8;
+                const isHighlighted = idx === activeIndex;
                 return (
                   <li key={book.slug}>
                     <Link
                       href={`/${grade}-klas/${book.subjectSlug}/${book.urlSlug}`}
                       onClick={() => setOpen(false)}
-                      className="flex items-center justify-between gap-3 px-4 py-3 text-sm transition-colors hover:bg-[var(--surface-muted)]"
+                      className={`flex items-center justify-between gap-3 px-4 py-3 text-sm transition-colors ${
+                        isHighlighted
+                          ? "bg-[var(--m3-primary-container)]"
+                          : "hover:bg-[var(--surface-muted)]"
+                      }`}
                     >
                       <div className="flex min-w-0 items-center gap-3">
                         <BookOpen

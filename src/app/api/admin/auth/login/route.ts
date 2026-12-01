@@ -96,6 +96,13 @@ export async function POST(request: NextRequest) {
       path: "/",
       maxAge: SESSION_TTL_SECONDS,
     });
+    response.cookies.set("rmha_admin_hint", "1", {
+      httpOnly: false,
+      sameSite: "lax",
+      secure: process.env.NODE_ENV === "production",
+      path: "/",
+      maxAge: SESSION_TTL_SECONDS,
+    });
 
     return response;
   } catch (err) {

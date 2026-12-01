@@ -25,6 +25,7 @@ export function ConsentBanner() {
   function accept() {
     try {
       localStorage.setItem(CONSENT_KEY, new Date().toISOString());
+      window.dispatchEvent(new Event("rmha-consent-accepted"));
     } catch {
       // ignore
     }
@@ -48,8 +49,12 @@ export function ConsentBanner() {
           <p className="mt-1">
             Ми використовуємо технічні cookie та локальне сховище для обраних книжок, входу та
             анонімної статистики відвідувань. Детальніше —{" "}
-            <Link href="/pro-sait" className="font-semibold text-[var(--accent)] hover:underline">
-              Про сайт
+            <Link href="/terms" className="font-semibold text-[var(--accent)] hover:underline">
+              Умови
+            </Link>{" "}
+            та{" "}
+            <Link href="/privacy" className="font-semibold text-[var(--accent)] hover:underline">
+              Приватність
             </Link>
             .
           </p>

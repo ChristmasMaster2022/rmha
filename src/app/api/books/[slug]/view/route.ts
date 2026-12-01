@@ -1,12 +1,12 @@
 import { NextRequest, NextResponse } from "next/server";
-import { checkGenericRateLimit, getClientIp } from "@/lib/auth/rate-limit";
+import { checkDistributedRateLimit, getClientIp } from "@/lib/auth/rate-limit";
 import { incrementBookView } from "@/lib/catalog";
 
 export async function POST(
   request: NextRequest,
   context: { params: Promise<{ slug: string }> }
 ) {
-  const rate = checkGenericRateLimit(`view-book:${getClientIp(request)}`, 30, 60 * 1000);
+  const rate = await checkDistributedRateLimit(`view-book:${getClientIp(request)}`, 30, 60 * 1000);
   if (!rate.allowed) {
     return NextResponse.json({ ok: false }, { status: 429 });
   }

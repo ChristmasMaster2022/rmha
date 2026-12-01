@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { searchCatalog } from "@/lib/catalog";
+import { prisma } from "@/lib/db";
 
 export async function GET(request: NextRequest) {
   const { searchParams } = new URL(request.url);
@@ -23,6 +24,17 @@ export async function GET(request: NextRequest) {
     hasGdz,
     limit: Number.isFinite(limit) ? limit : 12,
   });
+
+  if (q.trim().length >= 2 && results.total === 0) {
+    prisma.telemetryEvent
+      .create({
+        data: {
+          event: "zero_search",
+          path: `/poshuk?q=${encodeURIComponent(q.trim().slice(0, 120))}`,
+        },
+      })
+      .catch(() => {});
+  }
 
   return NextResponse.json(results, {
     headers: {

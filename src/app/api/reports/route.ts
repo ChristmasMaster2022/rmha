@@ -1,7 +1,7 @@
 import crypto from "node:crypto";
 import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
-import { checkGenericRateLimit, getClientIp } from "@/lib/auth/rate-limit";
+import { checkDistributedRateLimit, getClientIp, verifySameOrigin } from "@/lib/auth/rate-limit";
 import { isDatabaseConfigured, prisma } from "@/lib/db";
 import { sendDmcaEmail } from "@/lib/mail";
 
@@ -23,7 +23,10 @@ const reportSchema = z.object({
 });
 
 export async function POST(request: NextRequest) {
-  const rate = checkGenericRateLimit(`dmca:${getClientIp(request)}`, 5, 15 * 60 * 1000);
+  if (!verifySameOrigin(request)) {
+    return NextResponse.json({ error: "Forbidden" }, { status: 403 });
+  }
+  const rate = await checkDistributedRateLimit(`dmca:${getClientIp(request)}`, 5, 15 * 60 * 1000);
   if (!rate.allowed) {
     return NextResponse.json(
       { error: "Забагато звернень. Спробуйте пізніше." },

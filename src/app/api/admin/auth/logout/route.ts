@@ -10,5 +10,12 @@ export async function POST() {
     path: "/",
     maxAge: 0,
   });
+  response.cookies.set("rmha_admin_hint", "", {
+    httpOnly: false,
+    sameSite: "lax",
+    secure: process.env.NODE_ENV === "production",
+    path: "/",
+    maxAge: 0,
+  });
   return response;
 }

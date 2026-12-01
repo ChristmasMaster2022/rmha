@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
 import { requireAdmin } from "@/lib/auth/guard";
+import { verifySameOrigin } from "@/lib/auth/rate-limit";
 import { prisma } from "@/lib/db";
 
 const patchSchema = z.object({
@@ -22,6 +23,9 @@ export async function GET() {
 }
 
 export async function PATCH(request: NextRequest) {
+  if (!verifySameOrigin(request)) {
+    return NextResponse.json({ error: "Некоректне джерело запиту" }, { status: 403 });
+  }
   const auth = await requireAdmin();
   if (!auth.ok) {
     return NextResponse.json({ error: "Не авторизовано" }, { status: auth.status });

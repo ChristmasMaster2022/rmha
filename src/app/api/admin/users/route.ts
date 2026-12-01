@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
 import { requireAdmin } from "@/lib/auth/guard";
 import { hashPassword } from "@/lib/auth/password";
+import { verifySameOrigin } from "@/lib/auth/rate-limit";
 import { prisma } from "@/lib/db";
 
 const createAdminSchema = z.object({
@@ -32,6 +33,9 @@ export async function GET() {
 }
 
 export async function POST(request: NextRequest) {
+  if (!verifySameOrigin(request)) {
+    return NextResponse.json({ error: "Некоректне джерело запиту" }, { status: 403 });
+  }
   const auth = await requireAdmin(["SUPER_ADMIN"]);
   if (!auth.ok) {
     return NextResponse.json({ error: "Доступ заборонено" }, { status: auth.status });
@@ -73,6 +77,9 @@ export async function POST(request: NextRequest) {
 }
 
 export async function DELETE(request: NextRequest) {
+  if (!verifySameOrigin(request)) {
+    return NextResponse.json({ error: "Некоректне джерело запиту" }, { status: 403 });
+  }
   const auth = await requireAdmin(["SUPER_ADMIN"]);
   if (!auth.ok) {
     return NextResponse.json({ error: "Доступ заборонено" }, { status: auth.status });

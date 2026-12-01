@@ -1,11 +1,11 @@
-import { ArrowRight, Sparkles } from "lucide-react";
+import { Sparkles } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BookCard } from "@/components/public/book-card";
+import { HomeSubjectsSection } from "@/components/public/home-subjects-section";
 import { MyBooksSection } from "@/components/public/my-books-section";
 import { RecentBooksSection } from "@/components/public/recent-books-section";
 import { SearchBar } from "@/components/public/search-bar";
-import { SubjectIcon } from "@/components/public/subject-icon";
 import { getHomeCatalogData } from "@/lib/catalog";
 
 export const revalidate = 300;
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 };
 
 export default async function HomePage() {
-  const { subjects8, newestBooks, totalBooks, totalSubjects } =
+  const { subjectsByGrade, availableGrades, validSlugs, newestBooks, totalBooks, totalSubjects } =
     await getHomeCatalogData();
 
   return (
@@ -41,46 +41,12 @@ export default async function HomePage() {
 
       <MyBooksSection />
 
-      <RecentBooksSection />
+      <RecentBooksSection validSlugs={validSlugs} />
 
-      <section>
-        <div className="mb-4 flex items-center justify-between gap-2">
-          <h2 className="text-lg sm:text-xl font-extrabold tracking-tight">Шкільні предмети</h2>
-          <Link
-            href="/poshuk"
-            className="m3-pill-btn inline-flex items-center gap-1.5 bg-[var(--m3-surface-container)] px-3.5 py-1.5 text-xs font-bold text-[var(--accent)] hover:bg-[var(--m3-primary-container)] hover:text-[var(--m3-on-primary-container)]"
-          >
-            Усі предмети
-            <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-          </Link>
-        </div>
-
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
-          {subjects8.slice(0, 12).map((subject) => (
-            <Link
-              key={subject.slug}
-              href={`/8-klas/${subject.slug}`}
-              className="tap-target m3-card flex items-center gap-3 rounded-[24px] border border-[var(--border)] bg-[var(--surface)] p-3.5 hover:border-[var(--accent)]"
-            >
-              <span
-                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl text-white shadow-xs"
-                style={{ backgroundColor: subject.color }}
-              >
-                <SubjectIcon name={subject.icon} className="h-4.5 w-4.5" />
-              </span>
-              <div className="min-w-0">
-                <p className="truncate text-sm font-bold text-[var(--text)]">
-                  {subject.name}
-                </p>
-                <p className="text-[11px] font-medium text-[var(--text-muted)]">
-                  {subject.booksCount}{" "}
-                  {subject.booksCount === 1 ? "книга" : subject.booksCount < 5 ? "книги" : "книг"}
-                </p>
-              </div>
-            </Link>
-          ))}
-        </div>
-      </section>
+      <HomeSubjectsSection
+        subjectsByGrade={subjectsByGrade}
+        availableGrades={availableGrades}
+      />
 
       <section>
         <div className="mb-4 flex items-center justify-between gap-2">

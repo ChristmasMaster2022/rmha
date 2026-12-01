@@ -54,7 +54,7 @@ export function BookCard({ book }: { book: CatalogBook }) {
                     color: "var(--badge-gdz-fg)",
                   }}
                 >
-                  ГДЗ ({book.gdzCount})
+                  ГДЗ + підказки ({book.gdzCount})
                 </span>
               )}
 
@@ -79,12 +79,22 @@ export function BookCard({ book }: { book: CatalogBook }) {
           </div>
 
           <div className="mt-3 flex items-center justify-between gap-2">
-            <Link
-              href={href}
-              className="tap-target m3-pill-btn inline-flex items-center bg-[var(--m3-surface-container)] px-4 text-xs font-bold text-[var(--text)] hover:bg-[var(--m3-primary-container)] hover:text-[var(--m3-on-primary-container)]"
-            >
-              Відкрити
-            </Link>
+            <div className="flex flex-wrap items-center gap-1.5">
+              <Link
+                href={href}
+                className="tap-target m3-pill-btn inline-flex items-center bg-[var(--m3-surface-container)] px-4 text-xs font-bold text-[var(--text)] hover:bg-[var(--m3-primary-container)] hover:text-[var(--m3-on-primary-container)]"
+              >
+                Відкрити
+              </Link>
+              {book.gdzCount > 0 && (
+                <Link
+                  href={`${href}/gdz`}
+                  className="tap-target m3-pill-btn inline-flex items-center bg-emerald-600/12 px-3 text-xs font-bold text-emerald-700 hover:bg-emerald-600 hover:text-white dark:text-emerald-300"
+                >
+                  ГДЗ
+                </Link>
+              )}
+            </div>
 
             <FavoriteButton
               book={{

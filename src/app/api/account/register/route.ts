@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
 import { hashPassword } from "@/lib/auth/password";
-import { checkGenericRateLimit, getClientIp } from "@/lib/auth/rate-limit";
+import { checkDistributedRateLimit, getClientIp, verifySameOrigin } from "@/lib/auth/rate-limit";
 import {
   createUserSessionToken,
   USER_SESSION_COOKIE_NAME,
@@ -17,7 +17,11 @@ const registerSchema = z.object({
 });
 
 export async function POST(request: NextRequest) {
-  const rate = checkGenericRateLimit(`register:${getClientIp(request)}`, 5, 15 * 60 * 1000);
+  if (!verifySameOrigin(request)) {
+    return NextResponse.json({ error: "Forbidden" }, { status: 403 });
+  }
+
+  const rate = await checkDistributedRateLimit(`register:${getClientIp(request)}`, 5, 15 * 60 * 1000);
   if (!rate.allowed) {
     return NextResponse.json(
       { error: "Забагато спроб реєстрації. Спробуйте пізніше." },

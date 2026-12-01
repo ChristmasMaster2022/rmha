@@ -15,6 +15,12 @@ export function SiteFooter() {
           <Link href="/pravovlasnykam" className="hover:text-[var(--text)] transition-colors">
             Правовласникам
           </Link>
+          <Link href="/privacy" className="hover:text-[var(--text)] transition-colors">
+            Приватність
+          </Link>
+          <Link href="/terms" className="hover:text-[var(--text)] transition-colors">
+            Умови
+          </Link>
         </div>
       </div>
     </footer>

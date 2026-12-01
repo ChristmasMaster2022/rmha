@@ -12,7 +12,13 @@ import {
   searchCatalog,
 } from "@/lib/catalog";
 
+import { REAL_GRADES } from "@/lib/catalog-8-klas";
+
 export const revalidate = 300;
+
+export function generateStaticParams() {
+  return REAL_GRADES.map((g) => ({ gradeSlug: g.slug }));
+}
 
 export async function generateMetadata({
   params,

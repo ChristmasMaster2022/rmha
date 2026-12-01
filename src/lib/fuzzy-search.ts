@@ -37,20 +37,20 @@ export function trigramSimilarity(a: string, b: string): number {
   return union === 0 ? 0 : intersection / union;
 }
 
-export function scoreBookQuery(
-  query: string,
-  fields: {
-    title: string;
-    subjectName: string;
-    authors: string[];
-    grades: number[];
-    year: number;
-  }
-): number {
-  const normQuery = normalizeSearchText(query);
-  if (!normQuery) return 0;
+export interface PreparedSearchFields {
+  combinedText: string;
+  combinedWords: string[];
+  grades: number[];
+  year: number;
+}
 
-  const tokens = normQuery.split(" ").filter(Boolean);
+export function prepareSearchFields(fields: {
+  title: string;
+  subjectName: string;
+  authors: string[];
+  grades: number[];
+  year: number;
+}): PreparedSearchFields {
   const combinedText = normalizeSearchText(
     [
       fields.title,
@@ -60,7 +60,20 @@ export function scoreBookQuery(
       String(fields.year),
     ].join(" ")
   );
-  const combinedWords = combinedText.split(" ").filter(Boolean);
+  return {
+    combinedText,
+    combinedWords: combinedText.split(" ").filter(Boolean),
+    grades: fields.grades,
+    year: fields.year,
+  };
+}
+
+export function scorePreparedQuery(query: string, prepared: PreparedSearchFields): number {
+  const normQuery = normalizeSearchText(query);
+  if (!normQuery) return 0;
+
+  const tokens = normQuery.split(" ").filter(Boolean);
+  const { combinedText, combinedWords, grades, year } = prepared;
 
   if (combinedText.includes(normQuery)) {
     return 100 + trigramSimilarity(normQuery, combinedText) * 20;
@@ -70,10 +83,9 @@ export function scoreBookQuery(
   let totalTokenScore = 0;
 
   for (const token of tokens) {
-    // Якщо токен — число класу або року
     if (/^\d{1,4}$/.test(token)) {
       const num = Number.parseInt(token, 10);
-      if (fields.grades.includes(num) || fields.year === num) {
+      if (grades.includes(num) || year === num) {
         matchedTokens += 1;
         totalTokenScore += 1.0;
         continue;
@@ -86,7 +98,6 @@ export function scoreBookQuery(
       continue;
     }
 
-    // Ігноруємо службові слова "клас", "гдз", "підручник", "зошит" для штрафів, але зараховуємо бонус
     if (token === "клас" || token === "гдз" || token === "підручник") {
       if (combinedText.includes(token)) {
         totalTokenScore += 0.3;
@@ -130,4 +141,17 @@ export function scoreBookQuery(
   }
 
   return Math.round((totalTokenScore / Math.max(1, tokens.length)) * 85 * 100) / 100;
+}
+
+export function scoreBookQuery(
+  query: string,
+  fields: {
+    title: string;
+    subjectName: string;
+    authors: string[];
+    grades: number[];
+    year: number;
+  }
+): number {
+  return scorePreparedQuery(query, prepareSearchFields(fields));
 }

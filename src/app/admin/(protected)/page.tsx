@@ -1,5 +1,7 @@
 import { AlertTriangle, BookOpen, CheckSquare, Plus } from "lucide-react";
 import Link from "next/link";
+import { R2AuditPanel } from "@/components/admin/r2-audit-panel";
+import { TelemetrySummaryCard } from "@/components/admin/telemetry-summary-card";
 import { prisma, withDbTimeout } from "@/lib/db";
 
 export const dynamic = "force-dynamic";
@@ -141,6 +143,9 @@ export default async function AdminDashboardPage() {
           </ul>
         )}
       </section>
+
+      <TelemetrySummaryCard />
+      <R2AuditPanel />
     </div>
   );
 }

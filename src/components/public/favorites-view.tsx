@@ -2,6 +2,7 @@
 
 import { Bookmark, Trash2 } from "lucide-react";
 import Link from "next/link";
+import { useState } from "react";
 import {
   clearAllFavorites,
   toggleFavoriteBook,
@@ -10,25 +11,27 @@ import {
   useFavoriteTasks,
 } from "@/lib/client-storage";
 import { BookCover } from "./book-cover";
+import { ConfirmDialog } from "./confirm-dialog";
 
 export function FavoritesView() {
   const favBooks = useFavoriteBooks();
   const favTasks = useFavoriteTasks();
+  const [confirmOpen, setConfirmOpen] = useState(false);
   const isEmpty = favBooks.length === 0 && favTasks.length === 0;
 
   if (isEmpty) {
     return (
-      <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-8 text-center">
+      <div className="rounded-[28px] border border-[var(--border)] bg-[var(--surface)] p-8 text-center">
         <Bookmark className="mx-auto h-10 w-10 text-[var(--text-muted)]" aria-hidden="true" />
-        <h2 className="mt-3 text-lg font-bold text-[var(--text)]">Список обраного порожній</h2>
+        <h2 className="mt-3 text-lg font-extrabold text-[var(--text)]">Список обраного порожній</h2>
         <p className="mt-1 text-sm text-[var(--text-muted)]">
           Натисніть іконку закладки на будь-якому підручнику чи ГДЗ-завданні, щоб швидко повертатися до нього.
         </p>
         <Link
-          href="/8-klas"
-          className="tap-target mt-5 inline-flex items-center justify-center rounded-xl bg-[var(--accent)] px-5 text-sm font-semibold text-white hover:bg-[var(--accent-hover)]"
+          href="/poshuk"
+          className="tap-target m3-pill-btn mt-5 inline-flex items-center justify-center bg-[var(--accent)] px-5 text-sm font-bold text-white hover:bg-[var(--accent-hover)]"
         >
-          Переглянути 8 клас
+          Знайти підручник
         </Link>
       </div>
     );
@@ -36,11 +39,23 @@ export function FavoritesView() {
 
   return (
     <div className="space-y-8">
+      <ConfirmDialog
+        open={confirmOpen}
+        title="Очистити все обране?"
+        description="Усі збережені підручники та завдання ГДЗ будуть видалені з цього пристрою."
+        confirmLabel="Очистити"
+        danger
+        onConfirm={() => {
+          clearAllFavorites();
+          setConfirmOpen(false);
+        }}
+        onCancel={() => setConfirmOpen(false)}
+      />
       <div className="flex justify-end">
         <button
           type="button"
-          onClick={clearAllFavorites}
-          className="tap-target inline-flex items-center gap-1.5 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3.5 text-xs font-semibold text-[var(--text-muted)] hover:border-red-400 hover:text-red-600"
+          onClick={() => setConfirmOpen(true)}
+          className="tap-target m3-pill-btn inline-flex items-center gap-1.5 border border-[var(--border)] bg-[var(--surface)] px-4 text-xs font-bold text-[var(--text-muted)] hover:border-red-400 hover:text-red-600"
         >
           <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
           <span>Очистити все</span>

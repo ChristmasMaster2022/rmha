@@ -1,6 +1,9 @@
+import { revalidatePath } from "next/cache";
 import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
 import { requireAdmin } from "@/lib/auth/guard";
+import { verifySameOrigin } from "@/lib/auth/rate-limit";
+import { invalidateCatalogCache } from "@/lib/catalog";
 import { prisma } from "@/lib/db";
 import { slugifyUk } from "@/lib/translit";
 
@@ -53,6 +56,9 @@ export async function PATCH(
   request: NextRequest,
   context: { params: Promise<{ id: string }> }
 ) {
+  if (!verifySameOrigin(request)) {
+    return NextResponse.json({ error: "Forbidden" }, { status: 403 });
+  }
   const auth = await requireAdmin();
   if (!auth.ok) {
     return NextResponse.json({ error: "Не авторизовано" }, { status: auth.status });
@@ -121,13 +127,18 @@ export async function PATCH(
     });
   });
 
+  invalidateCatalogCache();
+  revalidatePath("/", "layout");
   return NextResponse.json({ item: updated });
 }
 
 export async function DELETE(
-  _request: NextRequest,
+  request: NextRequest,
   context: { params: Promise<{ id: string }> }
 ) {
+  if (!verifySameOrigin(request)) {
+    return NextResponse.json({ error: "Forbidden" }, { status: 403 });
+  }
   const auth = await requireAdmin();
   if (!auth.ok) {
     return NextResponse.json({ error: "Не авторизовано" }, { status: auth.status });
@@ -135,5 +146,7 @@ export async function DELETE(
 
   const { id } = await context.params;
   await prisma.book.delete({ where: { id } });
+  invalidateCatalogCache();
+  revalidatePath("/", "layout");
   return NextResponse.json({ ok: true });
 }

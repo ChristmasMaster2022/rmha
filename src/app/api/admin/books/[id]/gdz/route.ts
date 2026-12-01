@@ -1,6 +1,9 @@
 import { NextRequest, NextResponse } from "next/server";
+import { revalidatePath } from "next/cache";
 import { z } from "zod";
 import { requireAdmin } from "@/lib/auth/guard";
+import { verifySameOrigin } from "@/lib/auth/rate-limit";
+import { invalidateCatalogCache } from "@/lib/catalog";
 import { prisma } from "@/lib/db";
 import { slugifyTaskNumber } from "@/lib/translit";
 
@@ -13,6 +16,8 @@ const createTasksSchema = z.object({
         sectionId: z.string().optional().nullable(),
         bookPage: z.coerce.number().int().positive().optional().nullable(),
         textMarkdown: z.string().max(15000).optional().nullable(),
+        hintMarkdown: z.string().max(5000).optional().nullable(),
+        videoUrl: z.string().url().max(500).optional().nullable().or(z.literal("")),
         images: z
           .array(
             z.object({
@@ -35,6 +40,8 @@ const patchTaskSchema = z.object({
   sectionId: z.string().optional().nullable(),
   bookPage: z.coerce.number().int().positive().optional().nullable(),
   textMarkdown: z.string().max(15000).optional().nullable(),
+  hintMarkdown: z.string().max(5000).optional().nullable(),
+  videoUrl: z.string().url().max(500).optional().nullable().or(z.literal("")),
   orderedTaskIds: z.array(z.string()).optional(),
   sectionTitle: z.string().trim().min(1).max(200).optional(),
 });
@@ -83,6 +90,9 @@ export async function POST(
   request: NextRequest,
   context: { params: Promise<{ id: string }> }
 ) {
+  if (!verifySameOrigin(request)) {
+    return NextResponse.json({ error: "Некоректне джерело запиту" }, { status: 403 });
+  }
   const auth = await requireAdmin();
   if (!auth.ok) {
     return NextResponse.json({ error: "Не авторизовано" }, { status: auth.status });
@@ -141,6 +151,8 @@ export async function POST(
         slug: uniqueSlug,
         bookPage: t.bookPage ?? null,
         textMarkdown: t.textMarkdown ?? null,
+        hintMarkdown: t.hintMarkdown ?? null,
+        videoUrl: t.videoUrl || null,
         sortOrder: existingCount + i,
         images: {
           create: t.images.map((img, idx) => ({
@@ -157,6 +169,8 @@ export async function POST(
     createdItems.push(created);
   }
 
+  invalidateCatalogCache();
+  revalidatePath("/", "layout");
   return NextResponse.json({ items: createdItems }, { status: 201 });
 }
 
@@ -164,6 +178,9 @@ export async function PATCH(
   request: NextRequest,
   context: { params: Promise<{ id: string }> }
 ) {
+  if (!verifySameOrigin(request)) {
+    return NextResponse.json({ error: "Некоректне джерело запиту" }, { status: 403 });
+  }
   const auth = await requireAdmin();
   if (!auth.ok) {
     return NextResponse.json({ error: "Не авторизовано" }, { status: auth.status });
@@ -231,10 +248,14 @@ export async function PATCH(
       ...(data.sectionId !== undefined ? { sectionId: data.sectionId || null } : {}),
       ...(data.bookPage !== undefined ? { bookPage: data.bookPage } : {}),
       ...(data.textMarkdown !== undefined ? { textMarkdown: data.textMarkdown } : {}),
+      ...(data.hintMarkdown !== undefined ? { hintMarkdown: data.hintMarkdown } : {}),
+      ...(data.videoUrl !== undefined ? { videoUrl: data.videoUrl || null } : {}),
     },
     include: { images: true, section: true },
   });
 
+  invalidateCatalogCache();
+  revalidatePath("/", "layout");
   return NextResponse.json({ item: updated });
 }
 
@@ -242,6 +263,9 @@ export async function DELETE(
   request: NextRequest,
   context: { params: Promise<{ id: string }> }
 ) {
+  if (!verifySameOrigin(request)) {
+    return NextResponse.json({ error: "Некоректне джерело запиту" }, { status: 403 });
+  }
   const auth = await requireAdmin();
   if (!auth.ok) {
     return NextResponse.json({ error: "Не авторизовано" }, { status: auth.status });
@@ -261,5 +285,7 @@ export async function DELETE(
     },
   });
 
+  invalidateCatalogCache();
+  revalidatePath("/", "layout");
   return NextResponse.json({ ok: true });
 }

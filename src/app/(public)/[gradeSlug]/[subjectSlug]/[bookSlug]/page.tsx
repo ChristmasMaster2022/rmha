@@ -1,17 +1,34 @@
-import { BookOpen, CheckSquare, Download } from "lucide-react";
+import { BookOpen, CheckSquare } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BookCover } from "@/components/public/book-cover";
 import { BookVisitTracker } from "@/components/public/book-visit-tracker";
 import { Breadcrumbs } from "@/components/public/breadcrumbs";
+import { DownloadPdfButton } from "@/components/public/download-pdf-button";
 import { FavoriteButton } from "@/components/public/favorite-button";
 import { JsonLd } from "@/components/public/json-ld";
+import { ShareButton } from "@/components/public/share-button";
 import { SubjectPageBackdrop } from "@/components/public/subject-page-backdrop";
 import { SubjectPatternBackground } from "@/components/public/subject-pattern-bg";
 import { formatFileSize, getBookDetail } from "@/lib/catalog";
+import { REAL_BOOKS_8 } from "@/lib/catalog-8-klas";
 
 export const revalidate = 300;
+
+export function generateStaticParams() {
+  const params: { gradeSlug: string; subjectSlug: string; bookSlug: string }[] = [];
+  for (const b of REAL_BOOKS_8) {
+    for (const g of b.gradeNumbers) {
+      params.push({
+        gradeSlug: `${g}-klas`,
+        subjectSlug: b.subjectSlug,
+        bookSlug: b.urlSlug,
+      });
+    }
+  }
+  return params;
+}
 
 export async function generateMetadata({
   params,
@@ -54,7 +71,10 @@ export default async function BookDetailPage({
   return (
     <>
       <SubjectPageBackdrop subjectSlug={book.subjectSlug} color={book.subjectColor} />
-      <div className="space-y-8 animate-m3-up">
+      <div
+        className="space-y-8 animate-m3-up"
+        style={{ "--accent": book.subjectColor } as React.CSSProperties}
+      >
         <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -199,18 +219,18 @@ export default async function BookDetailPage({
                 className="tap-target m3-pill-btn inline-flex items-center justify-center gap-2 border border-[var(--border)] bg-[var(--m3-surface-container)] px-5 text-sm font-bold text-[var(--text)] hover:border-[var(--accent)] hover:bg-[var(--m3-primary-container)] hover:text-[var(--m3-on-primary-container)]"
               >
                 <CheckSquare className="h-4 w-4 text-emerald-600" aria-hidden="true" />
-                <span>ГДЗ {totalTasks > 0 ? `(${totalTasks})` : ""}</span>
+                <span>{totalTasks > 0 ? `ГДЗ + підказки (${totalTasks})` : "ГДЗ"}</span>
               </Link>
 
-              {book.hasPdf && (
-                <a
-                  href={`/api/books/${encodeURIComponent(book.slug)}/pdf?download=1`}
-                  className="tap-target m3-pill-btn inline-flex items-center justify-center gap-2 border border-[var(--border)] bg-[var(--surface)] px-5 text-sm font-bold text-[var(--text)] hover:border-[var(--accent)]"
-                >
-                  <Download className="h-4 w-4" aria-hidden="true" />
-                  <span>Завантажити PDF</span>
-                </a>
+              {book.hasPdf && book.pdfUrl && (
+                <DownloadPdfButton
+                  url={book.pdfUrl}
+                  fileName={`${book.slug}.pdf`}
+                  label="Завантажити PDF"
+                />
               )}
+
+              <ShareButton title={book.title} />
 
               <FavoriteButton
                 withLabel

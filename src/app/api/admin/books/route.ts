@@ -1,7 +1,10 @@
 import { BookStatus, BookType, Prisma } from "@prisma/client";
+import { revalidatePath } from "next/cache";
 import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
 import { requireAdmin } from "@/lib/auth/guard";
+import { verifySameOrigin } from "@/lib/auth/rate-limit";
+import { invalidateCatalogCache } from "@/lib/catalog";
 import { prisma } from "@/lib/db";
 import { slugifyUk } from "@/lib/translit";
 
@@ -87,6 +90,9 @@ export async function GET(request: NextRequest) {
 }
 
 export async function POST(request: NextRequest) {
+  if (!verifySameOrigin(request)) {
+    return NextResponse.json({ error: "Forbidden" }, { status: 403 });
+  }
   const auth = await requireAdmin();
   if (!auth.ok) {
     return NextResponse.json({ error: "Не авторизовано" }, { status: auth.status });
@@ -138,5 +144,7 @@ export async function POST(request: NextRequest) {
     },
   });
 
+  invalidateCatalogCache();
+  revalidatePath("/", "layout");
   return NextResponse.json({ item: created }, { status: 201 });
 }

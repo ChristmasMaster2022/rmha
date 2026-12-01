@@ -146,6 +146,78 @@ export function getClientIp(request: Request): string {
   return "unknown";
 }
 
+export function verifySameOrigin(request: Request): boolean {
+  const origin = request.headers.get("origin");
+  const referer = request.headers.get("referer");
+  const host = request.headers.get("x-forwarded-host") || request.headers.get("host");
+  if (!host) return true;
+
+  const allowedHosts = new Set<string>([host.toLowerCase()]);
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim();
+  if (siteUrl) {
+    try {
+      allowedHosts.add(new URL(siteUrl).host.toLowerCase());
+    } catch {
+      // ignore invalid env
+    }
+  }
+
+  if (origin) {
+    try {
+      return allowedHosts.has(new URL(origin).host.toLowerCase());
+    } catch {
+      return false;
+    }
+  }
+  if (referer) {
+    try {
+      return allowedHosts.has(new URL(referer).host.toLowerCase());
+    } catch {
+      return false;
+    }
+  }
+  return true;
+}
+
+export async function checkDistributedRateLimit(
+  key: string,
+  maxRequests: number,
+  windowMs: number,
+  now = Date.now()
+): Promise<{ allowed: boolean; retryAfterSeconds: number }> {
+  if (isDatabaseConfigured()) {
+    try {
+      const existing = await prisma.loginAttempt.findUnique({ where: { key } });
+      if (!existing || existing.updatedAt.getTime() + windowMs <= now) {
+        await prisma.loginAttempt.upsert({
+          where: { key },
+          create: { key, count: 1, blockedUntil: new Date(now + windowMs) },
+          update: { count: 1, blockedUntil: new Date(now + windowMs) },
+        });
+        return { allowed: true, retryAfterSeconds: 0 };
+      }
+
+      if (existing.count >= maxRequests) {
+        const resetMs = (existing.blockedUntil?.getTime() ?? existing.updatedAt.getTime() + windowMs) - now;
+        return {
+          allowed: false,
+          retryAfterSeconds: Math.max(1, Math.ceil(resetMs / 1000)),
+        };
+      }
+
+      await prisma.loginAttempt.update({
+        where: { key },
+        data: { count: { increment: 1 } },
+      });
+      return { allowed: true, retryAfterSeconds: 0 };
+    } catch {
+      // Fall back to in-memory window if DB unreachable
+    }
+  }
+
+  return checkGenericRateLimit(key, maxRequests, windowMs, now);
+}
+
 export function checkGenericRateLimit(
   key: string,
   maxRequests: number,

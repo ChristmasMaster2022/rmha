@@ -6,6 +6,7 @@ import {
   clearLoginAttempts,
   getClientIp,
   recordFailedLogin,
+  verifySameOrigin,
 } from "@/lib/auth/rate-limit";
 import {
   createUserSessionToken,
@@ -20,6 +21,9 @@ const loginSchema = z.object({
 });
 
 export async function POST(request: NextRequest) {
+  if (!verifySameOrigin(request)) {
+    return NextResponse.json({ error: "Forbidden" }, { status: 403 });
+  }
   if (!isDatabaseConfigured()) {
     return NextResponse.json(
       { error: "База даних ще не підключена. Додайте DATABASE_URL." },

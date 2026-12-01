@@ -26,6 +26,9 @@ export function AdminSidebarPanel() {
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
+    if (typeof document === "undefined" || !document.cookie.includes("rmha_admin_hint=1")) {
+      return;
+    }
     let active = true;
     fetch("/api/admin/auth/me")
       .then((res) => (res.ok ? (res.json() as Promise<AdminMe>) : null))

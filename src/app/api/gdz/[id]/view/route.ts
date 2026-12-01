@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { checkGenericRateLimit, getClientIp } from "@/lib/auth/rate-limit";
+import { checkDistributedRateLimit, getClientIp } from "@/lib/auth/rate-limit";
 import { incrementGdzTaskView } from "@/lib/catalog";
 
 export async function POST(
@@ -11,7 +11,7 @@ export async function POST(
     return NextResponse.json({ ok: true });
   }
 
-  const rate = checkGenericRateLimit(`view-gdz:${getClientIp(request)}`, 60, 60 * 1000);
+  const rate = await checkDistributedRateLimit(`view-gdz:${getClientIp(request)}`, 60, 60 * 1000);
   if (!rate.allowed) {
     return NextResponse.json({ ok: false }, { status: 429 });
   }

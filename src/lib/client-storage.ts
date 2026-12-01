@@ -181,6 +181,14 @@ export function useSavedBookPage(bookSlug: string): number | null {
   return typeof page === "number" && page >= 1 ? page : null;
 }
 
+export function useReaderProgressMap(): Record<string, number> {
+  return useSyncExternalStore(
+    subscribeStorage,
+    readProgressMap,
+    () => EMPTY_PROGRESS
+  );
+}
+
 export function saveBookReaderPage(bookSlug: string, pageNumber: number): void {
   if (typeof window === "undefined" || pageNumber < 1) return;
   const current = readProgressMap();

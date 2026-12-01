@@ -1,10 +1,11 @@
 "use client";
 
-import { BookCheck, Check, LogOut, Plus, Search, User } from "lucide-react";
+import { BookCheck, Check, KeyRound, LogOut, Pencil, Plus, Search, Trash2, User } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { CatalogBook } from "@/lib/catalog";
+import { ConfirmDialog } from "@/components/public/confirm-dialog";
 
 interface AccountUser {
   id: string;
@@ -31,13 +32,51 @@ export function AccountView({
   const [selectedSlugs, setSelectedSlugs] = useState<Set<string>>(
     () => new Set(initialBookSlugs)
   );
-  const [mode, setMode] = useState<"login" | "register">("register");
+  const [mode, setMode] = useState<"login" | "register" | "forgot">("register");
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [gradeNumber, setGradeNumber] = useState(8);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [forgotMessage, setForgotMessage] = useState<string | null>(null);
+  const [editOpen, setEditOpen] = useState(false);
+  const [editName, setEditName] = useState(initialUser?.name ?? "");
+  const [editGrade, setEditGrade] = useState(initialUser?.gradeNumber ?? 8);
+  const [currentPassword, setCurrentPassword] = useState("");
+  const [newPassword, setNewPassword] = useState("");
+  const [profileNotice, setProfileNotice] = useState<string | null>(null);
+  const [confirmDeleteOpen, setConfirmDeleteOpen] = useState(false);
+  const [deleting, setDeleting] = useState(false);
+
+  // Автоматична синхронізація локального Обраного з акаунтом (#37)
+  useEffect(() => {
+    if (!user) return;
+    try {
+      const raw = window.localStorage.getItem("rmha_fav_books_v1");
+      if (!raw) return;
+      const localSlugs = JSON.parse(raw) as unknown;
+      if (!Array.isArray(localSlugs) || localSlugs.length === 0) return;
+      const validLocal = localSlugs.filter((s): s is string => typeof s === "string");
+      if (validLocal.length === 0) return;
+
+      fetch("/api/account/books", {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ slugs: validLocal }),
+      })
+        .then((r) => (r.ok ? r.json() : null))
+        .then((data: { slugs?: string[] } | null) => {
+          if (data?.slugs) {
+            setSelectedSlugs(new Set(data.slugs));
+            window.localStorage.setItem("rmha_fav_books_v1", JSON.stringify(data.slugs));
+          }
+        })
+        .catch(() => {});
+    } catch {
+      // ignore localStorage errors
+    }
+  }, [user]);
 
   const [bookSearch, setBookSearch] = useState("");
   const [subjectFilter, setSubjectFilter] = useState("");
@@ -166,6 +205,7 @@ export function AccountView({
               onClick={() => {
                 setMode("login");
                 setError(null);
+                setForgotMessage(null);
               }}
               className={`h-10 rounded-lg text-xs sm:text-sm font-semibold transition-colors ${
                 mode === "login"
@@ -177,6 +217,71 @@ export function AccountView({
             </button>
           </div>
 
+          {mode === "forgot" ? (
+            <form
+              onSubmit={async (e) => {
+                e.preventDefault();
+                setError(null);
+                setForgotMessage(null);
+                setLoading(true);
+                try {
+                  const res = await fetch("/api/account/forgot-password", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ email }),
+                  });
+                  const data = (await res.json().catch(() => ({}))) as { message?: string; error?: string };
+                  if (!res.ok) setError(data.error ?? "Не вдалося надіслати лист");
+                  else setForgotMessage(data.message ?? "Якщо email зареєстрований, лист надіслано.");
+                } catch {
+                  setError("Помилка мережі");
+                } finally {
+                  setLoading(false);
+                }
+              }}
+              className="space-y-4"
+            >
+              <div>
+                <label className="block text-xs font-semibold">Email для відновлення</label>
+                <input
+                  type="email"
+                  required
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
+                  placeholder="you@example.com"
+                  className="mt-1.5 h-11 w-full rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3.5 text-sm"
+                />
+              </div>
+              {error && (
+                <p role="alert" className="rounded-xl border border-red-300 bg-red-50 px-3 py-2 text-xs text-red-700 dark:border-red-900 dark:bg-red-950/40 dark:text-red-300">
+                  {error}
+                </p>
+              )}
+              {forgotMessage && (
+                <p className="rounded-xl border border-emerald-300 bg-emerald-50 px-3 py-2 text-xs text-emerald-800 dark:border-emerald-900 dark:bg-emerald-950/40 dark:text-emerald-200">
+                  {forgotMessage}
+                </p>
+              )}
+              <button
+                type="submit"
+                disabled={loading}
+                className="tap-target w-full rounded-xl bg-[var(--accent)] text-sm font-semibold text-white hover:bg-[var(--accent-hover)] disabled:opacity-60"
+              >
+                {loading ? "Надсилання..." : "Надіслати інструкцію"}
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setMode("login");
+                  setError(null);
+                  setForgotMessage(null);
+                }}
+                className="w-full text-center text-xs font-semibold text-[var(--accent)] hover:underline"
+              >
+                ← Повернутися до входу
+              </button>
+            </form>
+          ) : (
           <form onSubmit={handleAuthSubmit} className="space-y-4">
             {mode === "register" && (
               <>
@@ -250,7 +355,22 @@ export function AccountView({
             >
               {mode === "register" ? "Створити акаунт" : "Увійти"}
             </button>
+
+            {mode === "login" && (
+              <button
+                type="button"
+                onClick={() => {
+                  setMode("forgot");
+                  setError(null);
+                }}
+                className="inline-flex w-full items-center justify-center gap-1.5 text-xs font-semibold text-[var(--accent)] hover:underline"
+              >
+                <KeyRound className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>Забули пароль?</span>
+              </button>
+            )}
           </form>
+          )}
         </div>
       </div>
     );
@@ -276,13 +396,26 @@ export function AccountView({
           </div>
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           <Link
             href="/"
             className="tap-target inline-flex items-center rounded-xl border border-[var(--border)] bg-[var(--bg)] px-4 text-xs font-semibold hover:border-[var(--accent)]"
           >
             На головну →
           </Link>
+          <button
+            type="button"
+            onClick={() => {
+              setEditName(user.name);
+              setEditGrade(user.gradeNumber);
+              setEditOpen((v) => !v);
+              setProfileNotice(null);
+            }}
+            className="tap-target inline-flex items-center gap-1.5 rounded-xl border border-[var(--border)] px-3.5 text-xs font-semibold hover:border-[var(--accent)]"
+          >
+            <Pencil className="h-4 w-4" aria-hidden="true" />
+            <span>Профіль</span>
+          </button>
           <button
             type="button"
             onClick={handleLogout}
@@ -293,6 +426,129 @@ export function AccountView({
           </button>
         </div>
       </div>
+
+      {editOpen && (
+        <section className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5 space-y-4">
+          <div className="flex items-center justify-between gap-2">
+            <h2 className="text-base font-bold">Редагувати профіль</h2>
+            <button
+              type="button"
+              onClick={() => setConfirmDeleteOpen(true)}
+              className="inline-flex items-center gap-1.5 rounded-xl border border-red-300 bg-red-50 px-3 py-1.5 text-xs font-semibold text-red-700 hover:bg-red-100 dark:border-red-900 dark:bg-red-950/40 dark:text-red-300"
+            >
+              <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>Видалити акаунт</span>
+            </button>
+          </div>
+          <form
+            onSubmit={async (e) => {
+              e.preventDefault();
+              setProfileNotice(null);
+              const payload: Record<string, unknown> = {
+                name: editName.trim(),
+                gradeNumber: editGrade,
+              };
+              if (newPassword.trim()) {
+                payload.currentPassword = currentPassword;
+                payload.newPassword = newPassword.trim();
+              }
+              const res = await fetch("/api/account/me", {
+                method: "PATCH",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(payload),
+              });
+              const data = (await res.json().catch(() => ({}))) as { user?: AccountUser; error?: string };
+              if (!res.ok) {
+                setProfileNotice(data.error ?? "Помилка оновлення");
+              } else if (data.user) {
+                setUser(data.user);
+                setCurrentPassword("");
+                setNewPassword("");
+                setProfileNotice("Зміни збережено!");
+                router.refresh();
+              }
+            }}
+            className="grid grid-cols-1 sm:grid-cols-2 gap-3"
+          >
+            <div>
+              <label className="block text-xs font-semibold">Ім&apos;я</label>
+              <input
+                type="text"
+                required
+                minLength={2}
+                value={editName}
+                onChange={(e) => setEditName(e.target.value)}
+                className="mt-1 h-10 w-full rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 text-sm"
+              />
+            </div>
+            <div>
+              <label className="block text-xs font-semibold">Клас</label>
+              <select
+                value={editGrade}
+                onChange={(e) => setEditGrade(Number.parseInt(e.target.value, 10))}
+                className="mt-1 h-10 w-full rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 text-sm"
+              >
+                {Array.from({ length: 11 }, (_, i) => i + 1).map((n) => (
+                  <option key={n} value={n}>
+                    {n} клас
+                  </option>
+                ))}
+              </select>
+            </div>
+            <div>
+              <label className="block text-xs font-semibold">Поточний пароль (для зміни пароля)</label>
+              <input
+                type="password"
+                value={currentPassword}
+                onChange={(e) => setCurrentPassword(e.target.value)}
+                className="mt-1 h-10 w-full rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 text-sm"
+              />
+            </div>
+            <div>
+              <label className="block text-xs font-semibold">Новий пароль (необов&apos;язково)</label>
+              <input
+                type="password"
+                minLength={6}
+                value={newPassword}
+                onChange={(e) => setNewPassword(e.target.value)}
+                className="mt-1 h-10 w-full rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 text-sm"
+              />
+            </div>
+            <div className="sm:col-span-2 flex flex-wrap items-center justify-between gap-2 pt-1">
+              {profileNotice ? (
+                <p className="text-xs font-semibold text-[var(--accent)]">{profileNotice}</p>
+              ) : (
+                <span />
+              )}
+              <button
+                type="submit"
+                className="tap-target rounded-xl bg-[var(--accent)] px-4 text-xs font-semibold text-white hover:bg-[var(--accent-hover)]"
+              >
+                Зберегти зміни
+              </button>
+            </div>
+          </form>
+        </section>
+      )}
+
+      <ConfirmDialog
+        open={confirmDeleteOpen}
+        title="Видалити акаунт?"
+        description="Акаунт і список обраних підручників у хмарі будуть видалені безповоротно."
+        confirmLabel={deleting ? "Видалення..." : "Видалити назавжди"}
+        danger
+        onCancel={() => setConfirmDeleteOpen(false)}
+        onConfirm={async () => {
+          setDeleting(true);
+          const res = await fetch("/api/account/me", { method: "DELETE" });
+          setDeleting(false);
+          setConfirmDeleteOpen(false);
+          if (res.ok) {
+            setUser(null);
+            router.refresh();
+          }
+        }}
+      />
 
       <section className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5 space-y-4">
         <div>

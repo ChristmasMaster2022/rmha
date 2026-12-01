@@ -36,6 +36,8 @@ interface ExistingTask {
   sectionId: string | null;
   bookPage: number | null;
   textMarkdown: string | null;
+  hintMarkdown?: string | null;
+  videoUrl?: string | null;
   sortOrder: number;
   images: TaskImageItem[];
 }
@@ -75,6 +77,10 @@ export function GdzManager({
   const [manualPage, setManualPage] = useState("");
   const [manualSectionId, setManualSectionId] = useState("");
   const [manualText, setManualText] = useState("");
+  const [manualHint, setManualHint] = useState("");
+  const [manualVideoUrl, setManualVideoUrl] = useState("");
+  const [bulkJsonText, setBulkJsonText] = useState("");
+  const [bulkStatus, setBulkStatus] = useState<string | null>(null);
 
   const loadData = useCallback(async () => {
     setLoading(true);
@@ -225,6 +231,8 @@ export function GdzManager({
             sectionId: manualSectionId || null,
             bookPage: manualPage ? Number.parseInt(manualPage, 10) : null,
             textMarkdown: manualText || null,
+            hintMarkdown: manualHint || null,
+            videoUrl: manualVideoUrl.trim() || null,
             images: [],
           },
         ],
@@ -234,7 +242,84 @@ export function GdzManager({
       setManualNumber("");
       setManualPage("");
       setManualText("");
+      setManualHint("");
+      setManualVideoUrl("");
       await loadData();
+    }
+  }
+
+  async function handleBulkImport(e: React.FormEvent) {
+    e.preventDefault();
+    setBulkStatus(null);
+    const raw = bulkJsonText.trim();
+    if (!raw) return;
+    try {
+      let parsedTasks: Array<{
+        number: string;
+        bookPage?: number | null;
+        textMarkdown?: string | null;
+        hintMarkdown?: string | null;
+        videoUrl?: string | null;
+      }> = [];
+      if (raw.startsWith("[") || raw.startsWith("{")) {
+        const json = JSON.parse(raw) as unknown;
+        const arr = Array.isArray(json)
+          ? json
+          : Array.isArray((json as { tasks?: unknown[] }).tasks)
+            ? (json as { tasks: unknown[] }).tasks
+            : [];
+        parsedTasks = arr
+          .map((item) => {
+            const o = item as Record<string, unknown>;
+            return {
+              number: String(o.number ?? "").trim(),
+              bookPage: o.bookPage ? Number(o.bookPage) : null,
+              textMarkdown: typeof o.textMarkdown === "string" ? o.textMarkdown : null,
+              hintMarkdown: typeof o.hintMarkdown === "string" ? o.hintMarkdown : null,
+              videoUrl: typeof o.videoUrl === "string" ? o.videoUrl : null,
+            };
+          })
+          .filter((t) => t.number.length > 0);
+      } else {
+        // Markdown blocks separated by "## Задача <N>" or "## <N>"
+        const chunks = raw.split(/\n(?=##\s+)/g);
+        for (const chunk of chunks) {
+          const lines = chunk.trim().split("\n");
+          const heading = lines[0]?.replace(/^##\s*(Задача|№)?\s*/i, "").trim();
+          if (!heading) continue;
+          const body = lines.slice(1).join("\n").trim();
+          parsedTasks.push({ number: heading, textMarkdown: body || null });
+        }
+      }
+      if (parsedTasks.length === 0) {
+        setBulkStatus("Не знайдено завдань у введеному тексті.");
+        return;
+      }
+      const res = await fetch(`/api/admin/books/${bookId}/gdz`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          tasks: parsedTasks.map((t) => ({
+            number: t.number,
+            sectionId: manualSectionId || null,
+            bookPage: t.bookPage ?? null,
+            textMarkdown: t.textMarkdown ?? null,
+            hintMarkdown: t.hintMarkdown ?? null,
+            videoUrl: t.videoUrl ?? null,
+            images: [],
+          })),
+        }),
+      });
+      if (res.ok) {
+        setBulkStatus(`Імпортовано завдань: ${parsedTasks.length}`);
+        setBulkJsonText("");
+        await loadData();
+      } else {
+        const err = (await res.json().catch(() => ({}))) as { error?: string };
+        setBulkStatus(err.error ?? "Помилка імпорту");
+      }
+    } catch {
+      setBulkStatus("Некоректний JSON або Markdown");
     }
   }
 
@@ -249,6 +334,8 @@ export function GdzManager({
         sectionId: task.sectionId,
         bookPage: task.bookPage,
         textMarkdown: task.textMarkdown,
+        hintMarkdown: task.hintMarkdown ?? null,
+        videoUrl: task.videoUrl ?? null,
       }),
     });
     setEditingTaskId(null);
@@ -532,6 +619,22 @@ export function GdzManager({
             placeholder="Текст розв'язку з формулами KaTeX, напр. $$x^2 - 5x + 6 = 0$$"
             className="w-full rounded-xl border border-[var(--border)] bg-[var(--bg)] p-3 font-mono text-xs sm:text-sm"
           />
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <input
+              type="text"
+              value={manualHint}
+              onChange={(e) => setManualHint(e.target.value)}
+              placeholder="Підказка (крок 1, необов'язково)"
+              className="h-11 rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 text-xs sm:text-sm"
+            />
+            <input
+              type="url"
+              value={manualVideoUrl}
+              onChange={(e) => setManualVideoUrl(e.target.value)}
+              placeholder="Посилання на відеорозбір (YouTube, необов'язково)"
+              className="h-11 rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 text-xs sm:text-sm"
+            />
+          </div>
           <button
             type="submit"
             className="tap-target inline-flex items-center gap-1.5 rounded-xl bg-[var(--accent)] px-4 text-xs font-semibold text-white hover:bg-[var(--accent-hover)]"
@@ -539,6 +642,33 @@ export function GdzManager({
             <Plus className="h-4 w-4" aria-hidden="true" />
             <span>Додати завдання</span>
           </button>
+        </form>
+      </section>
+
+      {/* Масовий імпорт ГДЗ з JSON або Markdown (#49) */}
+      <section className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-4 sm:p-5 space-y-3">
+        <h2 className="text-sm font-bold">Швидкий імпорт ГДЗ (JSON або Markdown)</h2>
+        <p className="text-xs text-[var(--text-muted)]">
+          Вставте JSON-масив <code>{`[{"number":"12","bookPage":15,"textMarkdown":"...","hintMarkdown":"..."}]`}</code> або Markdown з заголовками <code>## 12</code>.
+        </p>
+        <form onSubmit={handleBulkImport} className="space-y-2.5">
+          <textarea
+            rows={4}
+            value={bulkJsonText}
+            onChange={(e) => setBulkJsonText(e.target.value)}
+            placeholder='[{"number":"1","bookPage":5,"textMarkdown":"Відповідь: 42"}]'
+            className="w-full rounded-xl border border-[var(--border)] bg-[var(--bg)] p-3 font-mono text-xs"
+          />
+          <div className="flex flex-wrap items-center gap-3">
+            <button
+              type="submit"
+              className="tap-target inline-flex items-center gap-1.5 rounded-xl border border-[var(--border)] bg-[var(--bg)] px-4 text-xs font-semibold hover:border-[var(--accent)]"
+            >
+              <UploadCloud className="h-4 w-4" aria-hidden="true" />
+              <span>Імпортувати</span>
+            </button>
+            {bulkStatus && <span className="text-xs font-semibold text-[var(--accent)]">{bulkStatus}</span>}
+          </div>
         </form>
       </section>
 
@@ -718,9 +848,37 @@ export function GdzManager({
                             )
                           )
                         }
-                        placeholder="Текстовий розв'язок (Markdown + KaTeX)"
+                        placeholder="Текстовий розв'зок (Markdown + KaTeX)"
                         className="w-full rounded-lg border border-[var(--border)] bg-[var(--surface)] p-2.5 font-mono text-xs"
                       />
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                        <input
+                          type="text"
+                          value={task.hintMarkdown ?? ""}
+                          onChange={(e) =>
+                            setTasks((prev) =>
+                              prev.map((t) =>
+                                t.id === task.id ? { ...t, hintMarkdown: e.target.value } : t
+                              )
+                            )
+                          }
+                          placeholder="Підказка (крок 1)"
+                          className="h-10 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2.5 text-xs"
+                        />
+                        <input
+                          type="url"
+                          value={task.videoUrl ?? ""}
+                          onChange={(e) =>
+                            setTasks((prev) =>
+                              prev.map((t) =>
+                                t.id === task.id ? { ...t, videoUrl: e.target.value } : t
+                              )
+                            )
+                          }
+                          placeholder="URL відеорозбору"
+                          className="h-10 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2.5 text-xs"
+                        />
+                      </div>
                       <button
                         type="button"
                         onClick={() => handleUpdateTask(task)}
