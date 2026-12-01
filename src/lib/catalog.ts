@@ -279,7 +279,7 @@ async function tryGetDbBooks(whereExtra?: Record<string, unknown>): Promise<Cata
         pdfPagesCount: row.pdfPagesCount,
         pdfStatus: row.pdfStatus,
         viewsCount: row.viewsCount,
-        gdzCount: row._count.tasks,
+        gdzCount: Math.max(row._count.tasks, getStaticGdzCount(row.slug)),
         subjectName: row.subject.name,
         subjectSlug: row.subject.slug,
         subjectColor: row.subject.color,
@@ -309,8 +309,8 @@ async function tryGetDbBooks(whereExtra?: Record<string, unknown>): Promise<Cata
 
 async function getAllPublishedBooks(): Promise<CatalogBook[]> {
   const dbBooks = await tryGetDbBooks();
-  if (dbBooks) return dbBooks;
-  return getFallbackBooks();
+  const list = dbBooks ?? getFallbackBooks();
+  return list.filter((b) => b.hasPdf);
 }
 
 function computeGradesFromBooks(books: CatalogBook[]): CatalogGrade[] {
@@ -455,7 +455,24 @@ export async function getBookDetail(
   let sections: CatalogBookDetail["sections"] = [];
   let unsectionedTasks: CatalogGdzTaskSummary[] = [];
 
-  if (isDatabaseConfigured() && !isDbTemporarilyUnavailable()) {
+  const staticGdzPreload = getStaticGdzForBook(matched.slug);
+  const staticCountPreload = staticGdzPreload
+    ? staticGdzPreload.sections.reduce((acc, s) => acc + s.tasks.length, 0)
+    : 0;
+
+  if (staticGdzPreload && staticCountPreload >= 100) {
+    sections = staticGdzPreload.sections.map((s, sIdx) => ({
+      id: `static-sec-${matched.slug}-${sIdx}`,
+      title: s.title,
+      tasks: s.tasks.map((t) => ({
+        id: `static-task-${matched.slug}-${t.slug}`,
+        number: t.number,
+        slug: t.slug,
+        bookPage: t.bookPage,
+        sectionTitle: s.title,
+      })),
+    }));
+  } else if (isDatabaseConfigured() && !isDbTemporarilyUnavailable()) {
     try {
       const dbBook = await withDbTimeout(
         prisma.book.findUnique({
@@ -518,6 +535,27 @@ export async function getBookDetail(
           sectionTitle: s.title,
         })),
       }));
+    }
+  } else {
+    const staticGdz = getStaticGdzForBook(matched.slug);
+    const dbTotal =
+      sections.reduce((acc, s) => acc + s.tasks.length, 0) + unsectionedTasks.length;
+    const staticTotal = staticGdz
+      ? staticGdz.sections.reduce((acc, s) => acc + s.tasks.length, 0)
+      : 0;
+    if (staticGdz && staticTotal > dbTotal) {
+      sections = staticGdz.sections.map((s, sIdx) => ({
+        id: `static-sec-${matched.slug}-${sIdx}`,
+        title: s.title,
+        tasks: s.tasks.map((t) => ({
+          id: `static-task-${matched.slug}-${t.slug}`,
+          number: t.number,
+          slug: t.slug,
+          bookPage: t.bookPage,
+          sectionTitle: s.title,
+        })),
+      }));
+      unsectionedTasks = [];
     }
   }
 
@@ -615,7 +653,11 @@ export async function getBookGdzTask(
     images: [],
   };
 
-  if (isDatabaseConfigured() && !isDbTemporarilyUnavailable()) {
+  if (
+    !currentSummary.id.startsWith("static-task-") &&
+    isDatabaseConfigured() &&
+    !isDbTemporarilyUnavailable()
+  ) {
     try {
       const dbTask = await withDbTimeout(
         prisma.gdzTask.findUnique({

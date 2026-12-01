@@ -17,9 +17,9 @@ export function MobileBottomNav() {
   return (
     <nav
       aria-label="Мобільна навігація"
-      className="fixed inset-x-0 bottom-0 z-40 border-t border-[var(--border)] bg-[var(--surface)]/95 backdrop-blur-sm md:hidden"
+      className="fixed inset-x-3 bottom-3 z-40 rounded-full border border-[var(--border)] bg-[var(--surface)]/95 px-2 py-1 shadow-xl backdrop-blur-md md:hidden"
     >
-      <div className="mx-auto grid max-w-md grid-cols-4">
+      <div className="mx-auto grid max-w-md grid-cols-4 gap-1">
         {ITEMS.map((item) => {
           const Icon = item.icon;
           const isActive =
@@ -29,13 +29,13 @@ export function MobileBottomNav() {
             <Link
               key={item.href}
               href={item.href}
-              className={`tap-target flex flex-col items-center justify-center gap-1 py-2 text-[11px] font-semibold transition-colors ${
+              className={`tap-target m3-pill-btn flex flex-col items-center justify-center gap-0.5 py-1.5 text-[11px] font-bold ${
                 isActive
-                  ? "text-[var(--accent)]"
-                  : "text-[var(--text-muted)] hover:text-[var(--text)]"
+                  ? "bg-[var(--m3-primary-container)] text-[var(--m3-on-primary-container)]"
+                  : "text-[var(--text-muted)] hover:bg-[var(--m3-surface-container)] hover:text-[var(--text)]"
               }`}
             >
-              <Icon className="h-5 w-5" aria-hidden="true" />
+              <Icon className="h-4 w-4" aria-hidden="true" />
               <span>{item.label}</span>
             </Link>
           );

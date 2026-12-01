@@ -26,6 +26,12 @@ export async function POST(request: NextRequest) {
   if (!(file instanceof File)) {
     return NextResponse.json({ error: "Файл не передано" }, { status: 400 });
   }
+  if (!file.type.startsWith("image/")) {
+    return NextResponse.json({ error: "Дозволені лише зображення" }, { status: 400 });
+  }
+  if (file.size > 15 * 1024 * 1024) {
+    return NextResponse.json({ error: "Зображення перевищує ліміт 15 МБ" }, { status: 413 });
+  }
 
   const inputBuffer = Buffer.from(await file.arrayBuffer());
   if (inputBuffer.length === 0) {

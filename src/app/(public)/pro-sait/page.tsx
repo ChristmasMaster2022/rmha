@@ -15,7 +15,7 @@ export default function AboutPage() {
       <article className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6 sm:p-8 space-y-4">
         <h1 className="text-2xl font-bold tracking-tight">Про проєкт RMHA</h1>
         <p className="text-sm sm:text-base leading-relaxed text-[var(--text-muted)]">
-          <strong className="text-[var(--text)]">RMHA (Ready-Made Homework Assignments)</strong> — це
+          <strong className="text-[var(--text)]">RMHA (Готові домашні завдання)</strong> — це
           структурований онлайн-каталог українських шкільних підручників, робочих зошитів і
           готових домашніх завдань (ГДЗ) для 1–11 класів.
         </p>

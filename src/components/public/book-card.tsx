@@ -10,7 +10,7 @@ export function BookCard({ book }: { book: CatalogBook }) {
   const sizeLabel = formatFileSize(book.fileSizeBytes);
 
   return (
-    <article className="m3-card group relative flex flex-col rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-4">
+    <article className="m3-card group relative flex flex-col rounded-[28px] border border-[var(--border)] bg-[var(--surface)]/95 p-4 backdrop-blur-[2px]">
       <div className="flex gap-3.5">
         <Link href={href} className="w-24 shrink-0" tabIndex={-1}>
           <BookCover
@@ -31,7 +31,7 @@ export function BookCard({ book }: { book: CatalogBook }) {
           <div>
             <div className="flex flex-wrap items-center gap-1.5">
               <span
-                className="inline-flex items-center rounded-md px-2 py-0.5 text-[11px] font-semibold"
+                className="inline-flex items-center rounded-full px-2.5 py-0.5 text-[11px] font-bold"
                 style={{
                   backgroundColor:
                     book.type === "TEXTBOOK"
@@ -48,7 +48,7 @@ export function BookCard({ book }: { book: CatalogBook }) {
 
               {book.gdzCount > 0 && (
                 <span
-                  className="inline-flex items-center rounded-md px-2 py-0.5 text-[11px] font-semibold"
+                  className="inline-flex items-center rounded-full px-2.5 py-0.5 text-[11px] font-bold"
                   style={{
                     backgroundColor: "var(--badge-gdz-bg)",
                     color: "var(--badge-gdz-fg)",
@@ -67,7 +67,7 @@ export function BookCard({ book }: { book: CatalogBook }) {
 
             <Link
               href={href}
-              className="mt-2 block text-sm sm:text-base font-bold leading-snug text-[var(--text)] group-hover:text-[var(--accent)]"
+              className="mt-2 block text-sm sm:text-base font-extrabold leading-snug text-[var(--text)] group-hover:text-[var(--accent)]"
             >
               {book.title}
             </Link>
@@ -81,7 +81,7 @@ export function BookCard({ book }: { book: CatalogBook }) {
           <div className="mt-3 flex items-center justify-between gap-2">
             <Link
               href={href}
-              className="tap-target inline-flex items-center rounded-xl bg-[var(--surface-muted)] px-3 text-xs font-semibold text-[var(--text)] transition-colors hover:bg-[var(--accent-soft)] hover:text-[var(--accent)]"
+              className="tap-target m3-pill-btn inline-flex items-center bg-[var(--m3-surface-container)] px-4 text-xs font-bold text-[var(--text)] hover:bg-[var(--m3-primary-container)] hover:text-[var(--m3-on-primary-container)]"
             >
               Відкрити
             </Link>

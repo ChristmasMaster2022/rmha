@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
 import { hashPassword } from "@/lib/auth/password";
+import { checkGenericRateLimit, getClientIp } from "@/lib/auth/rate-limit";
 import {
   createUserSessionToken,
   USER_SESSION_COOKIE_NAME,
@@ -11,11 +12,19 @@ import { isDatabaseConfigured, prisma, withDbTimeout } from "@/lib/db";
 const registerSchema = z.object({
   name: z.string().trim().min(2, "Вкажіть ім'я (мінімум 2 символи)").max(80),
   email: z.string().trim().email("Вкажіть коректний email").max(160),
-  password: z.string().min(6, "Пароль має містити щонайменше 6 символів").max(100),
+  password: z.string().min(8, "Пароль має містити щонайменше 8 символів").max(100),
   gradeNumber: z.coerce.number().int().min(1).max(11).default(8),
 });
 
 export async function POST(request: NextRequest) {
+  const rate = checkGenericRateLimit(`register:${getClientIp(request)}`, 5, 15 * 60 * 1000);
+  if (!rate.allowed) {
+    return NextResponse.json(
+      { error: "Забагато спроб реєстрації. Спробуйте пізніше." },
+      { status: 429 }
+    );
+  }
+
   if (!isDatabaseConfigured()) {
     return NextResponse.json(
       { error: "База даних ще не підключена. Додайте DATABASE_URL, щоб створювати акаунти." },

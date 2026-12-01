@@ -1,14 +1,20 @@
 import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
 import { requireAdmin } from "@/lib/auth/guard";
+import { checkGenericRateLimit, getClientIp } from "@/lib/auth/rate-limit";
 import { isDatabaseConfigured, prisma, withDbTimeout } from "@/lib/db";
 
 const eventSchema = z.object({
   event: z.string().trim().min(1).max(40),
-  path: z.string().trim().min(1).max(300),
+  path: z.string().trim().min(1).max(300).regex(/^\//, "Path must start with /"),
 });
 
 export async function POST(request: NextRequest) {
+  const rate = checkGenericRateLimit(`telemetry:${getClientIp(request)}`, 60, 60 * 1000);
+  if (!rate.allowed) {
+    return NextResponse.json({ ok: false }, { status: 429 });
+  }
+
   if (!isDatabaseConfigured()) {
     return NextResponse.json({ ok: true });
   }

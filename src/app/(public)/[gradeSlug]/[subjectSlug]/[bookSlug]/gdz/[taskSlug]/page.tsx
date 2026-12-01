@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/public/breadcrumbs";
 import { GdzTaskViewer } from "@/components/public/gdz-task-viewer";
+import { SubjectPageBackdrop } from "@/components/public/subject-page-backdrop";
 import { SubjectPatternBackground } from "@/components/public/subject-pattern-bg";
 import { getBookGdzTask } from "@/lib/catalog";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 300;
 
 export async function generateMetadata({
   params,
@@ -48,7 +49,8 @@ export default async function BookGdzTaskPage({
   const bookPath = `/${gradeSlug}/${subjectSlug}/${book.urlSlug}`;
 
   return (
-    <div className="space-y-5">
+    <div className="space-y-5 animate-m3-up">
+      <SubjectPageBackdrop subjectSlug={book.subjectSlug} color={book.subjectColor} />
       <Breadcrumbs
         items={[
           { label: "Головна", href: "/" },
@@ -60,7 +62,7 @@ export default async function BookGdzTaskPage({
         ]}
       />
 
-      <div className="relative overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5 shadow-xs">
+      <div className="relative overflow-hidden rounded-[28px] border border-[var(--border)] bg-[var(--surface)]/95 p-5 shadow-xs backdrop-blur-xs">
         <SubjectPatternBackground subjectSlug={book.subjectSlug} color={book.subjectColor} subtle />
         <div className="relative z-10">
           <p className="text-xs font-semibold uppercase tracking-wider text-[var(--accent)]">

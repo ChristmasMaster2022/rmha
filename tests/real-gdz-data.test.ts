@@ -17,16 +17,21 @@ describe("Real GDZ data integration (Algebra, Geometry, Physics 8th grade 2025)"
   it("loads sections, KaTeX solutions, bookPage, and prev/next navigation via getBookGdzTask", async () => {
     const algebraDetail = await getBookDetail("8-klas", "alhebra", "ister-2025");
     expect(algebraDetail).not.toBeNull();
-    expect(algebraDetail!.gdzCount).toBe(21);
-    expect(algebraDetail!.sections).toHaveLength(2);
+    expect(algebraDetail!.gdzCount).toBe(712);
+    expect(algebraDetail!.sections).toHaveLength(28);
 
     const task7 = await getBookGdzTask("8-klas", "alhebra", "ister-2025", "7");
     expect(task7).not.toBeNull();
     expect(task7!.task.number).toBe("7");
-    expect(task7!.task.bookPage).toBe(8);
+    expect(task7!.task.bookPage).toBe(5);
     expect(task7!.task.textMarkdown).toContain("18");
     expect(task7!.prevTask?.number).toBe("6");
     expect(task7!.nextTask?.number).toBe("8");
+
+    const geoDetail = await getBookDetail("8-klas", "heometriia", "ister-2025-z-vsho");
+    expect(geoDetail).not.toBeNull();
+    expect(geoDetail!.gdzCount).toBe(755);
+    expect(geoDetail!.sections).toHaveLength(27);
 
     const geoTask = await getBookGdzTask(
       "8-klas",

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { BookReader } from "@/components/public/book-reader";
 import { Breadcrumbs } from "@/components/public/breadcrumbs";
+import { SubjectPageBackdrop } from "@/components/public/subject-page-backdrop";
 import { getBookReaderData } from "@/lib/catalog";
 
 export const dynamic = "force-dynamic";
@@ -42,7 +43,8 @@ export default async function ReadBookPage({
   const hasExternalPdf = Boolean(book.pdfUrl && /^https?:\/\//i.test(book.pdfUrl));
 
   return (
-    <div className="space-y-4">
+    <div className="space-y-4 animate-m3-up">
+      <SubjectPageBackdrop subjectSlug={book.subjectSlug} color={book.subjectColor} />
       <Breadcrumbs
         items={[
           { label: "Головна", href: "/" },

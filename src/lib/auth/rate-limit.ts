@@ -128,3 +128,49 @@ export async function clearLoginAttempts(key: string, forceMemory = false): Prom
     await prisma.loginAttempt.deleteMany({ where: { key } }).catch(() => undefined);
   }
 }
+
+interface GenericWindow {
+  count: number;
+  resetAt: number;
+}
+
+const genericLimiterStore = new Map<string, GenericWindow>();
+
+export function getClientIp(request: Request): string {
+  const vercelIp = request.headers.get("x-vercel-forwarded-for");
+  if (vercelIp) return vercelIp.split(",")[0].trim();
+  const realIp = request.headers.get("x-real-ip");
+  if (realIp) return realIp.trim();
+  const forwarded = request.headers.get("x-forwarded-for");
+  if (forwarded) return forwarded.split(",")[0].trim();
+  return "unknown";
+}
+
+export function checkGenericRateLimit(
+  key: string,
+  maxRequests: number,
+  windowMs: number,
+  now = Date.now()
+): { allowed: boolean; retryAfterSeconds: number } {
+  if (genericLimiterStore.size > 5000) {
+    for (const [k, v] of genericLimiterStore) {
+      if (v.resetAt <= now) genericLimiterStore.delete(k);
+    }
+  }
+
+  const existing = genericLimiterStore.get(key);
+  if (!existing || existing.resetAt <= now) {
+    genericLimiterStore.set(key, { count: 1, resetAt: now + windowMs });
+    return { allowed: true, retryAfterSeconds: 0 };
+  }
+
+  if (existing.count >= maxRequests) {
+    return {
+      allowed: false,
+      retryAfterSeconds: Math.max(1, Math.ceil((existing.resetAt - now) / 1000)),
+    };
+  }
+
+  existing.count += 1;
+  return { allowed: true, retryAfterSeconds: 0 };
+}

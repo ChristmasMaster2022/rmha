@@ -4,6 +4,7 @@ import { verifyPassword } from "@/lib/auth/password";
 import {
   checkLoginRateLimit,
   clearLoginAttempts,
+  getClientIp,
   recordFailedLogin,
 } from "@/lib/auth/rate-limit";
 import {
@@ -17,12 +18,6 @@ const loginSchema = z.object({
   email: z.string().trim().min(1, "Вкажіть логін або email"),
   password: z.string().min(1, "Введіть пароль"),
 });
-
-function getClientIp(request: NextRequest): string {
-  const forwarded = request.headers.get("x-forwarded-for");
-  if (forwarded) return forwarded.split(",")[0].trim();
-  return request.headers.get("x-real-ip") || "unknown";
-}
 
 export async function POST(request: NextRequest) {
   if (!isDatabaseConfigured()) {

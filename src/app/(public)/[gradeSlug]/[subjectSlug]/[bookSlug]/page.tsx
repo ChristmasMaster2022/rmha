@@ -7,6 +7,7 @@ import { BookVisitTracker } from "@/components/public/book-visit-tracker";
 import { Breadcrumbs } from "@/components/public/breadcrumbs";
 import { FavoriteButton } from "@/components/public/favorite-button";
 import { JsonLd } from "@/components/public/json-ld";
+import { SubjectPageBackdrop } from "@/components/public/subject-page-backdrop";
 import { SubjectPatternBackground } from "@/components/public/subject-pattern-bg";
 import { formatFileSize, getBookDetail } from "@/lib/catalog";
 
@@ -48,10 +49,11 @@ export default async function BookDetailPage({
     book.sections.reduce((acc, sec) => acc + sec.tasks.length, 0) +
     book.unsectionedTasks.length;
 
-  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://rmha.ua").replace(/\/+$/, "");
+  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://rmha-one.vercel.app").replace(/\/+$/, "");
 
   return (
-    <div className="space-y-8">
+    <div className="space-y-8 animate-m3-up">
+      <SubjectPageBackdrop subjectSlug={book.subjectSlug} color={book.subjectColor} />
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -102,7 +104,7 @@ export default async function BookDetailPage({
         ]}
       />
 
-      <section className="relative overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-8 shadow-xs">
+      <section className="relative overflow-hidden rounded-[28px] border border-[var(--border)] bg-[var(--surface)]/95 p-5 sm:p-8 shadow-xs backdrop-blur-xs">
         <SubjectPatternBackground subjectSlug={book.subjectSlug} color={book.subjectColor} subtle />
         <div className="relative z-10 flex flex-col sm:flex-row gap-6">
           <div className="mx-auto sm:mx-0">
@@ -185,7 +187,7 @@ export default async function BookDetailPage({
             <div className="flex flex-wrap gap-2.5 pt-2">
               <Link
                 href={`${basePath}/chytaty`}
-                className="tap-target inline-flex items-center justify-center gap-2 rounded-xl bg-[var(--accent)] px-5 text-sm font-semibold text-white transition-colors hover:bg-[var(--accent-hover)]"
+                className="tap-target m3-pill-btn inline-flex items-center justify-center gap-2 bg-[var(--accent)] px-6 text-sm font-bold text-white hover:bg-[var(--accent-hover)]"
               >
                 <BookOpen className="h-4 w-4" aria-hidden="true" />
                 <span>Читати онлайн</span>
@@ -193,7 +195,7 @@ export default async function BookDetailPage({
 
               <Link
                 href={`${basePath}/gdz`}
-                className="tap-target inline-flex items-center justify-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--surface-muted)] px-5 text-sm font-semibold text-[var(--text)] transition-colors hover:border-[var(--accent)]"
+                className="tap-target m3-pill-btn inline-flex items-center justify-center gap-2 border border-[var(--border)] bg-[var(--m3-surface-container)] px-5 text-sm font-bold text-[var(--text)] hover:border-[var(--accent)] hover:bg-[var(--m3-primary-container)] hover:text-[var(--m3-on-primary-container)]"
               >
                 <CheckSquare className="h-4 w-4 text-emerald-600" aria-hidden="true" />
                 <span>ГДЗ {totalTasks > 0 ? `(${totalTasks})` : ""}</span>
@@ -202,7 +204,7 @@ export default async function BookDetailPage({
               {book.hasPdf && (
                 <a
                   href={`/api/books/${encodeURIComponent(book.slug)}/pdf?download=1`}
-                  className="tap-target inline-flex items-center justify-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-4 text-sm font-semibold text-[var(--text)] transition-colors hover:border-[var(--accent)]"
+                  className="tap-target m3-pill-btn inline-flex items-center justify-center gap-2 border border-[var(--border)] bg-[var(--surface)] px-5 text-sm font-bold text-[var(--text)] hover:border-[var(--accent)]"
                 >
                   <Download className="h-4 w-4" aria-hidden="true" />
                   <span>Завантажити PDF</span>
@@ -232,34 +234,50 @@ export default async function BookDetailPage({
       </section>
 
       {totalTasks > 0 ? (
-        <section className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-6">
-          <h2 className="text-lg font-bold tracking-tight mb-4">Розділи ГДЗ</h2>
-          <div className="space-y-4">
+        <section className="rounded-[28px] border border-[var(--border)] bg-[var(--surface)]/95 p-5 sm:p-6 backdrop-blur-xs">
+          <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+            <h2 className="text-lg font-extrabold tracking-tight">Розділи ГДЗ ({totalTasks})</h2>
+            <Link
+              href={`${basePath}/gdz`}
+              className="m3-pill-btn bg-[var(--m3-surface-container)] px-3.5 py-1.5 text-xs font-bold text-[var(--accent)] hover:bg-[var(--m3-primary-container)] hover:text-[var(--m3-on-primary-container)]"
+            >
+              Відкрити пошук по номерах →
+            </Link>
+          </div>
+          <div className="space-y-5">
             {book.sections.map((section) => (
               <div key={section.id}>
-                <h3 className="text-sm font-semibold text-[var(--text)] mb-2">
+                <h3 className="text-sm font-bold text-[var(--text)] mb-2">
                   {section.title}
                 </h3>
                 <div className="flex flex-wrap gap-2">
-                  {section.tasks.map((task) => (
+                  {section.tasks.slice(0, 24).map((task) => (
                     <Link
                       key={task.id}
                       href={`${basePath}/gdz/${task.slug}`}
-                      className="tap-target inline-flex min-w-[52px] items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 font-mono text-sm font-semibold hover:border-[var(--accent)] hover:text-[var(--accent)]"
+                      className="tap-target m3-spring inline-flex min-w-[52px] items-center justify-center rounded-2xl border border-[var(--border)] bg-[var(--bg)] px-3 font-mono text-sm font-semibold hover:border-[var(--accent)] hover:bg-[var(--m3-primary-container)] hover:text-[var(--m3-on-primary-container)]"
                     >
                       {task.number}
                     </Link>
                   ))}
+                  {section.tasks.length > 24 && (
+                    <Link
+                      href={`${basePath}/gdz`}
+                      className="tap-target m3-pill-btn inline-flex items-center justify-center bg-[var(--m3-surface-container)] px-4 text-xs font-bold text-[var(--accent)] hover:bg-[var(--m3-primary-container)] hover:text-[var(--m3-on-primary-container)]"
+                    >
+                      Усі {section.tasks.length} →
+                    </Link>
+                  )}
                 </div>
               </div>
             ))}
           </div>
         </section>
       ) : (
-        <section className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-6">
-          <h2 className="text-base font-bold">Розв&apos;язки (ГДЗ) до цього підручника</h2>
+        <section className="rounded-[28px] border border-[var(--border)] bg-[var(--surface)]/95 p-5 sm:p-6 backdrop-blur-xs">
+          <h2 className="text-base font-extrabold">Розв&apos;язки (ГДЗ) до цього підручника</h2>
           <p className="mt-1 text-sm text-[var(--text-muted)]">
-            Готові домашні завдання до цієї книги ще готуються. Поки що доступний сам підручник у PDF.
+            Скоро буде! Готові домашні завдання до цієї книги вже готуються, а сам підручник уже можна читати онлайн.
           </p>
         </section>
       )}

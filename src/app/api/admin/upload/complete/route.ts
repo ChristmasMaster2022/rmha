@@ -36,6 +36,9 @@ export async function POST(request: NextRequest) {
 
   // Presigned S3 режим
   if (publicUrl && !sessionId) {
+    if (!/^(\/api\/storage\/|https:\/\/)/i.test(publicUrl)) {
+      return NextResponse.json({ error: "Некоректний URL файлу" }, { status: 400 });
+    }
     await prisma.book.update({
       where: { id: bookId },
       data: { pdfUrl: publicUrl },

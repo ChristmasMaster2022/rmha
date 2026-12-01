@@ -19,7 +19,7 @@ export function CatalogFilters({
   currentYear = "",
   currentAuthor = "",
   currentHasGdz = false,
-  currentSort = "popular",
+  currentSort = "newest",
 }: CatalogFiltersProps) {
   const router = useRouter();
   const pathname = usePathname();
@@ -43,13 +43,13 @@ export function CatalogFilters({
   const hasAnyFilter = Boolean(currentType || currentYear || currentAuthor || currentHasGdz);
 
   return (
-    <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-3.5 sm:p-4">
+    <div className="rounded-[28px] border border-[var(--border)] bg-[var(--m3-surface-container-low)]/95 p-3.5 sm:p-4 backdrop-blur-xs">
       <div className="flex flex-wrap items-center gap-2.5">
         <select
           aria-label="Тип книги"
           value={currentType}
           onChange={(e) => updateParam("type", e.target.value)}
-          className="h-11 rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 text-xs sm:text-sm font-medium text-[var(--text)]"
+          className="h-11 rounded-full border border-[var(--border)] bg-[var(--surface)] px-4 text-xs sm:text-sm font-semibold text-[var(--text)]"
         >
           <option value="">Усі типи</option>
           <option value="TEXTBOOK">Підручники</option>
@@ -104,9 +104,9 @@ export function CatalogFilters({
           onChange={(e) => updateParam("sort", e.target.value)}
           className="h-11 rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 text-xs sm:text-sm font-medium text-[var(--text)] sm:ml-auto"
         >
-          <option value="popular">За популярністю</option>
           <option value="newest">Спочатку новіші</option>
           <option value="title">За назвою</option>
+          <option value="popular">За переглядами</option>
         </select>
 
         {hasAnyFilter && (

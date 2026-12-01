@@ -1,9 +1,9 @@
 import type { MetadataRoute } from "next";
-import { REAL_BOOKS_8, REAL_GRADES, REAL_SUBJECTS } from "@/lib/catalog-8-klas";
+import { REAL_BOOKS_8, REAL_GRADES } from "@/lib/catalog-8-klas";
 import { getStaticGdzForBook } from "@/lib/gdz-data";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://rmha.ua").replace(/\/+$/, "");
+  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://rmha-one.vercel.app").replace(/\/+$/, "");
   const now = new Date();
 
   const entries: MetadataRoute.Sitemap = [

@@ -26,15 +26,9 @@ export function SiteHeader() {
 
         <nav aria-label="Верхня навігація" className="flex items-center gap-2">
           <Link
-            href="/8-klas"
-            className="tap-target hidden sm:inline-flex items-center rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-semibold text-[var(--text)] transition-colors hover:border-[var(--accent)]"
-          >
-            8 клас
-          </Link>
-          <Link
             href="/obrane"
             aria-label="Обране"
-            className="tap-target hidden md:inline-flex items-center gap-1.5 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-semibold text-[var(--text)] transition-colors hover:border-[var(--accent)]"
+            className="tap-target m3-pill-btn hidden md:inline-flex items-center gap-1.5 border border-[var(--border)] bg-[var(--m3-surface-container-low)] px-4 text-xs font-bold text-[var(--text)] hover:border-[var(--accent)] hover:bg-[var(--m3-surface-container-high)]"
           >
             <Bookmark className="h-4 w-4 text-[var(--accent)]" aria-hidden="true" />
             <span>Обране</span>
@@ -42,7 +36,7 @@ export function SiteHeader() {
           <Link
             href="/account"
             aria-label="Акаунт"
-            className="tap-target hidden md:inline-flex items-center gap-1.5 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-semibold text-[var(--text)] transition-colors hover:border-[var(--accent)]"
+            className="tap-target m3-pill-btn hidden md:inline-flex items-center gap-1.5 border border-[var(--border)] bg-[var(--m3-surface-container-low)] px-4 text-xs font-bold text-[var(--text)] hover:border-[var(--accent)] hover:bg-[var(--m3-surface-container-high)]"
           >
             <User className="h-4 w-4 text-[var(--accent)]" aria-hidden="true" />
             <span>Акаунт</span>

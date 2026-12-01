@@ -44,6 +44,7 @@ export function GdzTaskViewer({
   const swipeStartRef = useRef<{ x: number; y: number } | null>(null);
 
   useEffect(() => {
+    if (task.id.startsWith("static-task-")) return;
     fetch(`/api/gdz/${encodeURIComponent(task.id)}/view`, {
       method: "POST",
     }).catch(() => undefined);
@@ -81,10 +82,10 @@ export function GdzTaskViewer({
       {/* Верхні дії */}
       <div className="flex flex-wrap items-center justify-between gap-2.5">
         <div className="flex flex-wrap items-center gap-2">
-          {task.bookPage && (
+          {task.bookPage != null && task.bookPage > 0 && (
             <Link
               href={`${basePath}/chytaty?page=${task.bookPage}`}
-              className="tap-target inline-flex items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-4 text-xs sm:text-sm font-semibold text-[var(--text)] hover:border-[var(--accent)]"
+              className="tap-target m3-pill-btn inline-flex items-center gap-2 border border-[var(--border)] bg-[var(--surface)] px-4 text-xs sm:text-sm font-bold text-[var(--text)] hover:border-[var(--accent)]"
             >
               <BookOpen className="h-4 w-4 text-[var(--accent)]" aria-hidden="true" />
               <span>Відкрити стор. {task.bookPage} у підручнику</span>

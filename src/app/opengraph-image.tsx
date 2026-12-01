@@ -51,7 +51,7 @@ export default function OpenGraphImage() {
         </div>
 
         <div style={{ fontSize: "20px", color: "#1E40AF", fontWeight: 600 }}>
-          Ready-Made Homework Assignments · Без зайвого шуму
+          Готові домашні завдання · Без зайвого шуму
         </div>
       </div>
     ),

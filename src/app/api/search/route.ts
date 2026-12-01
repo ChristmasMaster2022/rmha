@@ -24,5 +24,9 @@ export async function GET(request: NextRequest) {
     limit: Number.isFinite(limit) ? limit : 12,
   });
 
-  return NextResponse.json(results);
+  return NextResponse.json(results, {
+    headers: {
+      "Cache-Control": "public, s-maxage=60, stale-while-revalidate=300",
+    },
+  });
 }

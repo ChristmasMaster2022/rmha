@@ -4,7 +4,7 @@ export function SiteFooter() {
   return (
     <footer className="border-t border-[var(--border)] bg-[var(--surface)]/50 pb-20 md:pb-6">
       <div className="mx-auto flex max-w-6xl flex-col sm:flex-row items-center justify-between gap-3 px-4 py-5 text-xs text-[var(--text-muted)]">
-        <p>RMHA — Ready-Made Homework Assignments · Каталог підручників та ГДЗ (1–11 класи)</p>
+        <p>RMHA — Готові домашні завдання · Каталог підручників та ГДЗ (1–11 класи)</p>
         <div className="flex flex-wrap items-center gap-4">
           <Link href="/poshuk" className="hover:text-[var(--text)] transition-colors">
             Пошук

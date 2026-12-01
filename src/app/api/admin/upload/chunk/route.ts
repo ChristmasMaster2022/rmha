@@ -26,10 +26,16 @@ export async function POST(request: NextRequest) {
   if (!sessionId || !Number.isFinite(chunkIndexRaw) || chunkIndexRaw < 0 || !(chunkFile instanceof File)) {
     return NextResponse.json({ error: "Некоректний чанк" }, { status: 400 });
   }
+  if (chunkFile.size > 10 * 1024 * 1024) {
+    return NextResponse.json({ error: "Розмір чанка перевищує 10 МБ" }, { status: 413 });
+  }
 
   const session = await prisma.uploadSession.findUnique({ where: { id: sessionId } });
   if (!session || session.status !== "PENDING") {
     return NextResponse.json({ error: "Сесію завантаження не знайдено" }, { status: 404 });
+  }
+  if (chunkIndexRaw >= session.totalChunks) {
+    return NextResponse.json({ error: "Індекс чанка перевищує totalChunks" }, { status: 400 });
   }
 
   const dir = getChunkDir(sessionId);

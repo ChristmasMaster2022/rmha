@@ -1,4 +1,4 @@
-// AUTO-GENERATED from 834 PDFs in shkola_8_klas_pdfs via scripts/generate-catalog-8.ts
+// AUTO-GENERATED: 198 newest verified books with R2 PDFs
 // Do not edit manually.
 
 export interface RealGrade {
@@ -955,7024 +955,6 @@ export const REAL_AUTHORS: RealAuthor[] = [
 
 export const REAL_BOOKS_8: RealBookItem[] = [
   {
-    "id": "book-1-001",
-    "slug": "anhliiska-mova-1-klas-hubarieva-2024",
-    "urlSlug": "hubarieva-2024",
-    "title": "Англійська мова 1 клас (Губарєва, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Губарєва"
-    ],
-    "year": 2024,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 1 класу (Губарєва, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Англійська мова Губарєва 1 клас 2024 в pdf форматі.pdf",
-    "fileSizeBytes": 34619021,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-002",
-    "slug": "anhliiska-mova-1-klas-dotsenko-2018",
-    "urlSlug": "dotsenko-2018",
-    "title": "Англійська мова 1 клас (Доценко, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Доценко"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 1 класу (Доценко, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова Доценко 1 клас 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 17417489,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-003",
-    "slug": "anhliiska-mova-1-klas-karpiuk-2018",
-    "urlSlug": "karpiuk-2018",
-    "title": "Англійська мова 1 клас (Карпюк, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Карпюк"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 1 класу (Карпюк, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова Карпюк 1 клас 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 15413774,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-004",
-    "slug": "anhliiska-mova-1-klas-karpiuk-2024",
-    "urlSlug": "karpiuk-2024",
-    "title": "Англійська мова 1 клас (Карпюк, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Карпюк"
-    ],
-    "year": 2024,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 1 класу (Карпюк, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова Карпюк 1 клас 2024 в pdf форматі.pdf",
-    "fileSizeBytes": 71494443,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-005",
-    "slug": "anhliiska-mova-1-klas-mitchell-2018",
-    "urlSlug": "mitchell-2018",
-    "title": "Англійська мова 1 клас (Мітчелл, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Мітчелл"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 1 класу (Мітчелл, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Англійська мова Мітчелл 1 клас 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 34237284,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-006",
-    "slug": "anhliiska-mova-1-klas-mitchell-2023",
-    "urlSlug": "mitchell-2023",
-    "title": "Англійська мова 1 клас (Мітчелл, 2023)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Мітчелл"
-    ],
-    "year": 2023,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 1 класу (Мітчелл, 2023). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова Мітчелл 1 клас 2023 в pdf форматі.pdf",
-    "fileSizeBytes": 16408757,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-007",
-    "slug": "anhliiska-mova-1-klas-pukhta-2018",
-    "urlSlug": "pukhta-2018",
-    "title": "Англійська мова 1 клас (Пухта, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Пухта"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 1 класу (Пухта, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова Пухта 1 клас 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 85814537,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-008",
-    "slug": "anhliiska-mova-1-klas-pukhta-2024",
-    "urlSlug": "pukhta-2024",
-    "title": "Англійська мова 1 клас (Пухта, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Пухта"
-    ],
-    "year": 2024,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 1 класу (Пухта, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова Пухта 1 клас 2024 в pdf форматі.pdf",
-    "fileSizeBytes": 96764457,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-009",
-    "slug": "bukvar-1-klas-bolshakova-2018-chastyna-1",
-    "urlSlug": "bolshakova-2018-chastyna-1",
-    "title": "Буквар 1 клас (Большакова, 2018, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Большакова"
-    ],
-    "year": 2018,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Большакова, 2018, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Буквар Большакова 1 клас 2018 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 8289317,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-010",
-    "slug": "bukvar-1-klas-bolshakova-2018-chastyna-2",
-    "urlSlug": "bolshakova-2018-chastyna-2",
-    "title": "Буквар 1 клас (Большакова, 2018, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Большакова"
-    ],
-    "year": 2018,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Большакова, 2018, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Буквар Большакова 1 клас 2018 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 9820499,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-011",
-    "slug": "bukvar-1-klas-bolshakova-2025-chastyna-1",
-    "urlSlug": "bolshakova-2025-chastyna-1",
-    "title": "Буквар 1 клас (Большакова, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Большакова"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Большакова, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Буквар Большакова 1 клас 2025 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 30934652,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-012",
-    "slug": "bukvar-1-klas-bolshakova-2025-chastyna-2",
-    "urlSlug": "bolshakova-2025-chastyna-2",
-    "title": "Буквар 1 клас (Большакова, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Большакова"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Большакова, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Буквар Большакова 1 клас 2025 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 59902962,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-013",
-    "slug": "bukvar-1-klas-vashulenko-2018-chastyna-1",
-    "urlSlug": "vashulenko-2018-chastyna-1",
-    "title": "Буквар 1 клас (Вашуленко, 2018, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Вашуленко"
-    ],
-    "year": 2018,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Вашуленко, 2018, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Буквар Вашуленко 1 клас 2018 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 25286859,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-014",
-    "slug": "bukvar-1-klas-vashulenko-2018-chastyna-2",
-    "urlSlug": "vashulenko-2018-chastyna-2",
-    "title": "Буквар 1 клас (Вашуленко, 2018, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Вашуленко"
-    ],
-    "year": 2018,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Вашуленко, 2018, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Буквар Вашуленко 1 клас 2018 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 12598389,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-015",
-    "slug": "bukvar-1-klas-vashulenko-2025-chastyna-1",
-    "urlSlug": "vashulenko-2025-chastyna-1",
-    "title": "Буквар 1 клас (Вашуленко, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Вашуленко"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Вашуленко, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Буквар Вашуленко 1 клас 2025 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 39439816,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-016",
-    "slug": "bukvar-1-klas-vashulenko-2025-chastyna-2",
-    "urlSlug": "vashulenko-2025-chastyna-2",
-    "title": "Буквар 1 клас (Вашуленко, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Вашуленко"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Вашуленко, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Буквар Вашуленко 1 клас 2025 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 22446753,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-017",
-    "slug": "bukvar-1-klas-voskresenska-2018-chastyna-1",
-    "urlSlug": "voskresenska-2018-chastyna-1",
-    "title": "Буквар 1 клас (Воскресенська, 2018, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Воскресенська"
-    ],
-    "year": 2018,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Воскресенська, 2018, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Буквар Воскресенська 1 клас 2018 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 11677558,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-018",
-    "slug": "bukvar-1-klas-voskresenska-2018-chastyna-2",
-    "urlSlug": "voskresenska-2018-chastyna-2",
-    "title": "Буквар 1 клас (Воскресенська, 2018, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Воскресенська"
-    ],
-    "year": 2018,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Воскресенська, 2018, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Буквар Воскресенська 1 клас 2018 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 11000106,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-019",
-    "slug": "bukvar-1-klas-zakhariichuk-2018-chastyna-1",
-    "urlSlug": "zakhariichuk-2018-chastyna-1",
-    "title": "Буквар 1 клас (Захарійчук, 2018, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Захарійчук"
-    ],
-    "year": 2018,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Захарійчук, 2018, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Буквар Захарійчук 1 клас 2018 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 20371785,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-020",
-    "slug": "bukvar-1-klas-zakhariichuk-2018-chastyna-2",
-    "urlSlug": "zakhariichuk-2018-chastyna-2",
-    "title": "Буквар 1 клас (Захарійчук, 2018, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Захарійчук"
-    ],
-    "year": 2018,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Захарійчук, 2018, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Буквар Захарійчук 1 клас 2018 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 14413778,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-021",
-    "slug": "bukvar-1-klas-zakhariichuk-2025-chastyna-1",
-    "urlSlug": "zakhariichuk-2025-chastyna-1",
-    "title": "Буквар 1 клас (Захарійчук, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Захарійчук"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Захарійчук, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Буквар Захарійчук 1 клас 2025 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 127834499,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-022",
-    "slug": "bukvar-1-klas-zakhariichuk-2025-chastyna-2",
-    "urlSlug": "zakhariichuk-2025-chastyna-2",
-    "title": "Буквар 1 клас (Захарійчук, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Захарійчук"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Захарійчук, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Буквар Захарійчук 1 клас 2025 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 111575987,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-023",
-    "slug": "bukvar-1-klas-ishchenko-2018-chastyna-1",
-    "urlSlug": "ishchenko-2018-chastyna-1",
-    "title": "Буквар 1 клас (Іщенко, 2018, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Іщенко"
-    ],
-    "year": 2018,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Іщенко, 2018, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Буквар Іщенко 1 клас 2018 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 16905896,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-024",
-    "slug": "bukvar-1-klas-ishchenko-2018-chastyna-2",
-    "urlSlug": "ishchenko-2018-chastyna-2",
-    "title": "Буквар 1 клас (Іщенко, 2018, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Іщенко"
-    ],
-    "year": 2018,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Іщенко, 2018, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Буквар Іщенко 1 клас 2018 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 12882609,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-025",
-    "slug": "bukvar-1-klas-ishchenko-2025-chastyna-1",
-    "urlSlug": "ishchenko-2025-chastyna-1",
-    "title": "Буквар 1 клас (Іщенко, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Іщенко"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Іщенко, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Буквар Іщенко 1 клас 2025 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 52780863,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-026",
-    "slug": "bukvar-1-klas-ishchenko-2025-chastyna-2",
-    "urlSlug": "ishchenko-2025-chastyna-2",
-    "title": "Буквар 1 клас (Іщенко, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Іщенко"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Іщенко, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Буквар Іщенко 1 клас 2025 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 43383970,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-027",
-    "slug": "bukvar-1-klas-kvartsova-2018-chastyna-1",
-    "urlSlug": "kvartsova-2018-chastyna-1",
-    "title": "Буквар 1 клас (Кварцова, 2018, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Кварцова"
-    ],
-    "year": 2018,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Кварцова, 2018, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Буквар 1 клас Кварцова 2018 частина 1.pdf",
-    "fileSizeBytes": 16616561,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-028",
-    "slug": "bukvar-1-klas-naumchuk-2018-chastyna-1",
-    "urlSlug": "naumchuk-2018-chastyna-1",
-    "title": "Буквар 1 клас (Наумчук, 2018, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Наумчук"
-    ],
-    "year": 2018,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Наумчук, 2018, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Буквар Наумчук 1 клас 2018 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 7983041,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-029",
-    "slug": "bukvar-1-klas-naumchuk-2018-chastyna-2",
-    "urlSlug": "naumchuk-2018-chastyna-2",
-    "title": "Буквар 1 клас (Наумчук, 2018, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Наумчук"
-    ],
-    "year": 2018,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Наумчук, 2018, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Буквар Наумчук 1 клас 2018 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 13360296,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-030",
-    "slug": "bukvar-1-klas-naumchuk-2025-chastyna-1",
-    "urlSlug": "naumchuk-2025-chastyna-1",
-    "title": "Буквар 1 клас (Наумчук, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Наумчук"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Наумчук, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Буквар Наумчук 1 клас 2025 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 34570916,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-031",
-    "slug": "bukvar-1-klas-naumchuk-2025-chastyna-2",
-    "urlSlug": "naumchuk-2025-chastyna-2",
-    "title": "Буквар 1 клас (Наумчук, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Наумчук"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Наумчук, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Буквар Наумчук 1 клас 2025 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 39673530,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-032",
-    "slug": "bukvar-1-klas-ponomarova-2018-chastyna-1",
-    "urlSlug": "ponomarova-2018-chastyna-1",
-    "title": "Буквар 1 клас (Пономарьова, 2018, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Пономарьова"
-    ],
-    "year": 2018,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Пономарьова, 2018, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Буквар Пономарьова 1 клас 2018 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 7572397,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-033",
-    "slug": "bukvar-1-klas-ponomarova-2018-chastyna-2",
-    "urlSlug": "ponomarova-2018-chastyna-2",
-    "title": "Буквар 1 клас (Пономарьова, 2018, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Пономарьова"
-    ],
-    "year": 2018,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Пономарьова, 2018, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Буквар Пономарьова 1 клас 2018 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 4856625,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-034",
-    "slug": "bukvar-1-klas-ponomarova-2025-chastyna-1",
-    "urlSlug": "ponomarova-2025-chastyna-1",
-    "title": "Буквар 1 клас (Пономарьова, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Пономарьова"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Пономарьова, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Буквар Пономарьова 1 клас 2025 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 15896170,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-035",
-    "slug": "bukvar-1-klas-ponomarova-2025-chastyna-2",
-    "urlSlug": "ponomarova-2025-chastyna-2",
-    "title": "Буквар 1 клас (Пономарьова, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Буквар",
-    "subjectSlug": "bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Пономарьова"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Буквар» для 1 класу (Пономарьова, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Буквар Пономарьова 1 клас 2025 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 9977600,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-036",
-    "slug": "ispanska-mova-1-klas-redko-2018",
-    "urlSlug": "redko-2018",
-    "title": "Іспанська мова 1 клас (Редько, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Іспанська мова",
-    "subjectSlug": "ispanska-mova",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Редько"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Іспанська мова» для 1 класу (Редько, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Іспанська мова 1 клас Редько 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 4142524,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-037",
-    "slug": "matematyka-1-klas-bohdanovych-2025",
-    "urlSlug": "bohdanovych-2025",
-    "title": "Математика 1 клас (Богданович, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Богданович"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 1 класу (Богданович, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 1 клас Богданович 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 16168723,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-038",
-    "slug": "matematyka-1-klas-his-2018",
-    "urlSlug": "his-2018",
-    "title": "Математика 1 клас (Гісь, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Гісь"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 1 класу (Гісь, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 1 клас Гісь 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 13718270,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-039",
-    "slug": "matematyka-1-klas-his-2025",
-    "urlSlug": "his-2025",
-    "title": "Математика 1 клас (Гісь, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Гісь"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 1 класу (Гісь, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 1 клас Гісь 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 15672679,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-040",
-    "slug": "matematyka-1-klas-zaika-2018",
-    "urlSlug": "zaika-2018",
-    "title": "Математика 1 клас (Заїка, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Заїка"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 1 класу (Заїка, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 1 клас Заїка 2018.pdf",
-    "fileSizeBytes": 8738404,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-041",
-    "slug": "matematyka-1-klas-zaika-2025",
-    "urlSlug": "zaika-2025",
-    "title": "Математика 1 клас (Заїка, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Заїка"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 1 класу (Заїка, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 1 клас Заїка 2025.pdf",
-    "fileSizeBytes": 82092270,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-042",
-    "slug": "matematyka-1-klas-ister-2025",
-    "urlSlug": "ister-2025",
-    "title": "Математика 1 клас (Істер, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Істер"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 1 класу (Істер, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 1 клас Істер 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 105858220,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-043",
-    "slug": "matematyka-1-klas-korchevska-2025",
-    "urlSlug": "korchevska-2025",
-    "title": "Математика 1 клас (Корчевська, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Корчевська"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 1 класу (Корчевська, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 1 клас Корчевська 2025.pdf",
-    "fileSizeBytes": 132027100,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-044",
-    "slug": "matematyka-1-klas-lystopad-2018",
-    "urlSlug": "lystopad-2018",
-    "title": "Математика 1 клас (Листопад, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Листопад"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 1 класу (Листопад, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 1 клас Листопад 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 29224560,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-045",
-    "slug": "matematyka-1-klas-lystopad-2025",
-    "urlSlug": "lystopad-2025",
-    "title": "Математика 1 клас (Листопад, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Листопад"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 1 класу (Листопад, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 1 клас Листопад 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 106854841,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-046",
-    "slug": "matematyka-1-klas-lohachevska-2018",
-    "urlSlug": "lohachevska-2018",
-    "title": "Математика 1 клас (Логачевська, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Логачевська"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 1 класу (Логачевська, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 1 клас Логачевська 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 18473658,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-047",
-    "slug": "matematyka-1-klas-lohachevska-2025",
-    "urlSlug": "lohachevska-2025",
-    "title": "Математика 1 клас (Логачевська, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Логачевська"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 1 класу (Логачевська, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 1 клас Логачевська 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 64648345,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-048",
-    "slug": "matematyka-1-klas-skvortsova-2018",
-    "urlSlug": "skvortsova-2018",
-    "title": "Математика 1 клас (Скворцова, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Скворцова"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 1 класу (Скворцова, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 1 клас Скворцова 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 10391710,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-049",
-    "slug": "matematyka-1-klas-skvortsova-2025",
-    "urlSlug": "skvortsova-2025",
-    "title": "Математика 1 клас (Скворцова, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Скворцова"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 1 класу (Скворцова, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 1 клас Скворцова 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 14556849,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-050",
-    "slug": "mystetstvo-1-klas-arystova-2024",
-    "urlSlug": "arystova-2024",
-    "title": "Мистецтво 1 клас (Аристова, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Аристова"
-    ],
-    "year": 2024,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 1 класу (Аристова, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Мистецтво 1 клас Аристова 2024 в pdf форматі.pdf",
-    "fileSizeBytes": 104742009,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-051",
-    "slug": "mystetstvo-1-klas-kalinichenko-2018",
-    "urlSlug": "kalinichenko-2018",
-    "title": "Мистецтво 1 клас (Калініченко, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Калініченко"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 1 класу (Калініченко, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Мистецтво 1 клас Калініченко 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 9919460,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-052",
-    "slug": "mystetstvo-1-klas-kalinichenko-2024",
-    "urlSlug": "kalinichenko-2024",
-    "title": "Мистецтво 1 клас (Калініченко, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Калініченко"
-    ],
-    "year": 2024,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 1 класу (Калініченко, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Мистецтво 1 клас Калініченко 2024 в pdf форматі.pdf",
-    "fileSizeBytes": 21066249,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-053",
-    "slug": "mystetstvo-1-klas-kizilova-2018",
-    "urlSlug": "kizilova-2018",
-    "title": "Мистецтво 1 клас (Кізілова, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Кізілова"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 1 класу (Кізілова, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Мистецтво 1 клас Кізілова 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 9734703,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-054",
-    "slug": "mystetstvo-1-klas-kizilova-2024",
-    "urlSlug": "kizilova-2024",
-    "title": "Мистецтво 1 клас (Кізілова, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Кізілова"
-    ],
-    "year": 2024,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 1 класу (Кізілова, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Мистецтво 1 клас Кізілова 2024 в pdf форматі.pdf",
-    "fileSizeBytes": 32499686,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-055",
-    "slug": "mystetstvo-1-klas-liemesheva-2018",
-    "urlSlug": "liemesheva-2018",
-    "title": "Мистецтво 1 клас (Лємешева, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Лємешева"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 1 класу (Лємешева, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Мистецтво 1 клас Лємешева 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 19830488,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-056",
-    "slug": "mystetstvo-1-klas-liemesheva-2024",
-    "urlSlug": "liemesheva-2024",
-    "title": "Мистецтво 1 клас (Лємешева, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Лємешева"
-    ],
-    "year": 2024,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 1 класу (Лємешева, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Мистецтво 1 клас Лємешева 2024 в pdf форматі.pdf",
-    "fileSizeBytes": 23851505,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-057",
-    "slug": "mystetstvo-1-klas-masol-2018",
-    "urlSlug": "masol-2018",
-    "title": "Мистецтво 1 клас (Масол, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Масол"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 1 класу (Масол, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Мистецтво 1 клас Масол 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 9596517,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-058",
-    "slug": "mystetstvo-1-klas-masol-2024",
-    "urlSlug": "masol-2024",
-    "title": "Мистецтво 1 клас (Масол, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Масол"
-    ],
-    "year": 2024,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 1 класу (Масол, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Мистецтво 1 клас Масол 2024 в pdf форматі.pdf",
-    "fileSizeBytes": 38441114,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-059",
-    "slug": "mystetstvo-1-klas-rublia-2018",
-    "urlSlug": "rublia-2018",
-    "title": "Мистецтво 1 клас (Рубля, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Рубля"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 1 класу (Рубля, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Мистецтво 1 клас Рубля 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 14892160,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-060",
-    "slug": "mystetstvo-1-klas-rublia-2024",
-    "urlSlug": "rublia-2024",
-    "title": "Мистецтво 1 клас (Рубля, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Рубля"
-    ],
-    "year": 2024,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 1 класу (Рубля, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Мистецтво 1 клас Рубля 2024 в pdf форматі.pdf",
-    "fileSizeBytes": 56966662,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-061",
-    "slug": "mystetstvo-1-klas-stetsenko-2024",
-    "urlSlug": "stetsenko-2024",
-    "title": "Мистецтво 1 клас (Стеценко, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Стеценко"
-    ],
-    "year": 2024,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 1 класу (Стеценко, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Мистецтво 1 клас Стеценко 2024 в pdf форматі.pdf",
-    "fileSizeBytes": 22900203,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-062",
-    "slug": "nimetska-mova-1-klas-sotnykova-2018",
-    "urlSlug": "sotnykova-2018",
-    "title": "Німецька мова 1 клас (Сотникова, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Німецька мова",
-    "subjectSlug": "nimetska-mova",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Сотникова"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Німецька мова» для 1 класу (Сотникова, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Німецька мова 1 клас Сотникова 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 13995017,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-063",
-    "slug": "nimetska-mova-1-klas-sotnykova-2024",
-    "urlSlug": "sotnykova-2024",
-    "title": "Німецька мова 1 клас (Сотникова, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Німецька мова",
-    "subjectSlug": "nimetska-mova",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Сотникова"
-    ],
-    "year": 2024,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Німецька мова» для 1 класу (Сотникова, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Німецька мова 1 клас Сотникова 2024 в pdf форматі.pdf",
-    "fileSizeBytes": 16493387,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-064",
-    "slug": "ukrainska-mova-bukvar-1-klas-kvartsova-2025-chastyna-1",
-    "urlSlug": "kvartsova-2025-chastyna-1",
-    "title": "Українська мова Буквар 1 клас (Кварцова, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова Буквар",
-    "subjectSlug": "ukrainska-mova-bukvar",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Кварцова"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Українська мова Буквар» для 1 класу (Кварцова, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська мова Буквар 1 клас Кварцова 2025 частина 1.pdf",
-    "fileSizeBytes": 38511803,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-065",
-    "slug": "frantsuzka-mova-1-klas-uraieva-2018",
-    "urlSlug": "uraieva-2018",
-    "title": "Французька мова 1 клас (Ураєва, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Французька мова",
-    "subjectSlug": "frantsuzka-mova",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Ураєва"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Французька мова» для 1 класу (Ураєва, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Французька мова 1 клас Ураєва 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 18155495,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-066",
-    "slug": "frantsuzka-mova-1-klas-uraieva-2024",
-    "urlSlug": "uraieva-2024",
-    "title": "Французька мова 1 клас (Ураєва, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Французька мова",
-    "subjectSlug": "frantsuzka-mova",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Ураєва"
-    ],
-    "year": 2024,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Французька мова» для 1 класу (Ураєва, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Французька мова 1 клас Ураєва 2024 в pdf форматі.pdf",
-    "fileSizeBytes": 18299132,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-067",
-    "slug": "ya-doslidzhuiu-svit-1-klas-bibik-2018-chastyna-1",
-    "urlSlug": "bibik-2018-chastyna-1",
-    "title": "Я досліджую світ 1 клас (Бібік, 2018, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Бібік"
-    ],
-    "year": 2018,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 1 класу (Бібік, 2018, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 1 клас Бібік 2018 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 13846354,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-068",
-    "slug": "ya-doslidzhuiu-svit-1-klas-bibik-2018-chastyna-2",
-    "urlSlug": "bibik-2018-chastyna-2",
-    "title": "Я досліджую світ 1 клас (Бібік, 2018, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Бібік"
-    ],
-    "year": 2018,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 1 класу (Бібік, 2018, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 1 клас Бібік 2018 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 7235110,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-069",
-    "slug": "ya-doslidzhuiu-svit-1-klas-bibik-2024-chastyna-1",
-    "urlSlug": "bibik-2024-chastyna-1",
-    "title": "Я досліджую світ 1 клас (Бібік, 2024, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Бібік"
-    ],
-    "year": 2024,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 1 класу (Бібік, 2024, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Я досліджую світ 1 клас Бібік 2024 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 88611116,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-070",
-    "slug": "ya-doslidzhuiu-svit-1-klas-bibik-2024-chastyna-2",
-    "urlSlug": "bibik-2024-chastyna-2",
-    "title": "Я досліджую світ 1 клас (Бібік, 2024, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Бібік"
-    ],
-    "year": 2024,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 1 класу (Бібік, 2024, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Я досліджую світ 1 клас Бібік 2024 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 50556896,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-071",
-    "slug": "ya-doslidzhuiu-svit-1-klas-bolshakova-2018-chastyna-1",
-    "urlSlug": "bolshakova-2018-chastyna-1",
-    "title": "Я досліджую світ 1 клас (Большакова, 2018, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Большакова"
-    ],
-    "year": 2018,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 1 класу (Большакова, 2018, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 1 клас Большакова 2018 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 8245415,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-072",
-    "slug": "ya-doslidzhuiu-svit-1-klas-bolshakova-2018-chastyna-2",
-    "urlSlug": "bolshakova-2018-chastyna-2",
-    "title": "Я досліджую світ 1 клас (Большакова, 2018, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Большакова"
-    ],
-    "year": 2018,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 1 класу (Большакова, 2018, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 1 клас Большакова 2018 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 13638474,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-073",
-    "slug": "ya-doslidzhuiu-svit-1-klas-vorontsova-2018-chastyna-1",
-    "urlSlug": "vorontsova-2018-chastyna-1",
-    "title": "Я досліджую світ 1 клас (Воронцова, 2018, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Воронцова"
-    ],
-    "year": 2018,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 1 класу (Воронцова, 2018, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 1 клас Воронцова 2018 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 31658779,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-074",
-    "slug": "ya-doslidzhuiu-svit-1-klas-vorontsova-2018-chastyna-2",
-    "urlSlug": "vorontsova-2018-chastyna-2",
-    "title": "Я досліджую світ 1 клас (Воронцова, 2018, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Воронцова"
-    ],
-    "year": 2018,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 1 класу (Воронцова, 2018, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 1 клас Воронцова 2018 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 15501971,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-075",
-    "slug": "ya-doslidzhuiu-svit-1-klas-vorontsova-2024-chastyna-1",
-    "urlSlug": "vorontsova-2024-chastyna-1",
-    "title": "Я досліджую світ 1 клас (Воронцова, 2024, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Воронцова"
-    ],
-    "year": 2024,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 1 класу (Воронцова, 2024, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Я досліджую світ 1 клас Воронцова 2024 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 33027478,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-076",
-    "slug": "ya-doslidzhuiu-svit-1-klas-vorontsova-2024-chastyna-2",
-    "urlSlug": "vorontsova-2024-chastyna-2",
-    "title": "Я досліджую світ 1 клас (Воронцова, 2024, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Воронцова"
-    ],
-    "year": 2024,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 1 класу (Воронцова, 2024, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Я досліджую світ 1 клас Воронцова 2024 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 15186449,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-077",
-    "slug": "ya-doslidzhuiu-svit-1-klas-hilberh-2018-chastyna-1",
-    "urlSlug": "hilberh-2018-chastyna-1",
-    "title": "Я досліджую світ 1 клас (Гільберг, 2018, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Гільберг"
-    ],
-    "year": 2018,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 1 класу (Гільберг, 2018, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 1 клас Гільберг 2018 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 4720167,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-078",
-    "slug": "ya-doslidzhuiu-svit-1-klas-hilberh-2018-chastyna-2",
-    "urlSlug": "hilberh-2018-chastyna-2",
-    "title": "Я досліджую світ 1 клас (Гільберг, 2018, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Гільберг"
-    ],
-    "year": 2018,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 1 класу (Гільберг, 2018, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 1 клас Гільберг 2018 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 10831666,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-079",
-    "slug": "ya-doslidzhuiu-svit-1-klas-hilberh-2024-chastyna-1",
-    "urlSlug": "hilberh-2024-chastyna-1",
-    "title": "Я досліджую світ 1 клас (Гільберг, 2024, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Гільберг"
-    ],
-    "year": 2024,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 1 класу (Гільберг, 2024, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Я досліджую світ 1 клас Гільберг 2024 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 23864620,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-080",
-    "slug": "ya-doslidzhuiu-svit-1-klas-hilberh-2024-chastyna-2",
-    "urlSlug": "hilberh-2024-chastyna-2",
-    "title": "Я досліджую світ 1 клас (Гільберг, 2024, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Гільберг"
-    ],
-    "year": 2024,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 1 класу (Гільберг, 2024, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 1 клас Гільберг 2024 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 20484259,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-081",
-    "slug": "ya-doslidzhuiu-svit-1-klas-hrushchynska-2018-chastyna-1",
-    "urlSlug": "hrushchynska-2018-chastyna-1",
-    "title": "Я досліджую світ 1 клас (Грущинська, 2018, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Грущинська"
-    ],
-    "year": 2018,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 1 класу (Грущинська, 2018, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 1 клас Грущинська 2018 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 8183555,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-082",
-    "slug": "ya-doslidzhuiu-svit-1-klas-hrushchynska-2018-chastyna-2",
-    "urlSlug": "hrushchynska-2018-chastyna-2",
-    "title": "Я досліджую світ 1 клас (Грущинська, 2018, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Грущинська"
-    ],
-    "year": 2018,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 1 класу (Грущинська, 2018, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 1 клас Грущинська 2018 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 8851668,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-083",
-    "slug": "ya-doslidzhuiu-svit-1-klas-hrushchynska-2024-chastyna-1",
-    "urlSlug": "hrushchynska-2024-chastyna-1",
-    "title": "Я досліджую світ 1 клас (Грущинська, 2024, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Грущинська"
-    ],
-    "year": 2024,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 1 класу (Грущинська, 2024, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Я досліджую світ 1 клас Грущинська 2024 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 34513913,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-084",
-    "slug": "ya-doslidzhuiu-svit-1-klas-hrushchynska-2024-chastyna-2",
-    "urlSlug": "hrushchynska-2024-chastyna-2",
-    "title": "Я досліджую світ 1 клас (Грущинська, 2024, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Грущинська"
-    ],
-    "year": 2024,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 1 класу (Грущинська, 2024, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Я досліджую світ 1 клас Грущинська 2024 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 22733804,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-085",
-    "slug": "ya-doslidzhuiu-svit-1-klas-zharkova-2018-chastyna-1",
-    "urlSlug": "zharkova-2018-chastyna-1",
-    "title": "Я досліджую світ 1 клас (Жаркова, 2018, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Жаркова"
-    ],
-    "year": 2018,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 1 класу (Жаркова, 2018, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 1 клас Жаркова 2018 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 23875609,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-086",
-    "slug": "ya-doslidzhuiu-svit-1-klas-zharkova-2018-chastyna-2",
-    "urlSlug": "zharkova-2018-chastyna-2",
-    "title": "Я досліджую світ 1 клас (Жаркова, 2018, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Жаркова"
-    ],
-    "year": 2018,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 1 класу (Жаркова, 2018, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 1 клас Жаркова 2018 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 25224588,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-087",
-    "slug": "ya-doslidzhuiu-svit-1-klas-zharkova-2024-chastyna-1",
-    "urlSlug": "zharkova-2024-chastyna-1",
-    "title": "Я досліджую світ 1 клас (Жаркова, 2024, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Жаркова"
-    ],
-    "year": 2024,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 1 класу (Жаркова, 2024, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Я досліджую світ 1 клас Жаркова 2024 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 20315977,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-088",
-    "slug": "ya-doslidzhuiu-svit-1-klas-zharkova-2024-chastyna-2",
-    "urlSlug": "zharkova-2024-chastyna-2",
-    "title": "Я досліджую світ 1 клас (Жаркова, 2024, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Жаркова"
-    ],
-    "year": 2024,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 1 класу (Жаркова, 2024, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Я досліджую світ 1 клас Жаркова 2024 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 31363950,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-089",
-    "slug": "ya-doslidzhuiu-svit-1-klas-ishchenko-2018-chastyna-1",
-    "urlSlug": "ishchenko-2018-chastyna-1",
-    "title": "Я досліджую світ 1 клас (Іщенко, 2018, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Іщенко"
-    ],
-    "year": 2018,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 1 класу (Іщенко, 2018, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 1 клас Іщенко 2018 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 20206257,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-090",
-    "slug": "ya-doslidzhuiu-svit-1-klas-ishchenko-2018-chastyna-2",
-    "urlSlug": "ishchenko-2018-chastyna-2",
-    "title": "Я досліджую світ 1 клас (Іщенко, 2018, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Іщенко"
-    ],
-    "year": 2018,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 1 класу (Іщенко, 2018, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 1 клас Іщенко 2018 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 27120430,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-091",
-    "slug": "ya-doslidzhuiu-svit-1-klas-ishchenko-2024-chastyna-1",
-    "urlSlug": "ishchenko-2024-chastyna-1",
-    "title": "Я досліджую світ 1 клас (Іщенко, 2024, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Іщенко"
-    ],
-    "year": 2024,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 1 класу (Іщенко, 2024, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Я досліджую світ 1 клас Іщенко 2024 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 27792028,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-1-092",
-    "slug": "ya-doslidzhuiu-svit-1-klas-ishchenko-2024-chastyna-2",
-    "urlSlug": "ishchenko-2024-chastyna-2",
-    "title": "Я досліджую світ 1 клас (Іщенко, 2024, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      1
-    ],
-    "authorNames": [
-      "Іщенко"
-    ],
-    "year": 2024,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 1 класу (Іщенко, 2024, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Я досліджую світ 1 клас Іщенко 2024 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 29305417,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-093",
-    "slug": "anhliiska-mova-2-klas-hubarieva-2019",
-    "urlSlug": "hubarieva-2019",
-    "title": "Англійська мова 2 клас (Губарєва, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Губарєва"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 2 класу (Губарєва, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова Губарєва 2 клас 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 17323386,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-094",
-    "slug": "anhliiska-mova-2-klas-hubarieva-2024",
-    "urlSlug": "hubarieva-2024-2",
-    "title": "Англійська мова 2 клас (Губарєва, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Губарєва"
-    ],
-    "year": 2024,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 2 класу (Губарєва, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова Губарєва 2 клас 2024 в pdf форматі.pdf",
-    "fileSizeBytes": 35049399,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-095",
-    "slug": "anhliiska-mova-2-klas-hurska-2024",
-    "urlSlug": "hurska-2024",
-    "title": "Англійська мова 2 клас (Гурська, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Гурська"
-    ],
-    "year": 2024,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 2 класу (Гурська, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова Гурська 2 клас 2024 в pdf форматі.pdf",
-    "fileSizeBytes": 46437745,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-096",
-    "slug": "anhliiska-mova-2-klas-karpiuk-2019",
-    "urlSlug": "karpiuk-2019-2",
-    "title": "Англійська мова 2 клас (Карпюк, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Карпюк"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 2 класу (Карпюк, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова Карпюк 2 клас 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 18277450,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-097",
-    "slug": "anhliiska-mova-2-klas-karpiuk-2024",
-    "urlSlug": "karpiuk-2024-2",
-    "title": "Англійська мова 2 клас (Карпюк, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Карпюк"
-    ],
-    "year": 2024,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 2 класу (Карпюк, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова Карпюк 2 клас 2024 в pdf форматі.pdf",
-    "fileSizeBytes": 70901915,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-098",
-    "slug": "anhliiska-mova-2-klas-mitchell-2019",
-    "urlSlug": "mitchell-2019",
-    "title": "Англійська мова 2 клас (Мітчелл, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Мітчелл"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 2 класу (Мітчелл, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова 2 клас Мітчелл 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 26784841,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-099",
-    "slug": "anhliiska-mova-2-klas-pukhta-2019",
-    "urlSlug": "pukhta-2019",
-    "title": "Англійська мова 2 клас (Пухта, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Пухта"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 2 класу (Пухта, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова 2 клас Пухта 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 26772621,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-100",
-    "slug": "ispanska-mova-2-klas-redko-2019",
-    "urlSlug": "redko-2019",
-    "title": "Іспанська мова 2 клас (Редько, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Іспанська мова",
-    "subjectSlug": "ispanska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Редько"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Іспанська мова» для 2 класу (Редько, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Іспанська мова 2 клас Редько 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 5792158,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-101",
-    "slug": "matematyka-2-klas-bohdanovych-2025",
-    "urlSlug": "bohdanovych-2025-2",
-    "title": "Математика 2 клас (Богданович, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Богданович"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 2 класу (Богданович, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 2 клас Богданович 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 13517074,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-102",
-    "slug": "matematyka-2-klas-his-2019",
-    "urlSlug": "his-2019",
-    "title": "Математика 2 клас (Гісь, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Гісь"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 2 класу (Гісь, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 2 клас Гісь 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 8977834,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-103",
-    "slug": "matematyka-2-klas-his-2025",
-    "urlSlug": "his-2025-2",
-    "title": "Математика 2 клас (Гісь, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Гісь"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 2 класу (Гісь, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 2 клас Гісь 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 16346134,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-104",
-    "slug": "matematyka-2-klas-zaika-2019",
-    "urlSlug": "zaika-2019",
-    "title": "Математика 2 клас (Заїка, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Заїка"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 2 класу (Заїка, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 2 клас Заїка 2019.pdf",
-    "fileSizeBytes": 9871382,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-105",
-    "slug": "matematyka-2-klas-zaika-2025",
-    "urlSlug": "zaika-2025-2",
-    "title": "Математика 2 клас (Заїка, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Заїка"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 2 класу (Заїка, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 2 клас Заїка 2025.pdf",
-    "fileSizeBytes": 15503855,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-106",
-    "slug": "matematyka-2-klas-ister-2025",
-    "urlSlug": "ister-2025-2",
-    "title": "Математика 2 клас (Істер, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Істер"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 2 класу (Істер, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 2 клас Істер 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 90135812,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-107",
-    "slug": "matematyka-2-klas-kozak-2019",
-    "urlSlug": "kozak-2019",
-    "title": "Математика 2 клас (Козак, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Козак"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 2 класу (Козак, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 2 клас Козак 2019.pdf",
-    "fileSizeBytes": 10073736,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-108",
-    "slug": "matematyka-2-klas-kozak-2025",
-    "urlSlug": "kozak-2025",
-    "title": "Математика 2 клас (Козак, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Козак"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 2 класу (Козак, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 2 клас Козак 2025.pdf",
-    "fileSizeBytes": 21769429,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-109",
-    "slug": "matematyka-2-klas-lystopad-2019",
-    "urlSlug": "lystopad-2019",
-    "title": "Математика 2 клас (Листопад, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Листопад"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 2 класу (Листопад, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 2 клас Листопад 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 8263549,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-110",
-    "slug": "matematyka-2-klas-lystopad-2025",
-    "urlSlug": "lystopad-2025-2",
-    "title": "Математика 2 клас (Листопад, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Листопад"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 2 класу (Листопад, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 2 клас Листопад 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 25901001,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-111",
-    "slug": "matematyka-2-klas-lohachevska-2019",
-    "urlSlug": "lohachevska-2019",
-    "title": "Математика 2 клас (Логачевська, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Логачевська"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 2 класу (Логачевська, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 2 клас Логачевська 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 6754384,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-112",
-    "slug": "matematyka-2-klas-lohachevska-2025",
-    "urlSlug": "lohachevska-2025-2",
-    "title": "Математика 2 клас (Логачевська, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Логачевська"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 2 класу (Логачевська, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 2 клас Логачевська 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 19940417,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-113",
-    "slug": "matematyka-2-klas-skvortsova-2019",
-    "urlSlug": "skvortsova-2019",
-    "title": "Математика 2 клас (Скворцова, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Скворцова"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 2 класу (Скворцова, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 2 клас Скворцова 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 8861831,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-114",
-    "slug": "matematyka-2-klas-skvortsova-2025",
-    "urlSlug": "skvortsova-2025-2",
-    "title": "Математика 2 клас (Скворцова, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Скворцова"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 2 класу (Скворцова, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 2 клас Скворцова 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 17196940,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-115",
-    "slug": "mystetstvo-2-klas-arystova-2024",
-    "urlSlug": "arystova-2024-2",
-    "title": "Мистецтво 2 клас (Аристова, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Аристова"
-    ],
-    "year": 2024,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 2 класу (Аристова, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Мистецтво 2 клас Аристова 2024 в pdf форматі.pdf",
-    "fileSizeBytes": 98696195,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-116",
-    "slug": "mystetstvo-2-klas-kalinichenko-2019",
-    "urlSlug": "kalinichenko-2019",
-    "title": "Мистецтво 2 клас (Калініченко, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Калініченко"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 2 класу (Калініченко, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Мистецтво 2 клас Калініченко 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 12209519,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-117",
-    "slug": "mystetstvo-2-klas-kalinichenko-2025",
-    "urlSlug": "kalinichenko-2025",
-    "title": "Мистецтво 2 клас (Калініченко, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Калініченко"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 2 класу (Калініченко, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Мистецтво 2 клас Калініченко 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 8133346,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-118",
-    "slug": "mystetstvo-2-klas-liemesheva-2019",
-    "urlSlug": "liemesheva-2019",
-    "title": "Мистецтво 2 клас (Лємешева, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Лємешева"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 2 класу (Лємешева, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Мистецтво 2 клас Лємешева 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 6798282,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-119",
-    "slug": "mystetstvo-2-klas-liemesheva-2024",
-    "urlSlug": "liemesheva-2024-2",
-    "title": "Мистецтво 2 клас (Лємешева, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Лємешева"
-    ],
-    "year": 2024,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 2 класу (Лємешева, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Мистецтво 2 клас Лємешева 2024 в pdf форматі.pdf",
-    "fileSizeBytes": 21778027,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-120",
-    "slug": "mystetstvo-2-klas-masol-2019",
-    "urlSlug": "masol-2019",
-    "title": "Мистецтво 2 клас (Масол, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Масол"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 2 класу (Масол, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Мистецтво 2 клас Масол 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 13251802,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-121",
-    "slug": "mystetstvo-2-klas-rublia-2019",
-    "urlSlug": "rublia-2019",
-    "title": "Мистецтво 2 клас (Рубля, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Рубля"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 2 класу (Рубля, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Мистецтво 2 клас Рубля 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 14440529,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-122",
-    "slug": "mystetstvo-2-klas-rublia-2024",
-    "urlSlug": "rublia-2024-2",
-    "title": "Мистецтво 2 клас (Рубля, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Рубля"
-    ],
-    "year": 2024,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 2 класу (Рубля, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Мистецтво 2 клас Рубля 2024 в pdf форматі.pdf",
-    "fileSizeBytes": 26688401,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-123",
-    "slug": "mystetstvo-2-klas-stetsenko-2024",
-    "urlSlug": "stetsenko-2024-2",
-    "title": "Мистецтво 2 клас (Стеценко, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Стеценко"
-    ],
-    "year": 2024,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 2 класу (Стеценко, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Мистецтво 2 клас Стеценко 2024 в pdf форматі.pdf",
-    "fileSizeBytes": 21853358,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-124",
-    "slug": "nimetska-mova-2-klas-sotnykova-2019",
-    "urlSlug": "sotnykova-2019",
-    "title": "Німецька мова 2 клас (Сотникова, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Німецька мова",
-    "subjectSlug": "nimetska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Сотникова"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Німецька мова» для 2 класу (Сотникова, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Німецька мова 2 клас Сотникова 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 14900551,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-125",
-    "slug": "nimetska-mova-2-klas-sotnykova-2024",
-    "urlSlug": "sotnykova-2024-2",
-    "title": "Німецька мова 2 клас (Сотникова, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Німецька мова",
-    "subjectSlug": "nimetska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Сотникова"
-    ],
-    "year": 2024,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Німецька мова» для 2 класу (Сотникова, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Німецька мова 2 клас Сотникова 2024 в pdf форматі.pdf",
-    "fileSizeBytes": 19091111,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-126",
-    "slug": "ukrainska-mova-2-klas-bolshakova-2019-ch-2",
-    "urlSlug": "bolshakova-2019-ch-2",
-    "title": "Українська мова 2 клас (Большакова, 2019, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Большакова"
-    ],
-    "year": 2019,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Українська мова» для 2 класу (Большакова, 2019, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 2 клас Большакова 2019 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 5697354,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-127",
-    "slug": "ukrainska-mova-2-klas-bolshakova-2019",
-    "urlSlug": "bolshakova-2019",
-    "title": "Українська мова 2 клас (Большакова, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Большакова"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Українська мова» для 2 класу (Большакова, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 2 клас Большакова 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 6411961,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-128",
-    "slug": "ukrainska-mova-2-klas-bolshakova-2025-ch-2",
-    "urlSlug": "bolshakova-2025-ch-2",
-    "title": "Українська мова 2 клас (Большакова, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Большакова"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Українська мова» для 2 класу (Большакова, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 2 клас Большакова 2025 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 44257501,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-129",
-    "slug": "ukrainska-mova-2-klas-bolshakova-2025",
-    "urlSlug": "bolshakova-2025",
-    "title": "Українська мова 2 клас (Большакова, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Большакова"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Українська мова» для 2 класу (Большакова, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 2 клас Большакова 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 20706277,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-130",
-    "slug": "ukrainska-mova-2-klas-vashulenko-2019-ch-1",
-    "urlSlug": "vashulenko-2019-ch-1",
-    "title": "Українська мова 2 клас (Вашуленко, 2019, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Вашуленко"
-    ],
-    "year": 2019,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Українська мова» для 2 класу (Вашуленко, 2019, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 2 клас Вашуленко 2019 ч.1 в pdf форматі.pdf",
-    "fileSizeBytes": 5676464,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-131",
-    "slug": "ukrainska-mova-2-klas-vashulenko-2019-ch-2",
-    "urlSlug": "vashulenko-2019-ch-2",
-    "title": "Українська мова 2 клас (Вашуленко, 2019, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Вашуленко"
-    ],
-    "year": 2019,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Українська мова» для 2 класу (Вашуленко, 2019, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 2 клас Вашуленко 2019 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 6635934,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-132",
-    "slug": "ukrainska-mova-2-klas-vashulenko-2025-ch-1",
-    "urlSlug": "vashulenko-2025-ch-1",
-    "title": "Українська мова 2 клас (Вашуленко, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Вашуленко"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Українська мова» для 2 класу (Вашуленко, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 2 клас Вашуленко 2025 ч.1 в pdf форматі.pdf",
-    "fileSizeBytes": 23843084,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-133",
-    "slug": "ukrainska-mova-2-klas-vashulenko-2025-ch-2",
-    "urlSlug": "vashulenko-2025-ch-2",
-    "title": "Українська мова 2 клас (Вашуленко, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Вашуленко"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Українська мова» для 2 класу (Вашуленко, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 2 клас Вашуленко 2025 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 46496765,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-134",
-    "slug": "ukrainska-mova-2-klas-zakhariichuk-2019-ch-1",
-    "urlSlug": "zakhariichuk-2019-ch-1",
-    "title": "Українська мова 2 клас (Захарійчук, 2019, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Захарійчук"
-    ],
-    "year": 2019,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Українська мова» для 2 класу (Захарійчук, 2019, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 2 клас Захарійчук 2019 ч.1 в pdf форматі.pdf",
-    "fileSizeBytes": 12066052,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-135",
-    "slug": "ukrainska-mova-2-klas-zakhariichuk-2025-ch-1",
-    "urlSlug": "zakhariichuk-2025-ch-1",
-    "title": "Українська мова 2 клас (Захарійчук, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Захарійчук"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Українська мова» для 2 класу (Захарійчук, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 2 клас Захарійчук 2025 ч.1 в pdf форматі.pdf",
-    "fileSizeBytes": 88658748,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-136",
-    "slug": "ukrainska-mova-2-klas-zakhariichuk-2025-ch-2",
-    "urlSlug": "zakhariichuk-2025-ch-2",
-    "title": "Українська мова 2 клас (Захарійчук, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Захарійчук"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Українська мова» для 2 класу (Захарійчук, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 2 клас Захарійчук 2025 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 346386713,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-137",
-    "slug": "ukrainska-mova-2-klas-ishchenko-2019-ch-2",
-    "urlSlug": "ishchenko-2019-ch-2",
-    "title": "Українська мова 2 клас (Іщенко, 2019, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Іщенко"
-    ],
-    "year": 2019,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Українська мова» для 2 класу (Іщенко, 2019, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 2 клас Іщенко 2019 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 17781568,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-138",
-    "slug": "ukrainska-mova-2-klas-ishchenko-2019",
-    "urlSlug": "ishchenko-2019",
-    "title": "Українська мова 2 клас (Іщенко, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Іщенко"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Українська мова» для 2 класу (Іщенко, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 2 клас Іщенко 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 6267770,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-139",
-    "slug": "ukrainska-mova-2-klas-ishchenko-2025-ch-2",
-    "urlSlug": "ishchenko-2025-ch-2",
-    "title": "Українська мова 2 клас (Іщенко, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Іщенко"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Українська мова» для 2 класу (Іщенко, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 2 клас Іщенко 2025 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 57130019,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-140",
-    "slug": "ukrainska-mova-2-klas-ishchenko-2025",
-    "urlSlug": "ishchenko-2025",
-    "title": "Українська мова 2 клас (Іщенко, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Іщенко"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Українська мова» для 2 класу (Іщенко, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 2 клас Іщенко 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 71211287,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-141",
-    "slug": "ukrainska-mova-2-klas-naumchuk-2019-ch-1",
-    "urlSlug": "naumchuk-2019-ch-1",
-    "title": "Українська мова 2 клас (Наумчук, 2019, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Наумчук"
-    ],
-    "year": 2019,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Українська мова» для 2 класу (Наумчук, 2019, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 2 клас Наумчук 2019 ч.1 в pdf форматі.pdf",
-    "fileSizeBytes": 2856280,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-142",
-    "slug": "ukrainska-mova-2-klas-naumchuk-2019-ch-2",
-    "urlSlug": "naumchuk-2019-ch-2",
-    "title": "Українська мова 2 клас (Наумчук, 2019, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Наумчук"
-    ],
-    "year": 2019,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Українська мова» для 2 класу (Наумчук, 2019, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 2 клас Наумчук 2019 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 2714582,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-143",
-    "slug": "ukrainska-mova-2-klas-naumchuk-2025-ch-1",
-    "urlSlug": "naumchuk-2025-ch-1",
-    "title": "Українська мова 2 клас (Наумчук, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Наумчук"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Українська мова» для 2 класу (Наумчук, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 2 клас Наумчук 2025 ч.1 в pdf форматі.pdf",
-    "fileSizeBytes": 22510647,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-144",
-    "slug": "ukrainska-mova-2-klas-naumchuk-2025-ch-2",
-    "urlSlug": "naumchuk-2025-ch-2",
-    "title": "Українська мова 2 клас (Наумчук, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Наумчук"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Українська мова» для 2 класу (Наумчук, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 2 клас Наумчук 2025 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 20381502,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-145",
-    "slug": "ukrainska-mova-2-klas-ponomarova-2019-ch-1",
-    "urlSlug": "ponomarova-2019-ch-1",
-    "title": "Українська мова 2 клас (Пономарьова, 2019, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Пономарьова"
-    ],
-    "year": 2019,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Українська мова» для 2 класу (Пономарьова, 2019, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 2 клас Пономарьова 2019 ч.1 в pdf форматі.pdf",
-    "fileSizeBytes": 10325162,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-146",
-    "slug": "ukrainska-mova-2-klas-ponomarova-2025-ch-1",
-    "urlSlug": "ponomarova-2025-ch-1",
-    "title": "Українська мова 2 клас (Пономарьова, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Пономарьова"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Українська мова» для 2 класу (Пономарьова, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 2 клас Пономарьова 2025 ч.1 в pdf форматі.pdf",
-    "fileSizeBytes": 31798724,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-147",
-    "slug": "ukrainska-mova-2-klas-savchenko-2019-ch-2",
-    "urlSlug": "savchenko-2019-ch-2",
-    "title": "Українська мова 2 клас (Савченко, 2019, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Савченко"
-    ],
-    "year": 2019,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Українська мова» для 2 класу (Савченко, 2019, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 2 клас Савченко 2019 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 6435886,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-148",
-    "slug": "ukrainska-mova-2-klas-savchenko-2025-ch-2",
-    "urlSlug": "savchenko-2025-ch-2",
-    "title": "Українська мова 2 клас (Савченко, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Савченко"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Українська мова» для 2 класу (Савченко, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 2 клас Савченко 2025 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 37533044,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-149",
-    "slug": "ukrainska-mova-ta-chytannia-2-klas-kravtsova-2025-ch-1",
-    "urlSlug": "kravtsova-2025-ch-1",
-    "title": "Українська мова та читання 2 клас (Кравцова, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Кравцова"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 2 класу (Кравцова, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська мова та читання 2 клас Кравцова 2025 ч.1.pdf",
-    "fileSizeBytes": 35444143,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-150",
-    "slug": "ukrainska-mova-ta-chytannia-2-klas-savchuk-2025-ch-2",
-    "urlSlug": "savchuk-2025-ch-2",
-    "title": "Українська мова та читання 2 клас (Савчук, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Савчук"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 2 класу (Савчук, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська мова та читання 2 клас Савчук 2025 ч.2.pdf",
-    "fileSizeBytes": 22581033,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-151",
-    "slug": "frantsuzka-mova-2-klas-uraieva-2019",
-    "urlSlug": "uraieva-2019",
-    "title": "Французька мова 2 клас (Ураєва, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Французька мова",
-    "subjectSlug": "frantsuzka-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Ураєва"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Французька мова» для 2 класу (Ураєва, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Французька мова 2 клас Ураєва 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 12681210,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-152",
-    "slug": "frantsuzka-mova-2-klas-uraieva-2024",
-    "urlSlug": "uraieva-2024-2",
-    "title": "Французька мова 2 клас (Ураєва, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Французька мова",
-    "subjectSlug": "frantsuzka-mova",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Ураєва"
-    ],
-    "year": 2024,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Французька мова» для 2 класу (Ураєва, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Французька мова 2 клас Ураєва 2024 в pdf форматі.pdf",
-    "fileSizeBytes": 15723164,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-153",
-    "slug": "ya-doslidzhuiu-svit-2-klas-bibik-2019-chastyna-1",
-    "urlSlug": "bibik-2019-chastyna-1",
-    "title": "Я досліджую світ 2 клас (Бібік, 2019, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Бібік"
-    ],
-    "year": 2019,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 2 класу (Бібік, 2019, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 2 клас Бібік 2019 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 33745502,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-154",
-    "slug": "ya-doslidzhuiu-svit-2-klas-bibik-2024-chastyna-1",
-    "urlSlug": "bibik-2024-chastyna-1-2",
-    "title": "Я досліджую світ 2 клас (Бібік, 2024, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Бібік"
-    ],
-    "year": 2024,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 2 класу (Бібік, 2024, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 2 клас Бібік 2024 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 57249676,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-155",
-    "slug": "ya-doslidzhuiu-svit-2-klas-bolshakova-2019-chastyna-1",
-    "urlSlug": "bolshakova-2019-chastyna-1",
-    "title": "Я досліджую світ 2 клас (Большакова, 2019, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Большакова"
-    ],
-    "year": 2019,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 2 класу (Большакова, 2019, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 2 клас Большакова 2019 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 5602574,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-156",
-    "slug": "ya-doslidzhuiu-svit-2-klas-bolshakova-2019-chastyna-2",
-    "urlSlug": "bolshakova-2019-chastyna-2",
-    "title": "Я досліджую світ 2 клас (Большакова, 2019, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Большакова"
-    ],
-    "year": 2019,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 2 класу (Большакова, 2019, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 2 клас Большакова 2019 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 5418162,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-157",
-    "slug": "ya-doslidzhuiu-svit-2-klas-bolshakova-2024-chastyna-1",
-    "urlSlug": "bolshakova-2024-chastyna-1",
-    "title": "Я досліджую світ 2 клас (Большакова, 2024, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Большакова"
-    ],
-    "year": 2024,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 2 класу (Большакова, 2024, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 2 клас Большакова 2024 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 62127413,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-158",
-    "slug": "ya-doslidzhuiu-svit-2-klas-bolshakova-2024-chastyna-2",
-    "urlSlug": "bolshakova-2024-chastyna-2",
-    "title": "Я досліджую світ 2 клас (Большакова, 2024, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Большакова"
-    ],
-    "year": 2024,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 2 класу (Большакова, 2024, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 2 клас Большакова 2024 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 32132184,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-159",
-    "slug": "ya-doslidzhuiu-svit-2-klas-hilberh-2019-chastyna-1",
-    "urlSlug": "hilberh-2019-chastyna-1",
-    "title": "Я досліджую світ 2 клас (Гільберг, 2019, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Гільберг"
-    ],
-    "year": 2019,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 2 класу (Гільберг, 2019, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 2 клас Гільберг 2019 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 14978451,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-160",
-    "slug": "ya-doslidzhuiu-svit-2-klas-hilberh-2019-chastyna-2",
-    "urlSlug": "hilberh-2019-chastyna-2",
-    "title": "Я досліджую світ 2 клас (Гільберг, 2019, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Гільберг"
-    ],
-    "year": 2019,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 2 класу (Гільберг, 2019, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 2 клас Гільберг 2019 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 14434862,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-161",
-    "slug": "ya-doslidzhuiu-svit-2-klas-hilberh-2024-chastyna-1",
-    "urlSlug": "hilberh-2024-chastyna-1-2",
-    "title": "Я досліджую світ 2 клас (Гільберг, 2024, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Гільберг"
-    ],
-    "year": 2024,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 2 класу (Гільберг, 2024, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 2 клас Гільберг 2024 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 18790579,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-162",
-    "slug": "ya-doslidzhuiu-svit-2-klas-hilberh-2024-chastyna-2",
-    "urlSlug": "hilberh-2024-chastyna-2-2",
-    "title": "Я досліджую світ 2 клас (Гільберг, 2024, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Гільберг"
-    ],
-    "year": 2024,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 2 класу (Гільберг, 2024, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 2 клас Гільберг 2024 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 14392195,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-163",
-    "slug": "ya-doslidzhuiu-svit-2-klas-ishchenko-2019-chastyna-1",
-    "urlSlug": "ishchenko-2019-chastyna-1",
-    "title": "Я досліджую світ 2 клас (Іщенко, 2019, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Іщенко"
-    ],
-    "year": 2019,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 2 класу (Іщенко, 2019, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 2 клас Іщенко 2019 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 7184376,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-164",
-    "slug": "ya-doslidzhuiu-svit-2-klas-ishchenko-2019-chastyna-2",
-    "urlSlug": "ishchenko-2019-chastyna-2",
-    "title": "Я досліджую світ 2 клас (Іщенко, 2019, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Іщенко"
-    ],
-    "year": 2019,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 2 класу (Іщенко, 2019, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 2 клас Іщенко 2019 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 6943736,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-165",
-    "slug": "ya-doslidzhuiu-svit-2-klas-ishchenko-2024-chastyna-1",
-    "urlSlug": "ishchenko-2024-chastyna-1-2",
-    "title": "Я досліджую світ 2 клас (Іщенко, 2024, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Іщенко"
-    ],
-    "year": 2024,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 2 класу (Іщенко, 2024, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 2 клас Іщенко 2024 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 33954455,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-166",
-    "slug": "ya-doslidzhuiu-svit-2-klas-ishchenko-2024-chastyna-2",
-    "urlSlug": "ishchenko-2024-chastyna-2-2",
-    "title": "Я досліджую світ 2 клас (Іщенко, 2024, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Іщенко"
-    ],
-    "year": 2024,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 2 класу (Іщенко, 2024, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 2 клас Іщенко 2024 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 15760066,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-167",
-    "slug": "ya-doslidzhuiu-svit-2-klas-korniienko-2019-chastyna-2",
-    "urlSlug": "korniienko-2019-chastyna-2",
-    "title": "Я досліджую світ 2 клас (Корнієнко, 2019, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Корнієнко"
-    ],
-    "year": 2019,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 2 класу (Корнієнко, 2019, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 2 клас Корнієнко 2019 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 13292320,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-2-168",
-    "slug": "ya-doslidzhuiu-svit-2-klas-korniienko-2024-chastyna-2",
-    "urlSlug": "korniienko-2024-chastyna-2",
-    "title": "Я досліджую світ 2 клас (Корнієнко, 2024, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      2
-    ],
-    "authorNames": [
-      "Корнієнко"
-    ],
-    "year": 2024,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 2 класу (Корнієнко, 2024, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 2 клас Корнієнко 2024 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 25785053,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-169",
-    "slug": "anhliiska-mova-3-klas-vilson-2025",
-    "urlSlug": "vilson-2025",
-    "title": "Англійська мова 3 клас (Вілсон, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Вілсон"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 3 класу (Вілсон, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова 3 клас Вілсон 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 64180680,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-170",
-    "slug": "anhliiska-mova-3-klas-hubarieva-2020",
-    "urlSlug": "hubarieva-2020",
-    "title": "Англійська мова 3 клас (Губарєва, 2020)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Губарєва"
-    ],
-    "year": 2020,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 3 класу (Губарєва, 2020). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова Губарєва 3 клас 2020 в pdf форматі.pdf",
-    "fileSizeBytes": 14895124,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-171",
-    "slug": "anhliiska-mova-3-klas-hubarieva-2025",
-    "urlSlug": "hubarieva-2025",
-    "title": "Англійська мова 3 клас (Губарєва, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Губарєва"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 3 класу (Губарєва, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова Губарєва 3 клас 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 15191812,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-172",
-    "slug": "anhliiska-mova-3-klas-karpiuk-2020",
-    "urlSlug": "karpiuk-2020",
-    "title": "Англійська мова 3 клас (Карпюк, 2020)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Карпюк"
-    ],
-    "year": 2020,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 3 класу (Карпюк, 2020). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова Карпюк 3 клас 2020 в pdf форматі.pdf",
-    "fileSizeBytes": 14396799,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-173",
-    "slug": "anhliiska-mova-3-klas-karpiuk-2025",
-    "urlSlug": "karpiuk-2025",
-    "title": "Англійська мова 3 клас (Карпюк, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Карпюк"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 3 класу (Карпюк, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова Карпюк 3 клас 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 33275019,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-174",
-    "slug": "anhliiska-mova-3-klas-mitchell-2020",
-    "urlSlug": "mitchell-2020",
-    "title": "Англійська мова 3 клас (Мітчелл, 2020)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Мітчелл"
-    ],
-    "year": 2020,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 3 класу (Мітчелл, 2020). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова 3 клас Мітчелл 2020 в pdf форматі.pdf",
-    "fileSizeBytes": 30988293,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-175",
-    "slug": "anhliiska-mova-3-klas-mitchell-2025",
-    "urlSlug": "mitchell-2025",
-    "title": "Англійська мова 3 клас (Мітчелл, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Мітчелл"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 3 класу (Мітчелл, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова 3 клас Мітчелл 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 28970106,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-176",
-    "slug": "anhliiska-mova-3-klas-pukhta-2020",
-    "urlSlug": "pukhta-2020",
-    "title": "Англійська мова 3 клас (Пухта, 2020)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Пухта"
-    ],
-    "year": 2020,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 3 класу (Пухта, 2020). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова 3 клас Пухта 2020 в pdf форматі.pdf",
-    "fileSizeBytes": 33802448,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-177",
-    "slug": "anhliiska-mova-3-klas-pukhta-2025",
-    "urlSlug": "pukhta-2025",
-    "title": "Англійська мова 3 клас (Пухта, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Пухта"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 3 класу (Пухта, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова 3 клас Пухта 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 45542101,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-178",
-    "slug": "zavantazhyty-ya-doslidzhuiu-svit-3-klas-zharkova-2025-ch-1",
-    "urlSlug": "zharkova-2025-ch-1",
-    "title": "Завантажити Я досліджую світ 3 клас (Жаркова, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Завантажити Я досліджую світ",
-    "subjectSlug": "zavantazhyty-ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Жаркова"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Завантажити Я досліджую світ» для 3 класу (Жаркова, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити Я досліджую світ 3 клас Жаркова 2025 ч.1.pdf",
-    "fileSizeBytes": 18313114,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-179",
-    "slug": "ispanska-mova-3-klas-redko-2020",
-    "urlSlug": "redko-2020",
-    "title": "Іспанська мова 3 клас (Редько, 2020)",
-    "type": "TEXTBOOK",
-    "subjectName": "Іспанська мова",
-    "subjectSlug": "ispanska-mova",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Редько"
-    ],
-    "year": 2020,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Іспанська мова» для 3 класу (Редько, 2020). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Іспанська мова 3 клас Редько 2020 в pdf форматі.pdf",
-    "fileSizeBytes": 7163398,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-180",
-    "slug": "matematyka-3-klas-bohdanovych-2025-chastyna-1",
-    "urlSlug": "bohdanovych-2025-chastyna-1",
-    "title": "Математика 3 клас (Богданович, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Богданович"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Математика» для 3 класу (Богданович, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 3 клас Богданович 2025 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 46717502,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-181",
-    "slug": "matematyka-3-klas-bohdanovych-2025-chastyna-2",
-    "urlSlug": "bohdanovych-2025-chastyna-2",
-    "title": "Математика 3 клас (Богданович, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Богданович"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Математика» для 3 класу (Богданович, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 3 клас Богданович 2025 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 24172135,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-182",
-    "slug": "matematyka-3-klas-his-2020-chastyna-1",
-    "urlSlug": "his-2020-chastyna-1",
-    "title": "Математика 3 клас (Гісь, 2020, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Гісь"
-    ],
-    "year": 2020,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Математика» для 3 класу (Гісь, 2020, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 3 клас Гісь 2020 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 6781921,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-183",
-    "slug": "matematyka-3-klas-his-2020-chastyna-2",
-    "urlSlug": "his-2020-chastyna-2",
-    "title": "Математика 3 клас (Гісь, 2020, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Гісь"
-    ],
-    "year": 2020,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Математика» для 3 класу (Гісь, 2020, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 3 клас Гісь 2020 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 6874594,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-184",
-    "slug": "matematyka-3-klas-his-2025-chastyna-1",
-    "urlSlug": "his-2025-chastyna-1",
-    "title": "Математика 3 клас (Гісь, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Гісь"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Математика» для 3 класу (Гісь, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 3 клас Гісь 2025 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 14711668,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-185",
-    "slug": "matematyka-3-klas-his-2025-chastyna-2",
-    "urlSlug": "his-2025-chastyna-2",
-    "title": "Математика 3 клас (Гісь, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Гісь"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Математика» для 3 класу (Гісь, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 3 клас Гісь 2025 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 15782973,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-186",
-    "slug": "matematyka-3-klas-zaika-2025-ch-1",
-    "urlSlug": "zaika-2025-ch-1",
-    "title": "Математика 3 клас (Заїка, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Заїка"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Математика» для 3 класу (Заїка, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 3 клас Заїка 2025 ч.1.pdf",
-    "fileSizeBytes": 22590193,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-187",
-    "slug": "matematyka-3-klas-zaika-2025-ch-2",
-    "urlSlug": "zaika-2025-ch-2",
-    "title": "Математика 3 клас (Заїка, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Заїка"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Математика» для 3 класу (Заїка, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 3 клас Заїка 2025 ч.2.pdf",
-    "fileSizeBytes": 21014375,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-188",
-    "slug": "matematyka-3-klas-ister-2025-chastyna-1",
-    "urlSlug": "ister-2025-chastyna-1",
-    "title": "Математика 3 клас (Істер, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Істер"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Математика» для 3 класу (Істер, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 3 клас Істер 2025 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 94243494,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-189",
-    "slug": "matematyka-3-klas-ister-2025-chastyna-2",
-    "urlSlug": "ister-2025-chastyna-2",
-    "title": "Математика 3 клас (Істер, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Істер"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Математика» для 3 класу (Істер, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 3 клас Істер 2025 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 66299121,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-190",
-    "slug": "matematyka-3-klas-kozak-2025-ch-1",
-    "urlSlug": "kozak-2025-ch-1",
-    "title": "Математика 3 клас (Козак, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Козак"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Математика» для 3 класу (Козак, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 3 клас Козак 2025 ч.1.pdf",
-    "fileSizeBytes": 15338546,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-191",
-    "slug": "matematyka-3-klas-kozak-2025-ch-2",
-    "urlSlug": "kozak-2025-ch-2",
-    "title": "Математика 3 клас (Козак, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Козак"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Математика» для 3 класу (Козак, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 3 клас Козак 2025 ч.2.pdf",
-    "fileSizeBytes": 15629733,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-192",
-    "slug": "matematyka-3-klas-lystopad-2020-chastyna-1",
-    "urlSlug": "lystopad-2020-chastyna-1",
-    "title": "Математика 3 клас (Листопад, 2020, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Листопад"
-    ],
-    "year": 2020,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Математика» для 3 класу (Листопад, 2020, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 3 клас Листопад 2020 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 3541909,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-193",
-    "slug": "matematyka-3-klas-lystopad-2020-chastyna-2",
-    "urlSlug": "lystopad-2020-chastyna-2",
-    "title": "Математика 3 клас (Листопад, 2020, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Листопад"
-    ],
-    "year": 2020,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Математика» для 3 класу (Листопад, 2020, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 3 клас Листопад 2020 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 3790553,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-194",
-    "slug": "matematyka-3-klas-lystopad-2025-chastyna-1",
-    "urlSlug": "lystopad-2025-chastyna-1",
-    "title": "Математика 3 клас (Листопад, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Листопад"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Математика» для 3 класу (Листопад, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 3 клас Листопад 2025 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 4005182,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-195",
-    "slug": "matematyka-3-klas-lystopad-2025-chastyna-2",
-    "urlSlug": "lystopad-2025-chastyna-2",
-    "title": "Математика 3 клас (Листопад, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Листопад"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Математика» для 3 класу (Листопад, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 3 клас Листопад 2025 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 4247038,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-196",
-    "slug": "matematyka-3-klas-lohachevska-2020-chastyna-1",
-    "urlSlug": "lohachevska-2020-chastyna-1",
-    "title": "Математика 3 клас (Логачевська, 2020, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Логачевська"
-    ],
-    "year": 2020,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Математика» для 3 класу (Логачевська, 2020, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 3 клас Логачевська 2020 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 20125707,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-197",
-    "slug": "matematyka-3-klas-lohachevska-2020-chastyna-2",
-    "urlSlug": "lohachevska-2020-chastyna-2",
-    "title": "Математика 3 клас (Логачевська, 2020, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Логачевська"
-    ],
-    "year": 2020,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Математика» для 3 класу (Логачевська, 2020, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 3 клас Логачевська 2020 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 19417483,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-198",
-    "slug": "matematyka-3-klas-lohachevska-2025-chastyna-1",
-    "urlSlug": "lohachevska-2025-chastyna-1",
-    "title": "Математика 3 клас (Логачевська, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Логачевська"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Математика» для 3 класу (Логачевська, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 3 клас Логачевська 2025 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 43873932,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-199",
-    "slug": "matematyka-3-klas-lohachevska-2025-chastyna-2",
-    "urlSlug": "lohachevska-2025-chastyna-2",
-    "title": "Математика 3 клас (Логачевська, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Логачевська"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Математика» для 3 класу (Логачевська, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 3 клас Логачевська 2025 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 38962833,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-200",
-    "slug": "matematyka-3-klas-skvortsova-2020-chastyna-1",
-    "urlSlug": "skvortsova-2020-chastyna-1",
-    "title": "Математика 3 клас (Скворцова, 2020, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Скворцова"
-    ],
-    "year": 2020,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Математика» для 3 класу (Скворцова, 2020, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 3 клас Скворцова 2020 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 8657621,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-201",
-    "slug": "matematyka-3-klas-skvortsova-2020-chastyna-2",
-    "urlSlug": "skvortsova-2020-chastyna-2",
-    "title": "Математика 3 клас (Скворцова, 2020, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Скворцова"
-    ],
-    "year": 2020,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Математика» для 3 класу (Скворцова, 2020, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 3 клас Скворцова 2020 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 6348035,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-202",
-    "slug": "matematyka-3-klas-skvortsova-2025-chastyna-1",
-    "urlSlug": "skvortsova-2025-chastyna-1",
-    "title": "Математика 3 клас (Скворцова, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Скворцова"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Математика» для 3 класу (Скворцова, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 3 клас Скворцова 2025 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 11460098,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-203",
-    "slug": "matematyka-3-klas-skvortsova-2025-chastyna-2",
-    "urlSlug": "skvortsova-2025-chastyna-2",
-    "title": "Математика 3 клас (Скворцова, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Скворцова"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Математика» для 3 класу (Скворцова, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 3 клас Скворцова 2025 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 8616083,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-204",
-    "slug": "mystetstvo-3-klas-arystova-2025",
-    "urlSlug": "arystova-2025",
-    "title": "Мистецтво 3 клас (Аристова, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Аристова"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 3 класу (Аристова, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Мистецтво 3 клас Аристова 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 24209028,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-205",
-    "slug": "mystetstvo-3-klas-kalinichenko-2020",
-    "urlSlug": "kalinichenko-2020",
-    "title": "Мистецтво 3 клас (Калініченко, 2020)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Калініченко"
-    ],
-    "year": 2020,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 3 класу (Калініченко, 2020). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Мистецтво 3 клас Калініченко 2020 в pdf форматі.pdf",
-    "fileSizeBytes": 6238519,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-206",
-    "slug": "mystetstvo-3-klas-kalinichenko-2025",
-    "urlSlug": "kalinichenko-2025-2",
-    "title": "Мистецтво 3 клас (Калініченко, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Калініченко"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 3 класу (Калініченко, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Мистецтво 3 клас Калініченко 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 21528714,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-207",
-    "slug": "mystetstvo-3-klas-liemesheva-2020",
-    "urlSlug": "liemesheva-2020",
-    "title": "Мистецтво 3 клас (Лємешева, 2020)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Лємешева"
-    ],
-    "year": 2020,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 3 класу (Лємешева, 2020). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Мистецтво 3 клас Лємешева 2020 в pdf форматі.pdf",
-    "fileSizeBytes": 24100651,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-208",
-    "slug": "mystetstvo-3-klas-liemesheva-2025",
-    "urlSlug": "liemesheva-2025",
-    "title": "Мистецтво 3 клас (Лємешева, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Лємешева"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 3 класу (Лємешева, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Мистецтво 3 клас Лємешева 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 100916375,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-209",
-    "slug": "mystetstvo-3-klas-masol-2020",
-    "urlSlug": "masol-2020",
-    "title": "Мистецтво 3 клас (Масол, 2020)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Масол"
-    ],
-    "year": 2020,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 3 класу (Масол, 2020). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Мистецтво 3 клас Масол 2020 в pdf форматі.pdf",
-    "fileSizeBytes": 15353552,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-210",
-    "slug": "mystetstvo-3-klas-masol-2025",
-    "urlSlug": "masol-2025",
-    "title": "Мистецтво 3 клас (Масол, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Масол"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 3 класу (Масол, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Мистецтво 3 клас Масол 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 51855979,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-211",
-    "slug": "mystetstvo-3-klas-rublia-2020",
-    "urlSlug": "rublia-2020",
-    "title": "Мистецтво 3 клас (Рубля, 2020)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Рубля"
-    ],
-    "year": 2020,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 3 класу (Рубля, 2020). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Мистецтво 3 клас Рубля 2020 в pdf форматі.pdf",
-    "fileSizeBytes": 8895247,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-212",
-    "slug": "mystetstvo-3-klas-rublia-2025",
-    "urlSlug": "rublia-2025",
-    "title": "Мистецтво 3 клас (Рубля, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Рубля"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 3 класу (Рубля, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Мистецтво 3 клас Рубля 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 34707143,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-213",
-    "slug": "mystetstvo-3-klas-stetsenko-2020",
-    "urlSlug": "stetsenko-2020",
-    "title": "Мистецтво 3 клас (Стеценко, 2020)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Стеценко"
-    ],
-    "year": 2020,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 3 класу (Стеценко, 2020). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Мистецтво 3 клас Стеценко 2020 в pdf форматі.pdf",
-    "fileSizeBytes": 14473891,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-214",
-    "slug": "mystetstvo-3-klas-stetsenko-2025",
-    "urlSlug": "stetsenko-2025",
-    "title": "Мистецтво 3 клас (Стеценко, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Стеценко"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 3 класу (Стеценко, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Мистецтво 3 клас Стеценко 2025.pdf",
-    "fileSizeBytes": 20213041,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-215",
-    "slug": "nimetska-mova-3-klas-sotnykova-2020",
-    "urlSlug": "sotnykova-2020",
-    "title": "Німецька мова 3 клас (Сотникова, 2020)",
-    "type": "TEXTBOOK",
-    "subjectName": "Німецька мова",
-    "subjectSlug": "nimetska-mova",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Сотникова"
-    ],
-    "year": 2020,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Німецька мова» для 3 класу (Сотникова, 2020). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Німецька мова 3 клас Сотникова 2020 в pdf форматі.pdf",
-    "fileSizeBytes": 12122394,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-216",
-    "slug": "nimetska-mova-3-klas-sotnykova-2025",
-    "urlSlug": "sotnykova-2025",
-    "title": "Німецька мова 3 клас (Сотникова, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Німецька мова",
-    "subjectSlug": "nimetska-mova",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Сотникова"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Німецька мова» для 3 класу (Сотникова, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Німецька мова 3 клас Сотникова 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 34978998,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-217",
-    "slug": "ukrainska-mova-ta-chytannia-3-klas-bohdanets-biloskalenko-2020-ch-2",
-    "urlSlug": "bohdanets-biloskalenko-2020-ch-2",
-    "title": "Українська мова та читання 3 клас (Богданець-Білоскаленко, 2020, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Богданець-Білоскаленко"
-    ],
-    "year": 2020,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 3 класу (Богданець-Білоскаленко, 2020, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова та читання 3 клас Богданець-Білоскаленко 2020 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 8554706,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-218",
-    "slug": "ukrainska-mova-ta-chytannia-3-klas-bolshakova-2020-ch-1",
-    "urlSlug": "bolshakova-2020-ch-1",
-    "title": "Українська мова та читання 3 клас (Большакова, 2020, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Большакова"
-    ],
-    "year": 2020,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 3 класу (Большакова, 2020, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова та читання 3 клас Большакова 2020 ч.1 в pdf форматі.pdf",
-    "fileSizeBytes": 6755915,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-219",
-    "slug": "ukrainska-mova-ta-chytannia-3-klas-bolshakova-2020-ch-2",
-    "urlSlug": "bolshakova-2020-ch-2",
-    "title": "Українська мова та читання 3 клас (Большакова, 2020, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Большакова"
-    ],
-    "year": 2020,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 3 класу (Большакова, 2020, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова та читання 3 клас Большакова 2020 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 5065152,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-220",
-    "slug": "ukrainska-mova-ta-chytannia-3-klas-bolshakova-2025-ch-1",
-    "urlSlug": "bolshakova-2025-ch-1",
-    "title": "Українська мова та читання 3 клас (Большакова, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Большакова"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 3 класу (Большакова, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова та читання 3 клас Большакова 2025 ч.1 в pdf форматі.pdf",
-    "fileSizeBytes": 63491990,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-221",
-    "slug": "ukrainska-mova-ta-chytannia-3-klas-bolshakova-2025-ch-2",
-    "urlSlug": "bolshakova-2025-ch-2",
-    "title": "Українська мова та читання 3 клас (Большакова, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Большакова"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 3 класу (Большакова, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова та читання 3 клас Большакова 2025 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 45247390,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-222",
-    "slug": "ukrainska-mova-ta-chytannia-3-klas-vashulenko-2020-ch-1",
-    "urlSlug": "vashulenko-2020-ch-1",
-    "title": "Українська мова та читання 3 клас (Вашуленко, 2020, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Вашуленко"
-    ],
-    "year": 2020,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 3 класу (Вашуленко, 2020, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова та читання 3 клас Вашуленко 2020 ч.1 в pdf форматі.pdf",
-    "fileSizeBytes": 7658815,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-223",
-    "slug": "ukrainska-mova-ta-chytannia-3-klas-vashulenko-2020-ch-2",
-    "urlSlug": "vashulenko-2020-ch-2",
-    "title": "Українська мова та читання 3 клас (Вашуленко, 2020, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Вашуленко"
-    ],
-    "year": 2020,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 3 класу (Вашуленко, 2020, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова та читання 3 клас Вашуленко 2020 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 5278932,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-224",
-    "slug": "ukrainska-mova-ta-chytannia-3-klas-vashulenko-2025-ch-1",
-    "urlSlug": "vashulenko-2025-ch-1",
-    "title": "Українська мова та читання 3 клас (Вашуленко, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Вашуленко"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 3 класу (Вашуленко, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова та читання 3 клас Вашуленко 2025 ч.1 в pdf форматі.pdf",
-    "fileSizeBytes": 18208792,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-225",
-    "slug": "ukrainska-mova-ta-chytannia-3-klas-vashulenko-2025-ch-2",
-    "urlSlug": "vashulenko-2025-ch-2",
-    "title": "Українська мова та читання 3 клас (Вашуленко, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Вашуленко"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 3 класу (Вашуленко, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова та читання 3 клас Вашуленко 2025 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 10518012,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-226",
-    "slug": "ukrainska-mova-ta-chytannia-3-klas-zakhariichuk-2020-ch-1",
-    "urlSlug": "zakhariichuk-2020-ch-1",
-    "title": "Українська мова та читання 3 клас (Захарійчук, 2020, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Захарійчук"
-    ],
-    "year": 2020,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 3 класу (Захарійчук, 2020, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова та читання 3 клас Захарійчук 2020 ч.1 в pdf форматі.pdf",
-    "fileSizeBytes": 10218446,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-227",
-    "slug": "ukrainska-mova-ta-chytannia-3-klas-zakhariichuk-2025-ch-1",
-    "urlSlug": "zakhariichuk-2025-ch-1",
-    "title": "Українська мова та читання 3 клас (Захарійчук, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Захарійчук"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 3 класу (Захарійчук, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова та читання 3 клас Захарійчук 2025 ч.1 в pdf форматі.pdf",
-    "fileSizeBytes": 90554241,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-228",
-    "slug": "ukrainska-mova-ta-chytannia-3-klas-zakhariichuk-2025-ch-2",
-    "urlSlug": "zakhariichuk-2025-ch-2",
-    "title": "Українська мова та читання 3 клас (Захарійчук, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Захарійчук"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 3 класу (Захарійчук, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова та читання 3 клас Захарійчук 2025 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 86073786,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-229",
-    "slug": "ukrainska-mova-ta-chytannia-3-klas-ishchenko-2020-ch-1",
-    "urlSlug": "ishchenko-2020-ch-1",
-    "title": "Українська мова та читання 3 клас (Іщенко, 2020, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Іщенко"
-    ],
-    "year": 2020,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 3 класу (Іщенко, 2020, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова та читання 3 клас Іщенко 2020 ч.1 в pdf форматі.pdf",
-    "fileSizeBytes": 6532965,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-230",
-    "slug": "ukrainska-mova-ta-chytannia-3-klas-ishchenko-2020-ch-2",
-    "urlSlug": "ishchenko-2020-ch-2",
-    "title": "Українська мова та читання 3 клас (Іщенко, 2020, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Іщенко"
-    ],
-    "year": 2020,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 3 класу (Іщенко, 2020, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова та читання 3 клас Іщенко 2020 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 6233961,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-231",
-    "slug": "ukrainska-mova-ta-chytannia-3-klas-ishchenko-2025-ch-1",
-    "urlSlug": "ishchenko-2025-ch-1",
-    "title": "Українська мова та читання 3 клас (Іщенко, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Іщенко"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 3 класу (Іщенко, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова та читання 3 клас Іщенко 2025 ч.1 в pdf форматі.pdf",
-    "fileSizeBytes": 30298636,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-232",
-    "slug": "ukrainska-mova-ta-chytannia-3-klas-ishchenko-2025-ch-2",
-    "urlSlug": "ishchenko-2025-ch-2",
-    "title": "Українська мова та читання 3 клас (Іщенко, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Іщенко"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 3 класу (Іщенко, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова та читання 3 клас Іщенко 2025 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 22997106,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-233",
-    "slug": "ukrainska-mova-ta-chytannia-3-klas-ostapenko-2020-ch-1",
-    "urlSlug": "ostapenko-2020-ch-1",
-    "title": "Українська мова та читання 3 клас (Остапенко, 2020, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Остапенко"
-    ],
-    "year": 2020,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 3 класу (Остапенко, 2020, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова та читання 3 клас Остапенко 2020 ч.1 в pdf форматі.pdf",
-    "fileSizeBytes": 6254085,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-234",
-    "slug": "ukrainska-mova-ta-chytannia-3-klas-ostapenko-2020-ch-2",
-    "urlSlug": "ostapenko-2020-ch-2",
-    "title": "Українська мова та читання 3 клас (Остапенко, 2020, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Остапенко"
-    ],
-    "year": 2020,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 3 класу (Остапенко, 2020, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова та читання 3 клас Остапенко 2020 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 6392864,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-235",
-    "slug": "ukrainska-mova-ta-chytannia-3-klas-ostapenko-2023-ch-1-2025",
-    "urlSlug": "ostapenko-2023-ch-1-2025",
-    "title": "Українська мова та читання 3 клас (Остапенко, 2023, ч.1 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Остапенко"
-    ],
-    "year": 2023,
-    "part": "ч.1 2025",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 3 класу (Остапенко, 2023, ч.1 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська мова та читання 3 клас Остапенко ч.1 2025.pdf",
-    "fileSizeBytes": 19997051,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-236",
-    "slug": "ukrainska-mova-ta-chytannia-3-klas-ostapenko-2023-ch-2-2025",
-    "urlSlug": "ostapenko-2023-ch-2-2025",
-    "title": "Українська мова та читання 3 клас (Остапенко, 2023, ч.2 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Остапенко"
-    ],
-    "year": 2023,
-    "part": "ч.2 2025",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 3 класу (Остапенко, 2023, ч.2 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська мова та читання 3 клас Остапенко ч.2 2025.pdf",
-    "fileSizeBytes": 12551217,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-237",
-    "slug": "ukrainska-mova-ta-chytannia-3-klas-ponomarova-2020-ch-1",
-    "urlSlug": "ponomarova-2020-ch-1",
-    "title": "Українська мова та читання 3 клас (Пономарьова, 2020, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Пономарьова"
-    ],
-    "year": 2020,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 3 класу (Пономарьова, 2020, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова та читання 3 клас Пономарьова 2020 ч.1 в pdf форматі.pdf",
-    "fileSizeBytes": 9807090,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-238",
-    "slug": "ukrainska-mova-ta-chytannia-3-klas-ponomarova-2025-ch-1",
-    "urlSlug": "ponomarova-2025-ch-1",
-    "title": "Українська мова та читання 3 клас (Пономарьова, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Пономарьова"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 3 класу (Пономарьова, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова та читання 3 клас Пономарьова 2025 ч.1 в pdf форматі.pdf",
-    "fileSizeBytes": 27055116,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-239",
-    "slug": "ukrainska-mova-ta-chytannia-3-klas-savchenko-2020-ch-2",
-    "urlSlug": "savchenko-2020-ch-2",
-    "title": "Українська мова та читання 3 клас (Савченко, 2020, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Савченко"
-    ],
-    "year": 2020,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 3 класу (Савченко, 2020, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова та читання 3 клас Савченко 2020 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 5584486,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-240",
-    "slug": "ukrainska-mova-ta-chytannia-3-klas-savchenko-2025-ch-2",
-    "urlSlug": "savchenko-2025-ch-2",
-    "title": "Українська мова та читання 3 клас (Савченко, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Савченко"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 3 класу (Савченко, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова та читання 3 клас Савченко 2025 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 27105695,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-241",
-    "slug": "ukrainska-mova-ta-chytannia-3-klas-savchuk-2023-ch-2-2025",
-    "urlSlug": "savchuk-2023-ch-2-2025",
-    "title": "Українська мова та читання 3 клас (Савчук, 2023, ч.2 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Савчук"
-    ],
-    "year": 2023,
-    "part": "ч.2 2025",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 3 класу (Савчук, 2023, ч.2 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська мова та читання 3 клас Савчук ч.2 2025.pdf",
-    "fileSizeBytes": 20215722,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-242",
-    "slug": "frantsuzka-mova-3-klas-uraieva-2020",
-    "urlSlug": "uraieva-2020",
-    "title": "Французька мова 3 клас (Ураєва, 2020)",
-    "type": "TEXTBOOK",
-    "subjectName": "Французька мова",
-    "subjectSlug": "frantsuzka-mova",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Ураєва"
-    ],
-    "year": 2020,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Французька мова» для 3 класу (Ураєва, 2020). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Французька мова 3 клас Ураєва 2020 в pdf форматі.pdf",
-    "fileSizeBytes": 9429767,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-243",
-    "slug": "frantsuzka-mova-3-klas-uraieva-2025",
-    "urlSlug": "uraieva-2025",
-    "title": "Французька мова 3 клас (Ураєва, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Французька мова",
-    "subjectSlug": "frantsuzka-mova",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Ураєва"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Французька мова» для 3 класу (Ураєва, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Французька мова 3 клас Ураєва 2025 в pdf форматі.pdf",
-    "fileSizeBytes": 22465833,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-244",
-    "slug": "ya-doslidzhuiu-svit-3-klas-bibik-2020-chastyna-1",
-    "urlSlug": "bibik-2020-chastyna-1",
-    "title": "Я досліджую світ 3 клас (Бібік, 2020, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Бібік"
-    ],
-    "year": 2020,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 3 класу (Бібік, 2020, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 3 клас Бібік 2020 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 12738082,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-245",
-    "slug": "ya-doslidzhuiu-svit-3-klas-bibik-2025-chastyna-1",
-    "urlSlug": "bibik-2025-chastyna-1",
-    "title": "Я досліджую світ 3 клас (Бібік, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Бібік"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 3 класу (Бібік, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 3 клас Бібік 2025 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 28725742,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-246",
-    "slug": "ya-doslidzhuiu-svit-3-klas-voloshchenko-2020-chastyna-1",
-    "urlSlug": "voloshchenko-2020-chastyna-1",
-    "title": "Я досліджую світ 3 клас (Волощенко, 2020, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Волощенко"
-    ],
-    "year": 2020,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 3 класу (Волощенко, 2020, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Я досліджую світ 3 клас Волощенко 2020 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 15907530,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-247",
-    "slug": "ya-doslidzhuiu-svit-3-klas-voloshchenko-2020-chastyna-2",
-    "urlSlug": "voloshchenko-2020-chastyna-2",
-    "title": "Я досліджую світ 3 клас (Волощенко, 2020, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Волощенко"
-    ],
-    "year": 2020,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 3 класу (Волощенко, 2020, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Я досліджую світ 3 клас Волощенко 2020 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 16497610,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-248",
-    "slug": "ya-doslidzhuiu-svit-3-klas-voloshchenko-2023-ch-1-2025",
-    "urlSlug": "voloshchenko-2023-ch-1-2025",
-    "title": "Я досліджую світ 3 клас (Волощенко, 2023, ч.1 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Волощенко"
-    ],
-    "year": 2023,
-    "part": "ч.1 2025",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 3 класу (Волощенко, 2023, ч.1 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Я досліджую світ 3 клас Волощенко ч.1 2025.pdf",
-    "fileSizeBytes": 23910359,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-249",
-    "slug": "ya-doslidzhuiu-svit-3-klas-voloshchenko-2023-ch-2-2025",
-    "urlSlug": "voloshchenko-2023-ch-2-2025",
-    "title": "Я досліджую світ 3 клас (Волощенко, 2023, ч.2 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Волощенко"
-    ],
-    "year": 2023,
-    "part": "ч.2 2025",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 3 класу (Волощенко, 2023, ч.2 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Я досліджую світ 3 клас Волощенко ч.2 2025.pdf",
-    "fileSizeBytes": 23423010,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-250",
-    "slug": "ya-doslidzhuiu-svit-3-klas-vorontsova-2020-chastyna-1",
-    "urlSlug": "vorontsova-2020-chastyna-1",
-    "title": "Я досліджую світ 3 клас (Воронцова, 2020, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Воронцова"
-    ],
-    "year": 2020,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 3 класу (Воронцова, 2020, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 3 клас Воронцова 2020 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 6718285,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-251",
-    "slug": "ya-doslidzhuiu-svit-3-klas-vorontsova-2020-chastyna-2",
-    "urlSlug": "vorontsova-2020-chastyna-2",
-    "title": "Я досліджую світ 3 клас (Воронцова, 2020, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Воронцова"
-    ],
-    "year": 2020,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 3 класу (Воронцова, 2020, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 3 клас Воронцова 2020 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 7214165,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-252",
-    "slug": "ya-doslidzhuiu-svit-3-klas-vorontsova-2025-chastyna-1",
-    "urlSlug": "vorontsova-2025-chastyna-1",
-    "title": "Я досліджую світ 3 клас (Воронцова, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Воронцова"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 3 класу (Воронцова, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 3 клас Воронцова 2025 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 55185505,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-253",
-    "slug": "ya-doslidzhuiu-svit-3-klas-vorontsova-2025-chastyna-2",
-    "urlSlug": "vorontsova-2025-chastyna-2",
-    "title": "Я досліджую світ 3 клас (Воронцова, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Воронцова"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 3 класу (Воронцова, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 3 клас Воронцова 2025 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 95524354,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-254",
-    "slug": "ya-doslidzhuiu-svit-3-klas-hilberh-2020-chastyna-1",
-    "urlSlug": "hilberh-2020-chastyna-1",
-    "title": "Я досліджую світ 3 клас (Гільберг, 2020, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Гільберг"
-    ],
-    "year": 2020,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 3 класу (Гільберг, 2020, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 3 клас Гільберг 2020 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 27736563,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-255",
-    "slug": "ya-doslidzhuiu-svit-3-klas-hilberh-2020-chastyna-2",
-    "urlSlug": "hilberh-2020-chastyna-2",
-    "title": "Я досліджую світ 3 клас (Гільберг, 2020, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Гільберг"
-    ],
-    "year": 2020,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 3 класу (Гільберг, 2020, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 3 клас Гільберг 2020 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 23512185,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-256",
-    "slug": "ya-doslidzhuiu-svit-3-klas-hilberh-2025-chastyna-1",
-    "urlSlug": "hilberh-2025-chastyna-1",
-    "title": "Я досліджую світ 3 клас (Гільберг, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Гільберг"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 3 класу (Гільберг, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 3 клас Гільберг 2025 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 68213859,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-257",
-    "slug": "ya-doslidzhuiu-svit-3-klas-hilberh-2025-chastyna-2",
-    "urlSlug": "hilberh-2025-chastyna-2",
-    "title": "Я досліджую світ 3 клас (Гільберг, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Гільберг"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 3 класу (Гільберг, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 3 клас Гільберг 2025 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 49090093,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-258",
-    "slug": "ya-doslidzhuiu-svit-3-klas-hrushchynska-2020-chastyna-1",
-    "urlSlug": "hrushchynska-2020-chastyna-1",
-    "title": "Я досліджую світ 3 клас (Грущинська, 2020, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Грущинська"
-    ],
-    "year": 2020,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 3 класу (Грущинська, 2020, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 3 клас Грущинська 2020 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 11788981,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-259",
-    "slug": "ya-doslidzhuiu-svit-3-klas-hrushchynska-2025-chastyna-1",
-    "urlSlug": "hrushchynska-2025-chastyna-1",
-    "title": "Я досліджую світ 3 клас (Грущинська, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Грущинська"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 3 класу (Грущинська, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 3 клас Грущинська 2025 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 38059531,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-260",
-    "slug": "ya-doslidzhuiu-svit-3-klas-zharkova-2025-ch-2",
-    "urlSlug": "zharkova-2025-ch-2",
-    "title": "Я досліджую світ 3 клас (Жаркова, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Жаркова"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 3 класу (Жаркова, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити Підручник Я досліджую світ 3 клас Жаркова 2025 ч.2.pdf",
-    "fileSizeBytes": 18639390,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-261",
-    "slug": "ya-doslidzhuiu-svit-3-klas-ishchenko-2020-chastyna-1",
-    "urlSlug": "ishchenko-2020-chastyna-1",
-    "title": "Я досліджую світ 3 клас (Іщенко, 2020, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Іщенко"
-    ],
-    "year": 2020,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 3 класу (Іщенко, 2020, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 3 клас Іщенко 2020 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 7257366,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-262",
-    "slug": "ya-doslidzhuiu-svit-3-klas-ishchenko-2020-chastyna-2",
-    "urlSlug": "ishchenko-2020-chastyna-2",
-    "title": "Я досліджую світ 3 клас (Іщенко, 2020, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Іщенко"
-    ],
-    "year": 2020,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 3 класу (Іщенко, 2020, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 3 клас Іщенко 2020 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 7872891,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-263",
-    "slug": "ya-doslidzhuiu-svit-3-klas-ishchenko-2025-chastyna-1",
-    "urlSlug": "ishchenko-2025-chastyna-1",
-    "title": "Я досліджую світ 3 клас (Іщенко, 2025, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Іщенко"
-    ],
-    "year": 2025,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 3 класу (Іщенко, 2025, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 3 клас Іщенко 2025 частина 1 в pdf форматі.pdf",
-    "fileSizeBytes": 38754764,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-264",
-    "slug": "ya-doslidzhuiu-svit-3-klas-ishchenko-2025-chastyna-2",
-    "urlSlug": "ishchenko-2025-chastyna-2",
-    "title": "Я досліджую світ 3 клас (Іщенко, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Іщенко"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 3 класу (Іщенко, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 3 клас Іщенко 2025 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 19053663,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-265",
-    "slug": "ya-doslidzhuiu-svit-3-klas-korniienko-2020-chastyna-2",
-    "urlSlug": "korniienko-2020-chastyna-2",
-    "title": "Я досліджую світ 3 клас (Корнієнко, 2020, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Корнієнко"
-    ],
-    "year": 2020,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 3 класу (Корнієнко, 2020, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 3 клас Корнієнко 2020 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 12263000,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-266",
-    "slug": "ya-doslidzhuiu-svit-3-klas-korniienko-2025-chastyna-2",
-    "urlSlug": "korniienko-2025-chastyna-2",
-    "title": "Я досліджую світ 3 клас (Корнієнко, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Корнієнко"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 3 класу (Корнієнко, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 3 клас Корнієнко 2025 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 24091912,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-267",
-    "slug": "ya-doslidzhuiu-svit-3-klas-morze-2020-chastyna-2",
-    "urlSlug": "morze-2020-chastyna-2",
-    "title": "Я досліджую світ 3 клас (Морзе, 2020, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Морзе"
-    ],
-    "year": 2020,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 3 класу (Морзе, 2020, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 3 клас Морзе 2020 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 9901510,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-3-268",
-    "slug": "ya-doslidzhuiu-svit-3-klas-morze-2025-chastyna-2",
-    "urlSlug": "morze-2025-chastyna-2",
-    "title": "Я досліджую світ 3 клас (Морзе, 2025, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      3
-    ],
-    "authorNames": [
-      "Морзе"
-    ],
-    "year": 2025,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 3 класу (Морзе, 2025, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Я досліджую світ 3 клас Морзе 2025 частина 2 в pdf форматі.pdf",
-    "fileSizeBytes": 34989151,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-269",
-    "slug": "anhliiska-mova-4-klas-karpiuk-2026-z-vsho",
-    "urlSlug": "karpiuk-2026-z-vsho",
-    "title": "Англійська мова 4 клас (Карпюк, 2026, з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Карпюк"
-    ],
-    "year": 2026,
-    "part": "з ВШО",
-    "description": "Офіційний шкільний підручник «Англійська мова» для 4 класу (Карпюк, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Англійська мова 4 клас Карпюк 2026 з ВШО.pdf",
-    "fileSizeBytes": 55757936,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-270",
-    "slug": "anhliiska-mova-4-klas-mitchell-2026",
-    "urlSlug": "mitchell-2026",
-    "title": "Англійська мова 4 клас (Мітчелл, 2026)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Мітчелл"
-    ],
-    "year": 2026,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 4 класу (Мітчелл, 2026). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Англійська мова 4 клас Мітчелл 2026.pdf",
-    "fileSizeBytes": 31849455,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-271",
-    "slug": "dyzain-i-tekhnolohii-4-klas-ahieieva-2026",
-    "urlSlug": "ahieieva-2026",
-    "title": "Дизайн і технології 4 клас (Агєєва, 2026)",
-    "type": "TEXTBOOK",
-    "subjectName": "Дизайн і технології",
-    "subjectSlug": "dyzain-i-tekhnolohii",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Агєєва"
-    ],
-    "year": 2026,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Дизайн і технології» для 4 класу (Агєєва, 2026). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Дизайн і технології 4 клас Агєєва 2026.pdf",
-    "fileSizeBytes": 27132956,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-272",
-    "slug": "dyzain-i-tekhnolohii-4-klas-vorontsova-2026-z-vsho",
-    "urlSlug": "vorontsova-2026-z-vsho",
-    "title": "Дизайн і технології 4 клас (Воронцова, 2026, з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Дизайн і технології",
-    "subjectSlug": "dyzain-i-tekhnolohii",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Воронцова"
-    ],
-    "year": 2026,
-    "part": "з ВШО",
-    "description": "Офіційний шкільний підручник «Дизайн і технології» для 4 класу (Воронцова, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Дизайн і технології 4 клас Воронцова 2026 з ВШО.pdf",
-    "fileSizeBytes": 72700287,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-273",
-    "slug": "informatyka-4-klas-korniienko-2021",
-    "urlSlug": "korniienko-2021",
-    "title": "Інформатика 4 клас (Корнієнко, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Інформатика",
-    "subjectSlug": "informatyka",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Корнієнко"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Інформатика» для 4 класу (Корнієнко, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Інформатика 4 клас Корнієнко 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 32100244,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-274",
-    "slug": "informatyka-4-klas-korniienko-2026",
-    "urlSlug": "korniienko-2026",
-    "title": "Інформатика 4 клас (Корнієнко, 2026)",
-    "type": "TEXTBOOK",
-    "subjectName": "Інформатика",
-    "subjectSlug": "informatyka",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Корнієнко"
-    ],
-    "year": 2026,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Інформатика» для 4 класу (Корнієнко, 2026). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Інформатика 4 клас Корнієнко 2026.pdf",
-    "fileSizeBytes": 26150304,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-275",
-    "slug": "informatyka-4-klas-morze-2026-z-vsho",
-    "urlSlug": "morze-2026-z-vsho",
-    "title": "Інформатика 4 клас (Морзе, 2026, з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Інформатика",
-    "subjectSlug": "informatyka",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Морзе"
-    ],
-    "year": 2026,
-    "part": "з ВШО",
-    "description": "Офіційний шкільний підручник «Інформатика» для 4 класу (Морзе, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Інформатика 4 клас Морзе 2026 з ВШО.pdf",
-    "fileSizeBytes": 23894668,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-276",
-    "slug": "literaturne-chytannia-4-klas-savchenko-2026-ch-1-z-vsho",
-    "urlSlug": "savchenko-2026-ch-1-z-vsho",
-    "title": "Літературне читання 4 клас (Савченко, 2026, ч.1 з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Літературне читання",
-    "subjectSlug": "literaturne-chytannia",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Савченко"
-    ],
-    "year": 2026,
-    "part": "ч.1 з ВШО",
-    "description": "Офіційний шкільний підручник «Літературне читання» для 4 класу (Савченко, 2026, ч.1 з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Літературне читання 4 клас Савченко 2026 ч.1 з ВШО.pdf",
-    "fileSizeBytes": 15921332,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-277",
-    "slug": "literaturne-chytannia-4-klas-savchenko-2026-ch-2-z-vsho",
-    "urlSlug": "savchenko-2026-ch-2-z-vsho",
-    "title": "Літературне читання 4 клас (Савченко, 2026, ч.2 з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Літературне читання",
-    "subjectSlug": "literaturne-chytannia",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Савченко"
-    ],
-    "year": 2026,
-    "part": "ч.2 з ВШО",
-    "description": "Офіційний шкільний підручник «Літературне читання» для 4 класу (Савченко, 2026, ч.2 з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Літературне читання 4 клас Савченко 2026 ч.2 з ВШО.pdf",
-    "fileSizeBytes": 15819733,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-278",
-    "slug": "literaturne-chytannia-4-klas-savchenko-2026-ch-1",
-    "urlSlug": "savchenko-2026-ch-1",
-    "title": "Літературне читання 4 клас (Савченко, 2026, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Літературне читання",
-    "subjectSlug": "literaturne-chytannia",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Савченко"
-    ],
-    "year": 2026,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Літературне читання» для 4 класу (Савченко, 2026, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Літературне читання 4 клас Савченко 2026 ч.1.pdf",
-    "fileSizeBytes": 14690529,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-279",
-    "slug": "literaturne-chytannia-4-klas-savchenko-2026-ch-2",
-    "urlSlug": "savchenko-2026-ch-2",
-    "title": "Літературне читання 4 клас (Савченко, 2026, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Літературне читання",
-    "subjectSlug": "literaturne-chytannia",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Савченко"
-    ],
-    "year": 2026,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Літературне читання» для 4 класу (Савченко, 2026, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Літературне читання 4 клас Савченко 2026 ч.2.pdf",
-    "fileSizeBytes": 14621228,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-280",
-    "slug": "matematyka-4-klas-lystopad-2021-ch-1",
-    "urlSlug": "lystopad-2021-ch-1",
-    "title": "Математика 4 клас (Листопад, 2021, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Листопад"
-    ],
-    "year": 2021,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Математика» для 4 класу (Листопад, 2021, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 4 клас Листопад 2021 ч.1 в pdf форматі.pdf",
-    "fileSizeBytes": 4656702,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-281",
-    "slug": "matematyka-4-klas-lystopad-2021-ch-2",
-    "urlSlug": "lystopad-2021-ch-2",
-    "title": "Математика 4 клас (Листопад, 2021, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Листопад"
-    ],
-    "year": 2021,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Математика» для 4 класу (Листопад, 2021, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 4 клас Листопад 2021 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 3577394,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-282",
-    "slug": "matematyka-4-klas-lystopad-2023-ch-1-2026-ch-1-z-vsho",
-    "urlSlug": "lystopad-2023-ch-1-2026-ch-1-z-vsho",
-    "title": "Математика 4 клас (Листопад, 2023, ч.1 2026 ч.1 з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Листопад"
-    ],
-    "year": 2023,
-    "part": "ч.1 2026 ч.1 з ВШО",
-    "description": "Офіційний шкільний підручник «Математика» для 4 класу (Листопад, 2023, ч.1 2026 ч.1 з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 4 клас Листопад ч.1 2026 ч.1 з ВШО.pdf",
-    "fileSizeBytes": 14031905,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-283",
-    "slug": "matematyka-4-klas-lystopad-2023-ch-1-2026-ch-1",
-    "urlSlug": "lystopad-2023-ch-1-2026-ch-1",
-    "title": "Математика 4 клас (Листопад, 2023, ч.1 2026 ч.1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Листопад"
-    ],
-    "year": 2023,
-    "part": "ч.1 2026 ч.1",
-    "description": "Офіційний шкільний підручник «Математика» для 4 класу (Листопад, 2023, ч.1 2026 ч.1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 4 клас Листопад ч.1 2026 ч.1.pdf",
-    "fileSizeBytes": 31418536,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-284",
-    "slug": "matematyka-4-klas-lystopad-2023-ch-2-2026-ch-2-z-vsho",
-    "urlSlug": "lystopad-2023-ch-2-2026-ch-2-z-vsho",
-    "title": "Математика 4 клас (Листопад, 2023, ч.2 2026 ч.2 з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Листопад"
-    ],
-    "year": 2023,
-    "part": "ч.2 2026 ч.2 з ВШО",
-    "description": "Офіційний шкільний підручник «Математика» для 4 класу (Листопад, 2023, ч.2 2026 ч.2 з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 4 клас Листопад ч.2 2026 ч.2 з ВШО.pdf",
-    "fileSizeBytes": 12610097,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-285",
-    "slug": "matematyka-4-klas-lystopad-2023-ch-2-2026-ch-2",
-    "urlSlug": "lystopad-2023-ch-2-2026-ch-2",
-    "title": "Математика 4 клас (Листопад, 2023, ч.2 2026 ч.2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Листопад"
-    ],
-    "year": 2023,
-    "part": "ч.2 2026 ч.2",
-    "description": "Офіційний шкільний підручник «Математика» для 4 класу (Листопад, 2023, ч.2 2026 ч.2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 4 клас Листопад ч.2 2026 ч.2.pdf",
-    "fileSizeBytes": 41427882,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-286",
-    "slug": "matematyka-4-klas-skvortsova-2021-ch-1",
-    "urlSlug": "skvortsova-2021-ch-1",
-    "title": "Математика 4 клас (Скворцова, 2021, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Скворцова"
-    ],
-    "year": 2021,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Математика» для 4 класу (Скворцова, 2021, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 4 клас Скворцова 2021 ч.1 в pdf форматі.pdf",
-    "fileSizeBytes": 8429942,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-287",
-    "slug": "matematyka-4-klas-skvortsova-2021-ch-2",
-    "urlSlug": "skvortsova-2021-ch-2",
-    "title": "Математика 4 клас (Скворцова, 2021, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Скворцова"
-    ],
-    "year": 2021,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Математика» для 4 класу (Скворцова, 2021, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 4 клас Скворцова 2021 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 8739218,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-288",
-    "slug": "matematyka-4-klas-skvortsova-2023-ch-1-2026-ch-1",
-    "urlSlug": "skvortsova-2023-ch-1-2026-ch-1",
-    "title": "Математика 4 клас (Скворцова, 2023, ч.1 2026 ч.1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Скворцова"
-    ],
-    "year": 2023,
-    "part": "ч.1 2026 ч.1",
-    "description": "Офіційний шкільний підручник «Математика» для 4 класу (Скворцова, 2023, ч.1 2026 ч.1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 4 клас Скворцова ч.1 2026 ч.1.pdf",
-    "fileSizeBytes": 24746324,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-289",
-    "slug": "matematyka-4-klas-skvortsova-2023-ch-2-2026-ch-2",
-    "urlSlug": "skvortsova-2023-ch-2-2026-ch-2",
-    "title": "Математика 4 клас (Скворцова, 2023, ч.2 2026 ч.2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Скворцова"
-    ],
-    "year": 2023,
-    "part": "ч.2 2026 ч.2",
-    "description": "Офіційний шкільний підручник «Математика» для 4 класу (Скворцова, 2023, ч.2 2026 ч.2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 4 клас Скворцова ч.2 2026 ч.2.pdf",
-    "fileSizeBytes": 25782570,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-290",
-    "slug": "mystetstvo-4-klas-kalinichenko-2021",
-    "urlSlug": "kalinichenko-2021",
-    "title": "Мистецтво 4 клас (Калініченко, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Калініченко"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 4 класу (Калініченко, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Мистецтво 4 клас Калініченко 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 7371676,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-291",
-    "slug": "mystetstvo-4-klas-kalinichenko-2026-z-vsho",
-    "urlSlug": "kalinichenko-2026-z-vsho",
-    "title": "Мистецтво 4 клас (Калініченко, 2026, з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Калініченко"
-    ],
-    "year": 2026,
-    "part": "з ВШО",
-    "description": "Офіційний шкільний підручник «Мистецтво» для 4 класу (Калініченко, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Мистецтво 4 клас Калініченко 2026 з ВШО.pdf",
-    "fileSizeBytes": 15963642,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-292",
-    "slug": "mystetstvo-4-klas-masol-2021",
-    "urlSlug": "masol-2021",
-    "title": "Мистецтво 4 клас (Масол, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Масол"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 4 класу (Масол, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Мистецтво 4 клас Масол 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 68498492,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-293",
-    "slug": "mystetstvo-4-klas-masol-2026-z-vsho",
-    "urlSlug": "masol-2026-z-vsho",
-    "title": "Мистецтво 4 клас (Масол, 2026, з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Масол"
-    ],
-    "year": 2026,
-    "part": "з ВШО",
-    "description": "Офіційний шкільний підручник «Мистецтво» для 4 класу (Масол, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Мистецтво 4 клас Масол 2026 з ВШО.pdf",
-    "fileSizeBytes": 19012906,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-294",
-    "slug": "nimetska-mova-4-klas-sotnykova-2021",
-    "urlSlug": "sotnykova-2021",
-    "title": "Німецька мова 4 клас (Сотникова, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Німецька мова",
-    "subjectSlug": "nimetska-mova",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Сотникова"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Німецька мова» для 4 класу (Сотникова, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Німецька мова 4 клас Сотникова 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 13176992,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-295",
-    "slug": "nimetska-mova-4-klas-sotnykova-2026",
-    "urlSlug": "sotnykova-2026",
-    "title": "Німецька мова 4 клас (Сотникова, 2026)",
-    "type": "TEXTBOOK",
-    "subjectName": "Німецька мова",
-    "subjectSlug": "nimetska-mova",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Сотникова"
-    ],
-    "year": 2026,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Німецька мова» для 4 класу (Сотникова, 2026). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Німецька мова 4 клас Сотникова 2026.pdf",
-    "fileSizeBytes": 20920802,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-296",
-    "slug": "ukrainska-mova-4-klas-ponomarova-2026-ch-1-z-vsho",
-    "urlSlug": "ponomarova-2026-ch-1-z-vsho",
-    "title": "Українська мова 4 клас (Пономарьова, 2026, ч.1 з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Пономарьова"
-    ],
-    "year": 2026,
-    "part": "ч.1 з ВШО",
-    "description": "Офіційний шкільний підручник «Українська мова» для 4 класу (Пономарьова, 2026, ч.1 з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська мова 4 клас Пономарьова 2026 ч.1 з ВШО.pdf",
-    "fileSizeBytes": 19702087,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-297",
-    "slug": "ukrainska-mova-4-klas-ponomarova-2026-ch-2-z-vsho",
-    "urlSlug": "ponomarova-2026-ch-2-z-vsho",
-    "title": "Українська мова 4 клас (Пономарьова, 2026, ч.2 з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Пономарьова"
-    ],
-    "year": 2026,
-    "part": "ч.2 з ВШО",
-    "description": "Офіційний шкільний підручник «Українська мова» для 4 класу (Пономарьова, 2026, ч.2 з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська мова 4 клас Пономарьова 2026 ч.2 з ВШО.pdf",
-    "fileSizeBytes": 20810630,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-298",
-    "slug": "ukrainska-mova-ta-chytannia-4-klas-bolshakova-2021-ch-1",
-    "urlSlug": "bolshakova-2021-ch-1",
-    "title": "Українська мова та читання 4 клас (Большакова, 2021, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Большакова"
-    ],
-    "year": 2021,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 4 класу (Большакова, 2021, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська мова та читання 4 клас Большакова 2021 ч.1 в pdf форматі.pdf",
-    "fileSizeBytes": 6659581,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-299",
-    "slug": "ukrainska-mova-ta-chytannia-4-klas-bolshakova-2021-ch-2",
-    "urlSlug": "bolshakova-2021-ch-2",
-    "title": "Українська мова та читання 4 клас (Большакова, 2021, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Большакова"
-    ],
-    "year": 2021,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 4 класу (Большакова, 2021, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська мова та читання 4 клас Большакова 2021 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 4873252,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-300",
-    "slug": "ukrainska-mova-ta-chytannia-4-klas-bolshakova-2023-ch-1-2026-ch-1",
-    "urlSlug": "bolshakova-2023-ch-1-2026-ch-1",
-    "title": "Українська мова та читання 4 клас (Большакова, 2023, ч.1 2026 ч.1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Большакова"
-    ],
-    "year": 2023,
-    "part": "ч.1 2026 ч.1",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 4 класу (Большакова, 2023, ч.1 2026 ч.1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська мова та читання 4 клас Большакова ч.1 2026 ч.1.pdf",
-    "fileSizeBytes": 18775754,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-301",
-    "slug": "ukrainska-mova-ta-chytannia-4-klas-bolshakova-2023-ch-2-2026-ch-2",
-    "urlSlug": "bolshakova-2023-ch-2-2026-ch-2",
-    "title": "Українська мова та читання 4 клас (Большакова, 2023, ч.2 2026 ч.2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Большакова"
-    ],
-    "year": 2023,
-    "part": "ч.2 2026 ч.2",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 4 класу (Большакова, 2023, ч.2 2026 ч.2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська мова та читання 4 клас Большакова ч.2 2026 ч.2.pdf",
-    "fileSizeBytes": 15992580,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-302",
-    "slug": "ukrainska-mova-ta-chytannia-4-klas-vashulenko-2021-ch-1",
-    "urlSlug": "vashulenko-2021-ch-1",
-    "title": "Українська мова та читання 4 клас (Вашуленко, 2021, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Вашуленко"
-    ],
-    "year": 2021,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 4 класу (Вашуленко, 2021, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська мова та читання 4 клас Вашуленко 2021 ч.1 в pdf форматі.pdf",
-    "fileSizeBytes": 18013846,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-303",
-    "slug": "ukrainska-mova-ta-chytannia-4-klas-vashulenko-2021-ch-2",
-    "urlSlug": "vashulenko-2021-ch-2",
-    "title": "Українська мова та читання 4 клас (Вашуленко, 2021, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Вашуленко"
-    ],
-    "year": 2021,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 4 класу (Вашуленко, 2021, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська мова та читання 4 клас Вашуленко 2021 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 9634728,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-304",
-    "slug": "ukrainska-mova-ta-chytannia-4-klas-vashulenko-2023-ch-1-2026-ch-1-z-vsho",
-    "urlSlug": "vashulenko-2023-ch-1-2026-ch-1-z-vsho",
-    "title": "Українська мова та читання 4 клас (Вашуленко, 2023, ч.1 2026 ч.1 з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Вашуленко"
-    ],
-    "year": 2023,
-    "part": "ч.1 2026 ч.1 з ВШО",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 4 класу (Вашуленко, 2023, ч.1 2026 ч.1 з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська мова та читання 4 клас Вашуленко ч.1 2026 ч.1 з ВШО.pdf",
-    "fileSizeBytes": 6477953,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-305",
-    "slug": "ukrainska-mova-ta-chytannia-4-klas-vashulenko-2023-ch-2-2026-ch-2",
-    "urlSlug": "vashulenko-2023-ch-2-2026-ch-2",
-    "title": "Українська мова та читання 4 клас (Вашуленко, 2023, ч.2 2026 ч.2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Вашуленко"
-    ],
-    "year": 2023,
-    "part": "ч.2 2026 ч.2",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 4 класу (Вашуленко, 2023, ч.2 2026 ч.2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська мова та читання 4 клас Вашуленко ч.2 2026 ч.2.pdf",
-    "fileSizeBytes": 13891204,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-306",
-    "slug": "ukrainska-mova-ta-chytannia-4-klas-ponomarova-2021-ch-1",
-    "urlSlug": "ponomarova-2021-ch-1",
-    "title": "Українська мова та читання 4 клас (Пономарьова, 2021, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова та читання",
-    "subjectSlug": "ukrainska-mova-ta-chytannia",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Пономарьова"
-    ],
-    "year": 2021,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Українська мова та читання» для 4 класу (Пономарьова, 2021, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська мова та читання 4 клас Пономарьова 2021 ч.1 в pdf форматі.pdf",
-    "fileSizeBytes": 6564487,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-307",
-    "slug": "frantsuzka-mova-4-klas-uraieva-2021",
-    "urlSlug": "uraieva-2021",
-    "title": "Французька мова 4 клас (Ураєва, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Французька мова",
-    "subjectSlug": "frantsuzka-mova",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Ураєва"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Французька мова» для 4 класу (Ураєва, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Французька мова 4 клас Ураєва 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 6860208,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-308",
-    "slug": "frantsuzka-mova-4-klas-uraieva-2026",
-    "urlSlug": "uraieva-2026",
-    "title": "Французька мова 4 клас (Ураєва, 2026)",
-    "type": "TEXTBOOK",
-    "subjectName": "Французька мова",
-    "subjectSlug": "frantsuzka-mova",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Ураєва"
-    ],
-    "year": 2026,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Французька мова» для 4 класу (Ураєва, 2026). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Французька мова 4 клас Ураєва 2026.pdf",
-    "fileSizeBytes": 10169151,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-309",
-    "slug": "ya-doslidzhuiu-svit-4-klas-bibik-2021-ch-1",
-    "urlSlug": "bibik-2021-ch-1",
-    "title": "Я досліджую світ 4 клас (Бібік, 2021, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Бібік"
-    ],
-    "year": 2021,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 4 класу (Бібік, 2021, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Я досліджую світ 4 клас Бібік 2021 ч.1 в pdf форматі.pdf",
-    "fileSizeBytes": 10552420,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-310",
-    "slug": "ya-doslidzhuiu-svit-4-klas-bibik-2021-ch-2",
-    "urlSlug": "bibik-2021-ch-2",
-    "title": "Я досліджую світ 4 клас (Бібік, 2021, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Бібік"
-    ],
-    "year": 2021,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 4 класу (Бібік, 2021, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Я досліджую світ 4 клас Бібік 2021 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 19341274,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-311",
-    "slug": "ya-doslidzhuiu-svit-4-klas-bibik-2023-ch-1-2026-ch-1",
-    "urlSlug": "bibik-2023-ch-1-2026-ch-1",
-    "title": "Я досліджую світ 4 клас (Бібік, 2023, ч.1 2026 ч.1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Бібік"
-    ],
-    "year": 2023,
-    "part": "ч.1 2026 ч.1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 4 класу (Бібік, 2023, ч.1 2026 ч.1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Я досліджую світ 4 клас Бібік ч.1 2026 ч.1.pdf",
-    "fileSizeBytes": 78726189,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-312",
-    "slug": "ya-doslidzhuiu-svit-4-klas-bibik-2023-ch-2-2026-ch-2",
-    "urlSlug": "bibik-2023-ch-2-2026-ch-2",
-    "title": "Я досліджую світ 4 клас (Бібік, 2023, ч.2 2026 ч.2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Бібік"
-    ],
-    "year": 2023,
-    "part": "ч.2 2026 ч.2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 4 класу (Бібік, 2023, ч.2 2026 ч.2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Я досліджую світ 4 клас Бібік ч.2 2026 ч.2.pdf",
-    "fileSizeBytes": 28471798,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-313",
-    "slug": "ya-doslidzhuiu-svit-4-klas-voloshchenko-2021-ch-1",
-    "urlSlug": "voloshchenko-2021-ch-1",
-    "title": "Я досліджую світ 4 клас (Волощенко, 2021, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Волощенко"
-    ],
-    "year": 2021,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 4 класу (Волощенко, 2021, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Я досліджую світ 4 клас Волощенко 2021 ч.1 в pdf форматі.pdf",
-    "fileSizeBytes": 13783813,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-314",
-    "slug": "ya-doslidzhuiu-svit-4-klas-voloshchenko-2021-ch-2",
-    "urlSlug": "voloshchenko-2021-ch-2",
-    "title": "Я досліджую світ 4 клас (Волощенко, 2021, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Волощенко"
-    ],
-    "year": 2021,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 4 класу (Волощенко, 2021, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Я досліджую світ 4 клас Волощенко 2021 ч.2 в pdf форматі.pdf",
-    "fileSizeBytes": 18237547,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-315",
-    "slug": "ya-doslidzhuiu-svit-4-klas-voloshchenko-2023-ch-1-2026-ch-1-z-vsho",
-    "urlSlug": "voloshchenko-2023-ch-1-2026-ch-1-z-vsho",
-    "title": "Я досліджую світ 4 клас (Волощенко, 2023, ч.1 2026 ч.1 з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Волощенко"
-    ],
-    "year": 2023,
-    "part": "ч.1 2026 ч.1 з ВШО",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 4 класу (Волощенко, 2023, ч.1 2026 ч.1 з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Я досліджую світ 4 клас Волощенко ч.1 2026 ч.1 з ВШО.pdf",
-    "fileSizeBytes": 14464347,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-316",
-    "slug": "ya-doslidzhuiu-svit-4-klas-voloshchenko-2023-ch-1-2026-ch-1",
-    "urlSlug": "voloshchenko-2023-ch-1-2026-ch-1",
-    "title": "Я досліджую світ 4 клас (Волощенко, 2023, ч.1 2026 ч.1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Волощенко"
-    ],
-    "year": 2023,
-    "part": "ч.1 2026 ч.1",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 4 класу (Волощенко, 2023, ч.1 2026 ч.1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Я досліджую світ 4 клас Волощенко ч.1 2026 ч.1.pdf",
-    "fileSizeBytes": 35455878,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-317",
-    "slug": "ya-doslidzhuiu-svit-4-klas-hilberh-2021",
-    "urlSlug": "hilberh-2021",
-    "title": "Я досліджую світ 4 клас (Гільберг, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Гільберг"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 4 класу (Гільберг, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Я досліджую світ 4 клас Гільберг 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 17862447,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-318",
-    "slug": "ya-doslidzhuiu-svit-4-klas-hilberh-2026-ch-1-z-vsho",
-    "urlSlug": "hilberh-2026-ch-1-z-vsho",
-    "title": "Я досліджую світ 4 клас (Гільберг, 2026, ч.1 з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Гільберг"
-    ],
-    "year": 2026,
-    "part": "ч.1 з ВШО",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 4 класу (Гільберг, 2026, ч.1 з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Я досліджую світ 4 клас Гільберг 2026 ч.1 з ВШО.pdf",
-    "fileSizeBytes": 18176348,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-4-319",
-    "slug": "ya-doslidzhuiu-svit-4-klas-hilberh-2026-ch-2-z-vsho",
-    "urlSlug": "hilberh-2026-ch-2-z-vsho",
-    "title": "Я досліджую світ 4 клас (Гільберг, 2026, ч.2 з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Я досліджую світ",
-    "subjectSlug": "ya-doslidzhuiu-svit",
-    "gradeNumbers": [
-      4
-    ],
-    "authorNames": [
-      "Гільберг"
-    ],
-    "year": 2026,
-    "part": "ч.2 з ВШО",
-    "description": "Офіційний шкільний підручник «Я досліджую світ» для 4 класу (Гільберг, 2026, ч.2 з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Я досліджую світ 4 клас Гільберг 2026 ч.2 з ВШО.pdf",
-    "fileSizeBytes": 13311503,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
     "id": "book-5-320",
     "slug": "anhliiska-mova-5-klas-kosta-2022",
     "urlSlug": "kosta-2022",
@@ -7991,50 +973,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "description": "Офіційний шкільний підручник «Англійська мова» для 5 класу (Коста, 2022). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Скачати підручник Англійська мова Коста 5 клас 2022 в pdf форматі.pdf",
     "fileSizeBytes": 45493248,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-5-321",
-    "slug": "vstup-do-istorii-ukrainy-5-klas-shchupak-2022",
-    "urlSlug": "shchupak-2022",
-    "title": "Вступ до історії України 5 клас (Щупак, 2022)",
-    "type": "TEXTBOOK",
-    "subjectName": "Вступ до історії України",
-    "subjectSlug": "vstup-do-istorii-ukrainy",
-    "gradeNumbers": [
-      5
-    ],
-    "authorNames": [
-      "Щупак"
-    ],
-    "year": 2022,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Вступ до історії України» для 5 класу (Щупак, 2022). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Вступ до історії України 5 клас Щупак 2022 в pdf форматі.pdf",
-    "fileSizeBytes": 73417951,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-5-322",
-    "slug": "dovkillia-5-klas-hryhorovych-2023-ch-2",
-    "urlSlug": "hryhorovych-2023-ch-2",
-    "title": "Довкілля 5 клас (Григорович, 2023, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Довкілля",
-    "subjectSlug": "dovkillia",
-    "gradeNumbers": [
-      5
-    ],
-    "authorNames": [
-      "Григорович"
-    ],
-    "year": 2023,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Довкілля» для 5 класу (Григорович, 2023, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Довкілля 5 клас Григорович_part2.pdf",
-    "fileSizeBytes": 27373158,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -8061,6 +999,28 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
+    "id": "book-5-322",
+    "slug": "dovkillia-5-klas-hryhorovych-2023-ch-2",
+    "urlSlug": "hryhorovych-2023-ch-2",
+    "title": "Довкілля 5 клас (Григорович, 2023, Частина 2)",
+    "type": "TEXTBOOK",
+    "subjectName": "Довкілля",
+    "subjectSlug": "dovkillia",
+    "gradeNumbers": [
+      5
+    ],
+    "authorNames": [
+      "Григорович"
+    ],
+    "year": 2023,
+    "part": "Частина 2",
+    "description": "Офіційний шкільний підручник «Довкілля» для 5 класу (Григорович, 2023, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Довкілля 5 клас Григорович_part2.pdf",
+    "fileSizeBytes": 27373158,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
     "id": "book-5-324",
     "slug": "etyka-5-klas-davydiuk-2022",
     "urlSlug": "davydiuk-2022",
@@ -8083,90 +1043,24 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-5-325",
-    "slug": "zarubizhna-literatura-5-klas-nikolenko-2018",
-    "urlSlug": "nikolenko-2018",
-    "title": "Зарубіжна література 5 клас (Ніколенко, 2018)",
+    "id": "book-5-344",
+    "slug": "frantsuzka-mova-5-klas-chumak-2022",
+    "urlSlug": "chumak-2022",
+    "title": "Французька мова 5 клас (Чумак, 2022)",
     "type": "TEXTBOOK",
-    "subjectName": "Зарубіжна література",
-    "subjectSlug": "zarubizhna-literatura",
+    "subjectName": "Французька мова",
+    "subjectSlug": "frantsuzka-mova",
     "gradeNumbers": [
       5
     ],
     "authorNames": [
-      "Ніколенко"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Зарубіжна література» для 5 класу (Ніколенко, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Зарубіжна література 5 клас Ніколенко 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 12577831,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-5-326",
-    "slug": "zarubizhna-literatura-5-klas-nikolenko-2022",
-    "urlSlug": "nikolenko-2022",
-    "title": "Зарубіжна література 5 клас (Ніколенко, 2022)",
-    "type": "TEXTBOOK",
-    "subjectName": "Зарубіжна література",
-    "subjectSlug": "zarubizhna-literatura",
-    "gradeNumbers": [
-      5
-    ],
-    "authorNames": [
-      "Ніколенко"
+      "Чумак"
     ],
     "year": 2022,
     "part": null,
-    "description": "Офіційний шкільний підручник «Зарубіжна література» для 5 класу (Ніколенко, 2022). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Зарубіжна література 5 клас Ніколенко 2022 в pdf форматі.pdf",
-    "fileSizeBytes": 6949196,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-5-327",
-    "slug": "zdorovia-bezpeka-ta-dobrobut-5-klas-vorontsova-2022",
-    "urlSlug": "vorontsova-2022",
-    "title": "Здоров'я, безпека та добробут 5 клас (Воронцова, 2022)",
-    "type": "TEXTBOOK",
-    "subjectName": "Здоров'я, безпека та добробут",
-    "subjectSlug": "zdorovia-bezpeka-ta-dobrobut",
-    "gradeNumbers": [
-      5
-    ],
-    "authorNames": [
-      "Воронцова"
-    ],
-    "year": 2022,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Здоров'я, безпека та добробут» для 5 класу (Воронцова, 2022). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Здоров'я, безпека та добробут 5 клас Воронцова 2022 в pdf форматі.pdf",
-    "fileSizeBytes": 89201625,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-5-328",
-    "slug": "informatyka-5-klas-ryvkind-2018",
-    "urlSlug": "ryvkind-2018",
-    "title": "Інформатика 5 клас (Ривкінд, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Інформатика",
-    "subjectSlug": "informatyka",
-    "gradeNumbers": [
-      5
-    ],
-    "authorNames": [
-      "Ривкінд"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Інформатика» для 5 класу (Ривкінд, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Інформатика 5 клас Ривкінд 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 31790742,
+    "description": "Офіційний шкільний підручник «Французька мова» для 5 класу (Чумак, 2022). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Скачати підручник Французька мова 5 клас Чумак 2022 в pdf форматі.pdf",
+    "fileSizeBytes": 32279067,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -8189,28 +1083,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "description": "Офіційний шкільний підручник «Інформатика» для 5 класу (Ривкінд, 2022). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Скачати підручник Інформатика 5 клас Ривкінд 2022 в pdf форматі.pdf",
     "fileSizeBytes": 20209979,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-5-330",
-    "slug": "matematyka-5-klas-ister-2018",
-    "urlSlug": "ister-2018-2",
-    "title": "Математика 5 клас (Істер, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      5
-    ],
-    "authorNames": [
-      "Істер"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 5 класу (Істер, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 5 клас Істер 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 8166549,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -8255,28 +1127,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "description": "Офіційний шкільний підручник «Мистецтво» для 5 класу (Масол, 2022). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Скачати підручник Мистецтво 5 клас Масол 2022 в pdf форматі.pdf",
     "fileSizeBytes": 18096659,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-5-333",
-    "slug": "nimetska-mova-5-klas-sotnykova-2018-1-y-rik",
-    "urlSlug": "sotnykova-2018-1-y-rik",
-    "title": "Німецька мова 5 клас (Сотникова, 2018, 1-й рік навчання)",
-    "type": "TEXTBOOK",
-    "subjectName": "Німецька мова",
-    "subjectSlug": "nimetska-mova",
-    "gradeNumbers": [
-      5
-    ],
-    "authorNames": [
-      "Сотникова"
-    ],
-    "year": 2018,
-    "part": "1-й рік навчання",
-    "description": "Офіційний шкільний підручник «Німецька мова» для 5 класу (Сотникова, 2018, 1-й рік навчання). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Німецька мова 5 клас Сотникова 2018 1-й рік в pdf форматі.pdf",
-    "fileSizeBytes": 6234468,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -8391,28 +1241,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-5-339",
-    "slug": "ukrainska-literatura-5-klas-avramenko-2018",
-    "urlSlug": "avramenko-2018-2",
-    "title": "Українська література 5 клас (Авраменко, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська література",
-    "subjectSlug": "ukrainska-literatura",
-    "gradeNumbers": [
-      5
-    ],
-    "authorNames": [
-      "Авраменко"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Українська література» для 5 класу (Авраменко, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська література 5 клас Авраменко 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 8137355,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
     "id": "book-5-340",
     "slug": "ukrainska-literatura-5-klas-avramenko-2022",
     "urlSlug": "avramenko-2022",
@@ -8431,28 +1259,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "description": "Офіційний шкільний підручник «Українська література» для 5 класу (Авраменко, 2022). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Скачати підручник Українська література 5 клас Авраменко 2022 в pdf форматі.pdf",
     "fileSizeBytes": 50986332,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-5-341",
-    "slug": "ukrainska-mova-5-klas-zabolotnyi-2018",
-    "urlSlug": "zabolotnyi-2018-2",
-    "title": "Українська мова 5 клас (Заболотний, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      5
-    ],
-    "authorNames": [
-      "Заболотний"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Українська мова» для 5 класу (Заболотний, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська мова 5 клас Заболотний 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 6795017,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -8479,46 +1285,68 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-5-343",
-    "slug": "frantsuzka-mova-5-klas-chumak-2018",
-    "urlSlug": "chumak-2018",
-    "title": "Французька мова 5 клас (Чумак, 2018)",
+    "id": "book-5-321",
+    "slug": "vstup-do-istorii-ukrainy-5-klas-shchupak-2022",
+    "urlSlug": "shchupak-2022",
+    "title": "Вступ до історії України 5 клас (Щупак, 2022)",
     "type": "TEXTBOOK",
-    "subjectName": "Французька мова",
-    "subjectSlug": "frantsuzka-mova",
+    "subjectName": "Вступ до історії України",
+    "subjectSlug": "vstup-do-istorii-ukrainy",
     "gradeNumbers": [
       5
     ],
     "authorNames": [
-      "Чумак"
+      "Щупак"
     ],
-    "year": 2018,
+    "year": 2022,
     "part": null,
-    "description": "Офіційний шкільний підручник «Французька мова» для 5 класу (Чумак, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Французька мова 5 клас Чумак 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 5926410,
+    "description": "Офіційний шкільний підручник «Вступ до історії України» для 5 класу (Щупак, 2022). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Скачати підручник Вступ до історії України 5 клас Щупак 2022 в pdf форматі.pdf",
+    "fileSizeBytes": 73417951,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-5-344",
-    "slug": "frantsuzka-mova-5-klas-chumak-2022",
-    "urlSlug": "chumak-2022",
-    "title": "Французька мова 5 клас (Чумак, 2022)",
+    "id": "book-5-326",
+    "slug": "zarubizhna-literatura-5-klas-nikolenko-2022",
+    "urlSlug": "nikolenko-2022",
+    "title": "Зарубіжна література 5 клас (Ніколенко, 2022)",
     "type": "TEXTBOOK",
-    "subjectName": "Французька мова",
-    "subjectSlug": "frantsuzka-mova",
+    "subjectName": "Зарубіжна література",
+    "subjectSlug": "zarubizhna-literatura",
     "gradeNumbers": [
       5
     ],
     "authorNames": [
-      "Чумак"
+      "Ніколенко"
     ],
     "year": 2022,
     "part": null,
-    "description": "Офіційний шкільний підручник «Французька мова» для 5 класу (Чумак, 2022). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Французька мова 5 клас Чумак 2022 в pdf форматі.pdf",
-    "fileSizeBytes": 32279067,
+    "description": "Офіційний шкільний підручник «Зарубіжна література» для 5 класу (Ніколенко, 2022). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Скачати підручник Зарубіжна література 5 клас Ніколенко 2022 в pdf форматі.pdf",
+    "fileSizeBytes": 6949196,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-5-327",
+    "slug": "zdorovia-bezpeka-ta-dobrobut-5-klas-vorontsova-2022",
+    "urlSlug": "vorontsova-2022",
+    "title": "Здоров'я, безпека та добробут 5 клас (Воронцова, 2022)",
+    "type": "TEXTBOOK",
+    "subjectName": "Здоров'я, безпека та добробут",
+    "subjectSlug": "zdorovia-bezpeka-ta-dobrobut",
+    "gradeNumbers": [
+      5
+    ],
+    "authorNames": [
+      "Воронцова"
+    ],
+    "year": 2022,
+    "part": null,
+    "description": "Офіційний шкільний підручник «Здоров'я, безпека та добробут» для 5 класу (Воронцова, 2022). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Скачати підручник Здоров'я, безпека та добробут 5 клас Воронцова 2022 в pdf форматі.pdf",
+    "fileSizeBytes": 89201625,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -8589,94 +1417,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-6-348",
-    "slug": "zarubizhna-literatura-6-klas-nikolenko-2020",
-    "urlSlug": "nikolenko-2020",
-    "title": "Зарубіжна література 6 клас (Ніколенко, 2020)",
-    "type": "TEXTBOOK",
-    "subjectName": "Зарубіжна література",
-    "subjectSlug": "zarubizhna-literatura",
-    "gradeNumbers": [
-      6
-    ],
-    "authorNames": [
-      "Ніколенко"
-    ],
-    "year": 2020,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Зарубіжна література» для 6 класу (Ніколенко, 2020). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Зарубіжна література 6 клас Ніколенко 2020 в pdf форматі.pdf",
-    "fileSizeBytes": 17062738,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-6-349",
-    "slug": "zarubizhna-literatura-6-klas-nikolenko-2023",
-    "urlSlug": "nikolenko-2023",
-    "title": "Зарубіжна література 6 клас (Ніколенко, 2023)",
-    "type": "TEXTBOOK",
-    "subjectName": "Зарубіжна література",
-    "subjectSlug": "zarubizhna-literatura",
-    "gradeNumbers": [
-      6
-    ],
-    "authorNames": [
-      "Ніколенко"
-    ],
-    "year": 2023,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Зарубіжна література» для 6 класу (Ніколенко, 2023). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Зарубіжна література 6 клас Ніколенко 2023 в pdf форматі.pdf",
-    "fileSizeBytes": 9012560,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-6-350",
-    "slug": "zdorovia-bezpeka-ta-dobrobut-6-klas-vorontsova-2023",
-    "urlSlug": "vorontsova-2023",
-    "title": "Здоров'я, безпека та добробут 6 клас (Воронцова, 2023)",
-    "type": "TEXTBOOK",
-    "subjectName": "Здоров'я, безпека та добробут",
-    "subjectSlug": "zdorovia-bezpeka-ta-dobrobut",
-    "gradeNumbers": [
-      6
-    ],
-    "authorNames": [
-      "Воронцова"
-    ],
-    "year": 2023,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Здоров'я, безпека та добробут» для 6 класу (Воронцова, 2023). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Здоров'я, безпека та добробут 6 клас Воронцова 2023 в pdf форматі.pdf",
-    "fileSizeBytes": 66359905,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-6-351",
-    "slug": "informatyka-6-klas-ryvkind-2019",
-    "urlSlug": "ryvkind-2019",
-    "title": "Інформатика 6 клас (Ривкінд, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Інформатика",
-    "subjectSlug": "informatyka",
-    "gradeNumbers": [
-      6
-    ],
-    "authorNames": [
-      "Ривкінд"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Інформатика» для 6 класу (Ривкінд, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Інформатика 6 клас Ривкінд 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 19111251,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
     "id": "book-6-352",
     "slug": "informatyka-6-klas-ryvkind-2023",
     "urlSlug": "ryvkind-2023",
@@ -8717,50 +1457,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "description": "Офіційний шкільний підручник «Історія України. Всесвітня історія» для 6 класу (Щупак, 2023). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Завантажити підручник Історія України. Всесвітня історія 6 клас Щупак 2023 в pdf форматі.pdf",
     "fileSizeBytes": 100034851,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-6-354",
-    "slug": "matematyka-6-klas-ister-2023-chastyna-1",
-    "urlSlug": "ister-2023-chastyna-1",
-    "title": "Математика 6 клас (Істер, 2023, Частина 1)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      6
-    ],
-    "authorNames": [
-      "Істер"
-    ],
-    "year": 2023,
-    "part": "Частина 1",
-    "description": "Офіційний шкільний підручник «Математика» для 6 класу (Істер, 2023, Частина 1). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 6 клас Істер 2023 в pdf форматі частина 1.pdf",
-    "fileSizeBytes": 93806765,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-6-355",
-    "slug": "matematyka-6-klas-ister-2023-chastyna-2",
-    "urlSlug": "ister-2023-chastyna-2",
-    "title": "Математика 6 клас (Істер, 2023, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      6
-    ],
-    "authorNames": [
-      "Істер"
-    ],
-    "year": 2023,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Математика» для 6 класу (Істер, 2023, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 6 клас Істер 2023 в pdf форматі частина 2.pdf",
-    "fileSizeBytes": 86934293,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -8875,28 +1571,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-6-361",
-    "slug": "ukrainska-mova-6-klas-zabolotnyi-2020",
-    "urlSlug": "zabolotnyi-2020",
-    "title": "Українська мова 6 клас (Заболотний, 2020)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      6
-    ],
-    "authorNames": [
-      "Заболотний"
-    ],
-    "year": 2020,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Українська мова» для 6 класу (Заболотний, 2020). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська мова 6 клас Заболотний 2020 в pdf форматі.pdf",
-    "fileSizeBytes": 7568396,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
     "id": "book-6-362",
     "slug": "ukrainska-mova-6-klas-zabolotnyi-2023",
     "urlSlug": "zabolotnyi-2023",
@@ -8919,24 +1593,46 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-7-363",
-    "slug": "alhebra-7-klas-ister-2015",
-    "urlSlug": "ister-2015",
-    "title": "Алгебра 7 клас (Істер, 2015)",
+    "id": "book-6-349",
+    "slug": "zarubizhna-literatura-6-klas-nikolenko-2023",
+    "urlSlug": "nikolenko-2023",
+    "title": "Зарубіжна література 6 клас (Ніколенко, 2023)",
     "type": "TEXTBOOK",
-    "subjectName": "Алгебра",
-    "subjectSlug": "alhebra",
+    "subjectName": "Зарубіжна література",
+    "subjectSlug": "zarubizhna-literatura",
     "gradeNumbers": [
-      7
+      6
     ],
     "authorNames": [
-      "Істер"
+      "Ніколенко"
     ],
-    "year": 2015,
+    "year": 2023,
     "part": null,
-    "description": "Офіційний шкільний підручник «Алгебра» для 7 класу (Істер, 2015). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Алгебра 7 клас Істер 2015 в pdf форматі.pdf",
-    "fileSizeBytes": 10393611,
+    "description": "Офіційний шкільний підручник «Зарубіжна література» для 6 класу (Ніколенко, 2023). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Зарубіжна література 6 клас Ніколенко 2023 в pdf форматі.pdf",
+    "fileSizeBytes": 9012560,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-6-350",
+    "slug": "zdorovia-bezpeka-ta-dobrobut-6-klas-vorontsova-2023",
+    "urlSlug": "vorontsova-2023",
+    "title": "Здоров'я, безпека та добробут 6 клас (Воронцова, 2023)",
+    "type": "TEXTBOOK",
+    "subjectName": "Здоров'я, безпека та добробут",
+    "subjectSlug": "zdorovia-bezpeka-ta-dobrobut",
+    "gradeNumbers": [
+      6
+    ],
+    "authorNames": [
+      "Воронцова"
+    ],
+    "year": 2023,
+    "part": null,
+    "description": "Офіційний шкільний підручник «Здоров'я, безпека та добробут» для 6 класу (Воронцова, 2023). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Здоров'я, безпека та добробут 6 клас Воронцова 2023 в pdf форматі.pdf",
+    "fileSizeBytes": 66359905,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -9029,90 +1725,24 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-7-368",
-    "slug": "vsesvitnia-istoriia-7-klas-shchupak-2015",
-    "urlSlug": "shchupak-2015",
-    "title": "Всесвітня історія 7 клас (Щупак, 2015)",
+    "id": "book-7-390",
+    "slug": "fizyka-7-klas-bariakhtar-2024",
+    "urlSlug": "bariakhtar-2024",
+    "title": "Фізика 7 клас (Бар’яхтар, 2024)",
     "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
+    "subjectName": "Фізика",
+    "subjectSlug": "fizyka",
     "gradeNumbers": [
       7
     ],
     "authorNames": [
-      "Щупак"
-    ],
-    "year": 2015,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 7 класу (Щупак, 2015). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Всесвітня історія 7 клас Щупак 2015 в pdf форматі.pdf",
-    "fileSizeBytes": 29136390,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-7-369",
-    "slug": "vsesvitnia-istoriia-7-klas-shchupak-2020",
-    "urlSlug": "shchupak-2020",
-    "title": "Всесвітня історія 7 клас (Щупак, 2020)",
-    "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
-    "gradeNumbers": [
-      7
-    ],
-    "authorNames": [
-      "Щупак"
-    ],
-    "year": 2020,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 7 класу (Щупак, 2020). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Всесвітня історія 7 клас Щупак 2020 в pdf форматі.pdf",
-    "fileSizeBytes": 30263200,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-7-370",
-    "slug": "vsesvitnia-istoriia-7-klas-shchupak-2024",
-    "urlSlug": "shchupak-2024",
-    "title": "Всесвітня історія 7 клас (Щупак, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
-    "gradeNumbers": [
-      7
-    ],
-    "authorNames": [
-      "Щупак"
+      "Бар’яхтар"
     ],
     "year": 2024,
     "part": null,
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 7 класу (Щупак, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Всесвітня історія 7 клас Щупак 2024.pdf",
-    "fileSizeBytes": 87878658,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-7-371",
-    "slug": "heohrafiia-7-klas-hilberh-2015",
-    "urlSlug": "hilberh-2015",
-    "title": "Географія 7 клас (Гільберг, 2015)",
-    "type": "TEXTBOOK",
-    "subjectName": "Географія",
-    "subjectSlug": "heohrafiia",
-    "gradeNumbers": [
-      7
-    ],
-    "authorNames": [
-      "Гільберг"
-    ],
-    "year": 2015,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Географія» для 7 класу (Гільберг, 2015). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Географія 7 клас Гільберг 2015 в pdf форматі.pdf",
-    "fileSizeBytes": 19337462,
+    "description": "Офіційний шкільний підручник «Фізика» для 7 класу (Бар’яхтар, 2024). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Фізика 7 клас Бар’яхтар 2024.pdf",
+    "fileSizeBytes": 38290113,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -9183,94 +1813,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-7-375",
-    "slug": "zarubizhna-literatura-7-klas-nikolenko-2015",
-    "urlSlug": "nikolenko-2015",
-    "title": "Зарубіжна література 7 клас (Ніколенко, 2015)",
-    "type": "TEXTBOOK",
-    "subjectName": "Зарубіжна література",
-    "subjectSlug": "zarubizhna-literatura",
-    "gradeNumbers": [
-      7
-    ],
-    "authorNames": [
-      "Ніколенко"
-    ],
-    "year": 2015,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Зарубіжна література» для 7 класу (Ніколенко, 2015). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Зарубіжна література 7 клас Ніколенко 2015 в pdf форматі.pdf",
-    "fileSizeBytes": 17682026,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-7-376",
-    "slug": "zarubizhna-literatura-7-klas-nikolenko-2024",
-    "urlSlug": "nikolenko-2024",
-    "title": "Зарубіжна література 7 клас (Ніколенко, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Зарубіжна література",
-    "subjectSlug": "zarubizhna-literatura",
-    "gradeNumbers": [
-      7
-    ],
-    "authorNames": [
-      "Ніколенко"
-    ],
-    "year": 2024,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Зарубіжна література» для 7 класу (Ніколенко, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Зарубіжна література 7 клас Ніколенко 2024.pdf",
-    "fileSizeBytes": 14366780,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-7-377",
-    "slug": "zdorovia-bezpeka-ta-dobrobut-7-klas-vorontsova-2024",
-    "urlSlug": "vorontsova-2024",
-    "title": "Здоров'я, безпека та добробут 7 клас (Воронцова, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Здоров'я, безпека та добробут",
-    "subjectSlug": "zdorovia-bezpeka-ta-dobrobut",
-    "gradeNumbers": [
-      7
-    ],
-    "authorNames": [
-      "Воронцова"
-    ],
-    "year": 2024,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Здоров'я, безпека та добробут» для 7 класу (Воронцова, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Здоров'я, безпека та добробут 7 клас Воронцова 2024.pdf",
-    "fileSizeBytes": 59691470,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-7-378",
-    "slug": "informatyka-7-klas-ryvkind-2020",
-    "urlSlug": "ryvkind-2020",
-    "title": "Інформатика 7 клас (Ривкінд, 2020)",
-    "type": "TEXTBOOK",
-    "subjectName": "Інформатика",
-    "subjectSlug": "informatyka",
-    "gradeNumbers": [
-      7
-    ],
-    "authorNames": [
-      "Ривкінд"
-    ],
-    "year": 2020,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Інформатика» для 7 класу (Ривкінд, 2020). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Інформатика 7 клас Ривкінд 2020 в pdf форматі.pdf",
-    "fileSizeBytes": 23664449,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
     "id": "book-7-379",
     "slug": "informatyka-7-klas-ryvkind-2024",
     "urlSlug": "ryvkind-2024",
@@ -9289,6 +1831,28 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "description": "Офіційний шкільний підручник «Інформатика» для 7 класу (Ривкінд, 2024). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Завантажити підручник Інформатика 7 клас Ривкінд 2024 в pdf форматі.pdf",
     "fileSizeBytes": 15980057,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-7-381",
+    "slug": "istoriia-ukrainy-7-klas-shchupak-2024",
+    "urlSlug": "shchupak-2024",
+    "title": "Історія України 7 клас (Щупак, 2024)",
+    "type": "TEXTBOOK",
+    "subjectName": "Історія України",
+    "subjectSlug": "istoriia-ukrainy",
+    "gradeNumbers": [
+      7
+    ],
+    "authorNames": [
+      "Щупак"
+    ],
+    "year": 2024,
+    "part": null,
+    "description": "Офіційний шкільний підручник «Історія України» для 7 класу (Щупак, 2024). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Історія України Щупак 7 клас 2024.pdf",
+    "fileSizeBytes": 55863123,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -9315,24 +1879,24 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-7-381",
-    "slug": "istoriia-ukrainy-7-klas-shchupak-2024",
-    "urlSlug": "shchupak-2024",
-    "title": "Історія України 7 клас (Щупак, 2024)",
+    "id": "book-7-392",
+    "slug": "khimiia-7-klas-hryhorovych-2024",
+    "urlSlug": "hryhorovych-2024",
+    "title": "Хімія 7 клас (Григорович, 2024)",
     "type": "TEXTBOOK",
-    "subjectName": "Історія України",
-    "subjectSlug": "istoriia-ukrainy",
+    "subjectName": "Хімія",
+    "subjectSlug": "khimiia",
     "gradeNumbers": [
       7
     ],
     "authorNames": [
-      "Щупак"
+      "Григорович"
     ],
     "year": 2024,
     "part": null,
-    "description": "Офіційний шкільний підручник «Історія України» для 7 класу (Щупак, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Історія України Щупак 7 клас 2024.pdf",
-    "fileSizeBytes": 55863123,
+    "description": "Офіційний шкільний підручник «Хімія» для 7 класу (Григорович, 2024). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Хімія 7 клас Григорович 2024.pdf",
+    "fileSizeBytes": 41347827,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -9381,28 +1945,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-7-384",
-    "slug": "ukrainska-literatura-7-klas-avramenko-2020",
-    "urlSlug": "avramenko-2020",
-    "title": "Українська література 7 клас (Авраменко, 2020)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська література",
-    "subjectSlug": "ukrainska-literatura",
-    "gradeNumbers": [
-      7
-    ],
-    "authorNames": [
-      "Авраменко"
-    ],
-    "year": 2020,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Українська література» для 7 класу (Авраменко, 2020). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська література 7 клас Авраменко 2020 в pdf форматі.pdf",
-    "fileSizeBytes": 6385929,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
     "id": "book-7-385",
     "slug": "ukrainska-literatura-7-klas-avramenko-2024",
     "urlSlug": "avramenko-2024",
@@ -9421,28 +1963,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "description": "Офіційний шкільний підручник «Українська література» для 7 класу (Авраменко, 2024). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Завантажити підручник Українська література 7 клас Авраменко 2024.pdf",
     "fileSizeBytes": 11363485,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-7-386",
-    "slug": "ukrainska-mova-7-klas-zabolotnyi-2015",
-    "urlSlug": "zabolotnyi-2015",
-    "title": "Українська мова 7 клас (Заболотний, 2015)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      7
-    ],
-    "authorNames": [
-      "Заболотний"
-    ],
-    "year": 2015,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Українська мова» для 7 класу (Заболотний, 2015). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 7 клас Заболотний 2015 в pdf форматі.pdf",
-    "fileSizeBytes": 15332985,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -9469,134 +1989,68 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-7-388",
-    "slug": "fizyka-7-klas-bariakhtar-2015",
-    "urlSlug": "bariakhtar-2015",
-    "title": "Фізика 7 клас (Бар’яхтар, 2015)",
+    "id": "book-7-370",
+    "slug": "vsesvitnia-istoriia-7-klas-shchupak-2024",
+    "urlSlug": "shchupak-2024",
+    "title": "Всесвітня історія 7 клас (Щупак, 2024)",
     "type": "TEXTBOOK",
-    "subjectName": "Фізика",
-    "subjectSlug": "fizyka",
+    "subjectName": "Всесвітня історія",
+    "subjectSlug": "vsesvitnia-istoriia",
     "gradeNumbers": [
       7
     ],
     "authorNames": [
-      "Бар’яхтар"
-    ],
-    "year": 2015,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Фізика» для 7 класу (Бар’яхтар, 2015). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Фізика 7 клас Бар’яхтар 2015 в pdf форматі.pdf",
-    "fileSizeBytes": 22579139,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-7-389",
-    "slug": "fizyka-7-klas-bariakhtar-2020",
-    "urlSlug": "bariakhtar-2020",
-    "title": "Фізика 7 клас (Бар’яхтар, 2020)",
-    "type": "TEXTBOOK",
-    "subjectName": "Фізика",
-    "subjectSlug": "fizyka",
-    "gradeNumbers": [
-      7
-    ],
-    "authorNames": [
-      "Бар’яхтар"
-    ],
-    "year": 2020,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Фізика» для 7 класу (Бар’яхтар, 2020). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Фізика 7 клас Бар’яхтар 2020 в pdf форматі.pdf",
-    "fileSizeBytes": 14901969,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-7-390",
-    "slug": "fizyka-7-klas-bariakhtar-2024",
-    "urlSlug": "bariakhtar-2024",
-    "title": "Фізика 7 клас (Бар’яхтар, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Фізика",
-    "subjectSlug": "fizyka",
-    "gradeNumbers": [
-      7
-    ],
-    "authorNames": [
-      "Бар’яхтар"
+      "Щупак"
     ],
     "year": 2024,
     "part": null,
-    "description": "Офіційний шкільний підручник «Фізика» для 7 класу (Бар’яхтар, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Фізика 7 клас Бар’яхтар 2024.pdf",
-    "fileSizeBytes": 38290113,
+    "description": "Офіційний шкільний підручник «Всесвітня історія» для 7 класу (Щупак, 2024). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Всесвітня історія 7 клас Щупак 2024.pdf",
+    "fileSizeBytes": 87878658,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-7-391",
-    "slug": "khimiia-7-klas-hryhorovych-2015",
-    "urlSlug": "hryhorovych-2015",
-    "title": "Хімія 7 клас (Григорович, 2015)",
+    "id": "book-7-376",
+    "slug": "zarubizhna-literatura-7-klas-nikolenko-2024",
+    "urlSlug": "nikolenko-2024",
+    "title": "Зарубіжна література 7 клас (Ніколенко, 2024)",
     "type": "TEXTBOOK",
-    "subjectName": "Хімія",
-    "subjectSlug": "khimiia",
+    "subjectName": "Зарубіжна література",
+    "subjectSlug": "zarubizhna-literatura",
     "gradeNumbers": [
       7
     ],
     "authorNames": [
-      "Григорович"
-    ],
-    "year": 2015,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Хімія» для 7 класу (Григорович, 2015). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Хімія 7 клас Григорович 2015 в pdf форматі.pdf",
-    "fileSizeBytes": 13129426,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-7-392",
-    "slug": "khimiia-7-klas-hryhorovych-2024",
-    "urlSlug": "hryhorovych-2024",
-    "title": "Хімія 7 клас (Григорович, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Хімія",
-    "subjectSlug": "khimiia",
-    "gradeNumbers": [
-      7
-    ],
-    "authorNames": [
-      "Григорович"
+      "Ніколенко"
     ],
     "year": 2024,
     "part": null,
-    "description": "Офіційний шкільний підручник «Хімія» для 7 класу (Григорович, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Хімія 7 клас Григорович 2024.pdf",
-    "fileSizeBytes": 41347827,
+    "description": "Офіційний шкільний підручник «Зарубіжна література» для 7 класу (Ніколенко, 2024). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Зарубіжна література 7 клас Ніколенко 2024.pdf",
+    "fileSizeBytes": 14366780,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-8-393",
-    "slug": "alhebra-8-klas-bevz-2021",
-    "urlSlug": "bevz-2021",
-    "title": "Алгебра 8 клас (Бевз, 2021)",
+    "id": "book-7-377",
+    "slug": "zdorovia-bezpeka-ta-dobrobut-7-klas-vorontsova-2024",
+    "urlSlug": "vorontsova-2024",
+    "title": "Здоров'я, безпека та добробут 7 клас (Воронцова, 2024)",
     "type": "TEXTBOOK",
-    "subjectName": "Алгебра",
-    "subjectSlug": "alhebra",
+    "subjectName": "Здоров'я, безпека та добробут",
+    "subjectSlug": "zdorovia-bezpeka-ta-dobrobut",
     "gradeNumbers": [
-      8
+      7
     ],
     "authorNames": [
-      "Бевз"
+      "Воронцова"
     ],
-    "year": 2021,
+    "year": 2024,
     "part": null,
-    "description": "Офіційний шкільний підручник «Алгебра» для 8 класу (Бевз, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Алгебра 8 клас Бевз 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 15337122,
+    "description": "Офіційний шкільний підручник «Здоров'я, безпека та добробут» для 7 класу (Воронцова, 2024). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Здоров'я, безпека та добробут 7 клас Воронцова 2024.pdf",
+    "fileSizeBytes": 59691470,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -9623,28 +2077,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-395",
-    "slug": "alhebra-8-klas-ister-2021",
-    "urlSlug": "ister-2021",
-    "title": "Алгебра 8 клас (Істер, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Алгебра",
-    "subjectSlug": "alhebra",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Істер"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Алгебра» для 8 класу (Істер, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Алгебра 8 клас Істер 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 27853896,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
     "id": "book-8-396",
     "slug": "alhebra-8-klas-ister-2025",
     "urlSlug": "ister-2025",
@@ -9663,28 +2095,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "description": "Офіційний шкільний підручник «Алгебра» для 8 класу (Істер, 2025). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Переглянути підручник Алгебра 8 клас Істер 2025.pdf",
     "fileSizeBytes": 26341343,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-397",
-    "slug": "alhebra-8-klas-merzliak-2021",
-    "urlSlug": "merzliak-2021",
-    "title": "Алгебра 8 клас (Мерзляк, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Алгебра",
-    "subjectSlug": "alhebra",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Мерзляк"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Алгебра» для 8 класу (Мерзляк, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Алгебра 8 клас Мерзляк 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 6713881,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -9711,50 +2121,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-399",
-    "slug": "alhebra-8-klas-tarasenkova-2016",
-    "urlSlug": "tarasenkova-2016",
-    "title": "Алгебра 8 клас (Тарасенкова, 2016)",
-    "type": "TEXTBOOK",
-    "subjectName": "Алгебра",
-    "subjectSlug": "alhebra",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Тарасенкова"
-    ],
-    "year": 2016,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Алгебра» для 8 класу (Тарасенкова, 2016). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Алгебра 8 клас Тарасенкова 2016 в pdf форматі.pdf",
-    "fileSizeBytes": 10039338,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-400",
-    "slug": "alhebra-8-klas-tarasenkova-2021",
-    "urlSlug": "tarasenkova-2021",
-    "title": "Алгебра 8 клас (Тарасенкова, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Алгебра",
-    "subjectSlug": "alhebra",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Тарасенкова"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Алгебра» для 8 класу (Тарасенкова, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Алгебра 8 клас Тарасенкова 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 10918462,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
     "id": "book-8-401",
     "slug": "alhebra-8-klas-tarasenkova-2025",
     "urlSlug": "tarasenkova-2025",
@@ -9773,50 +2139,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "description": "Офіційний шкільний підручник «Алгебра» для 8 класу (Тарасенкова, 2025). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Завантажити підручник Алгебра 8 клас Тарасенкова 2025.pdf",
     "fileSizeBytes": 31515984,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-402",
-    "slug": "anhliiska-mova-8-klas-karpiuk-2016",
-    "urlSlug": "karpiuk-2016",
-    "title": "Англійська мова 8 клас (Карпюк, 2016)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Карпюк"
-    ],
-    "year": 2016,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 8 класу (Карпюк, 2016). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова Карпюк 8 клас 2016 в pdf форматі.pdf",
-    "fileSizeBytes": 17477047,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-403",
-    "slug": "anhliiska-mova-8-klas-karpiuk-2021",
-    "urlSlug": "karpiuk-2021",
-    "title": "Англійська мова 8 клас (Карпюк, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Карпюк"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 8 класу (Карпюк, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Англійська мова 8 клас Карпюк 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 13128293,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -9931,50 +2253,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-409",
-    "slug": "biolohiia-8-klas-zadorozhnyi-2016",
-    "urlSlug": "zadorozhnyi-2016",
-    "title": "Біологія 8 клас (Задорожний, 2016)",
-    "type": "TEXTBOOK",
-    "subjectName": "Біологія",
-    "subjectSlug": "biolohiia",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Задорожний"
-    ],
-    "year": 2016,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Біологія» для 8 класу (Задорожний, 2016). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Біологія 8 клас Задорожний 2016 в pdf форматі.pdf",
-    "fileSizeBytes": 14775177,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-410",
-    "slug": "biolohiia-8-klas-zadorozhnyi-2021",
-    "urlSlug": "zadorozhnyi-2021",
-    "title": "Біологія 8 клас (Задорожний, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Біологія",
-    "subjectSlug": "biolohiia",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Задорожний"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Біологія» для 8 класу (Задорожний, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Біологія 8 клас Задорожний 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 17705718,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
     "id": "book-8-411",
     "slug": "biolohiia-8-klas-zadorozhnyi-2025",
     "urlSlug": "zadorozhnyi-2025",
@@ -9993,50 +2271,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "description": "Офіційний шкільний підручник «Біологія» для 8 класу (Задорожний, 2025). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Завантажити підручник Біологія 8 клас Задорожний 2025.pdf",
     "fileSizeBytes": 59711888,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-412",
-    "slug": "biolohiia-8-klas-sobol-2016",
-    "urlSlug": "sobol-2016",
-    "title": "Біологія 8 клас (Соболь, 2016)",
-    "type": "TEXTBOOK",
-    "subjectName": "Біологія",
-    "subjectSlug": "biolohiia",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Соболь"
-    ],
-    "year": 2016,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Біологія» для 8 класу (Соболь, 2016). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Біологія 8 клас Соболь 2016 в pdf форматі.pdf",
-    "fileSizeBytes": 10878541,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-413",
-    "slug": "biolohiia-8-klas-sobol-2021",
-    "urlSlug": "sobol-2021",
-    "title": "Біологія 8 клас (Соболь, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Біологія",
-    "subjectSlug": "biolohiia",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Соболь"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Біологія» для 8 класу (Соболь, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Біологія 8 клас Соболь 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 32902402,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -10085,200 +2319,112 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-416",
-    "slug": "vsesvitnia-istoriia-8-klas-vasylkiv-2021",
-    "urlSlug": "vasylkiv-2021",
-    "title": "Всесвітня історія 8 клас (Васильків, 2021)",
+    "id": "book-8-530",
+    "slug": "fizyka-8-klas-bariakhtar-2025",
+    "urlSlug": "bariakhtar-2025",
+    "title": "Фізика 8 клас (Бар'яхтар, 2025)",
     "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
+    "subjectName": "Фізика",
+    "subjectSlug": "fizyka",
     "gradeNumbers": [
       8
     ],
     "authorNames": [
-      "Васильків"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 8 класу (Васильків, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Всесвітня історія 8 клас Васильків 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 7917252,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-417",
-    "slug": "vsesvitnia-istoriia-8-klas-vasylkiv-2025",
-    "urlSlug": "vasylkiv-2025",
-    "title": "Всесвітня історія 8 клас (Васильків, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Васильків"
+      "Бар'яхтар"
     ],
     "year": 2025,
     "part": null,
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 8 класу (Васильків, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Всесвітня історія 8 клас Васильків 2025.pdf",
-    "fileSizeBytes": 25671559,
+    "description": "Офіційний шкільний підручник «Фізика» для 8 класу (Бар'яхтар, 2025). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Фізика 8 клас Бар'яхтар 2025.pdf",
+    "fileSizeBytes": 38426693,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-8-418",
-    "slug": "vsesvitnia-istoriia-8-klas-hisem-2021",
-    "urlSlug": "hisem-2021",
-    "title": "Всесвітня історія 8 клас (Гісем, 2021)",
+    "id": "book-8-533",
+    "slug": "fizyka-8-klas-zasiekina-2025",
+    "urlSlug": "zasiekina-2025",
+    "title": "Фізика 8 клас (Засєкіна, 2025)",
     "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
+    "subjectName": "Фізика",
+    "subjectSlug": "fizyka",
     "gradeNumbers": [
       8
     ],
     "authorNames": [
-      "Гісем"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 8 класу (Гісем, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Всесвітня історія 8 клас Гісем 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 7022349,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-419",
-    "slug": "vsesvitnia-istoriia-8-klas-hisem-2025",
-    "urlSlug": "hisem-2025",
-    "title": "Всесвітня історія 8 клас (Гісем, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Гісем"
+      "Засєкіна"
     ],
     "year": 2025,
     "part": null,
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 8 класу (Гісем, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Всесвітня історія мова 8 клас Гісем 2025.pdf",
-    "fileSizeBytes": 77344414,
+    "description": "Офіційний шкільний підручник «Фізика» для 8 класу (Засєкіна, 2025). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Фізика 8 клас Засєкіна 2025.pdf",
+    "fileSizeBytes": 58007979,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-8-420",
-    "slug": "vsesvitnia-istoriia-8-klas-ladychenko-2021",
-    "urlSlug": "ladychenko-2021",
-    "title": "Всесвітня історія 8 клас (Ладиченко, 2021)",
+    "id": "book-8-534",
+    "slug": "fizyka-8-klas-maksymovych-2025",
+    "urlSlug": "maksymovych-2025",
+    "title": "Фізика 8 клас (Максимович, 2025)",
     "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
+    "subjectName": "Фізика",
+    "subjectSlug": "fizyka",
     "gradeNumbers": [
       8
     ],
     "authorNames": [
-      "Ладиченко"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 8 класу (Ладиченко, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Всесвітня історія 8 клас Ладиченко 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 11575892,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-421",
-    "slug": "vsesvitnia-istoriia-8-klas-ladychenko-2025",
-    "urlSlug": "ladychenko-2025",
-    "title": "Всесвітня історія 8 клас (Ладиченко, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Ладиченко"
+      "Максимович"
     ],
     "year": 2025,
     "part": null,
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 8 класу (Ладиченко, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Всесвітня історія 8 клас Ладиченко 2025.pdf",
-    "fileSizeBytes": 14405398,
+    "description": "Офіційний шкільний підручник «Фізика» для 8 класу (Максимович, 2025). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Фізика 8 клас Максимович 2025.pdf",
+    "fileSizeBytes": 16391615,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-8-422",
-    "slug": "vsesvitnia-istoriia-8-klas-pometun-2025",
-    "urlSlug": "pometun-2025",
-    "title": "Всесвітня історія 8 клас (Пометун, 2025)",
+    "id": "book-8-535",
+    "slug": "frantsuzka-mova-8-klas-uraieva-2025",
+    "urlSlug": "uraieva-2025-2",
+    "title": "Французька мова 8 клас (Ураєва, 2025)",
     "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
+    "subjectName": "Французька мова",
+    "subjectSlug": "frantsuzka-mova",
     "gradeNumbers": [
       8
     ],
     "authorNames": [
-      "Пометун"
+      "Ураєва"
     ],
     "year": 2025,
     "part": null,
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 8 класу (Пометун, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Всесвітня історія 8 клас Пометун 2025.pdf",
-    "fileSizeBytes": 50426347,
+    "description": "Офіційний шкільний підручник «Французька мова» для 8 класу (Ураєва, 2025). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Французька мова 8 клас Ураєва 2025.pdf",
+    "fileSizeBytes": 12969540,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-8-423",
-    "slug": "vsesvitnia-istoriia-8-klas-shchupak-2021",
-    "urlSlug": "shchupak-2021",
-    "title": "Всесвітня історія 8 клас (Щупак, 2021)",
+    "id": "book-8-537",
+    "slug": "frantsuzka-mova-8-klas-chumak-2025",
+    "urlSlug": "chumak-2025",
+    "title": "Французька мова 8 клас (Чумак, 2025)",
     "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
+    "subjectName": "Французька мова",
+    "subjectSlug": "frantsuzka-mova",
     "gradeNumbers": [
       8
     ],
     "authorNames": [
-      "Щупак"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 8 класу (Щупак, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Всесвітня історія 8 клас Щупак 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 12947369,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-424",
-    "slug": "vsesvitnia-istoriia-8-klas-shchupak-2025",
-    "urlSlug": "shchupak-2025",
-    "title": "Всесвітня історія 8 клас (Щупак, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Щупак"
+      "Чумак"
     ],
     "year": 2025,
     "part": null,
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 8 класу (Щупак, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Всесвітня історія 8 клас Щупак 2025.pdf",
-    "fileSizeBytes": 71866116,
+    "description": "Офіційний шкільний підручник «Французька мова» для 8 класу (Чумак, 2025). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Французька мова 8 клас Чумак 2025.pdf",
+    "fileSizeBytes": 30298830,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -10305,50 +2451,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-426",
-    "slug": "heohrafiia-8-klas-boiko-2016",
-    "urlSlug": "boiko-2016",
-    "title": "Географія 8 клас (Бойко, 2016)",
-    "type": "TEXTBOOK",
-    "subjectName": "Географія",
-    "subjectSlug": "heohrafiia",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Бойко"
-    ],
-    "year": 2016,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Географія» для 8 класу (Бойко, 2016). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Географія 8 клас Бойко 2016 в pdf форматі.pdf",
-    "fileSizeBytes": 26973773,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-427",
-    "slug": "heohrafiia-8-klas-boiko-2021",
-    "urlSlug": "boiko-2021",
-    "title": "Географія 8 клас (Бойко, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Географія",
-    "subjectSlug": "heohrafiia",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Бойко"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Географія» для 8 класу (Бойко, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Географія 8 клас Бойко 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 15960296,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
     "id": "book-8-428",
     "slug": "heohrafiia-8-klas-boiko-2025",
     "urlSlug": "boiko-2025",
@@ -10371,50 +2473,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-429",
-    "slug": "heohrafiia-8-klas-hilberh-2016",
-    "urlSlug": "hilberh-2016",
-    "title": "Географія 8 клас (Гільберг, 2016)",
-    "type": "TEXTBOOK",
-    "subjectName": "Географія",
-    "subjectSlug": "heohrafiia",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Гільберг"
-    ],
-    "year": 2016,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Географія» для 8 класу (Гільберг, 2016). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Географія 8 клас Гільберг 2016 в pdf форматі.pdf",
-    "fileSizeBytes": 12436759,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-430",
-    "slug": "heohrafiia-8-klas-hilberh-2021",
-    "urlSlug": "hilberh-2021",
-    "title": "Географія 8 клас (Гільберг, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Географія",
-    "subjectSlug": "heohrafiia",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Гільберг"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Географія» для 8 класу (Гільберг, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Географія 8 клас Гільберг 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 13651245,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
     "id": "book-8-431",
     "slug": "heohrafiia-8-klas-hilberh-2025",
     "urlSlug": "hilberh-2025",
@@ -10433,50 +2491,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "description": "Офіційний шкільний підручник «Географія» для 8 класу (Гільберг, 2025). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Завантажити підручник Геогафія 8 клас Гільберг 2025.pdf",
     "fileSizeBytes": 31003508,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-432",
-    "slug": "heohrafiia-8-klas-dovhan-2016",
-    "urlSlug": "dovhan-2016",
-    "title": "Географія 8 клас (Довгань, 2016)",
-    "type": "TEXTBOOK",
-    "subjectName": "Географія",
-    "subjectSlug": "heohrafiia",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Довгань"
-    ],
-    "year": 2016,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Географія» для 8 класу (Довгань, 2016). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Географія 8 клас Довгань 2016 в pdf форматі.pdf",
-    "fileSizeBytes": 32186064,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-433",
-    "slug": "heohrafiia-8-klas-dovhan-2021",
-    "urlSlug": "dovhan-2021",
-    "title": "Географія 8 клас (Довгань, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Географія",
-    "subjectSlug": "heohrafiia",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Довгань"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Географія» для 8 класу (Довгань, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Географія 8 клас Довгань 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 47973608,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -10525,50 +2539,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-436",
-    "slug": "heohrafiia-8-klas-kobernik-2016",
-    "urlSlug": "kobernik-2016",
-    "title": "Географія 8 клас (Кобернік, 2016)",
-    "type": "TEXTBOOK",
-    "subjectName": "Географія",
-    "subjectSlug": "heohrafiia",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Кобернік"
-    ],
-    "year": 2016,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Географія» для 8 класу (Кобернік, 2016). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Географія 8 клас Кобернік 2016 в pdf форматі.pdf",
-    "fileSizeBytes": 14214658,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-437",
-    "slug": "heohrafiia-8-klas-kobernik-2021",
-    "urlSlug": "kobernik-2021",
-    "title": "Географія 8 клас (Кобернік, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Географія",
-    "subjectSlug": "heohrafiia",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Кобернік"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Географія» для 8 класу (Кобернік, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Географія 8 клас Кобернік 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 11416476,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
     "id": "book-8-438",
     "slug": "heohrafiia-8-klas-kobernik-2025",
     "urlSlug": "kobernik-2025",
@@ -10587,28 +2557,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "description": "Офіційний шкільний підручник «Географія» для 8 класу (Кобернік, 2025). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Завантажити підручник Географія 8 клас Кобернік 2025.pdf",
     "fileSizeBytes": 92733798,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-439",
-    "slug": "heometriia-8-klas-bevz-2021",
-    "urlSlug": "bevz-2021",
-    "title": "Геометрія 8 клас (Бевз, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Геометрія",
-    "subjectSlug": "heometriia",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Бевз"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Геометрія» для 8 класу (Бевз, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Геометрія 8 клас Бевз 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 12562788,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -10635,28 +2583,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-441",
-    "slug": "heometriia-8-klas-burda-2021",
-    "urlSlug": "burda-2021",
-    "title": "Геометрія 8 клас (Бурда, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Геометрія",
-    "subjectSlug": "heometriia",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Бурда"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Геометрія» для 8 класу (Бурда, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Геометрія 8 клас Бурда 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 24255217,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
     "id": "book-8-442",
     "slug": "heometriia-8-klas-burda-2025",
     "urlSlug": "burda-2025",
@@ -10675,50 +2601,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "description": "Офіційний шкільний підручник «Геометрія» для 8 класу (Бурда, 2025). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Завантажити підручник Геометрія 8 клас Бурда 2025.pdf",
     "fileSizeBytes": 62750930,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-443",
-    "slug": "heometriia-8-klas-ister-2016",
-    "urlSlug": "ister-2016",
-    "title": "Геометрія 8 клас (Істер, 2016)",
-    "type": "TEXTBOOK",
-    "subjectName": "Геометрія",
-    "subjectSlug": "heometriia",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Істер"
-    ],
-    "year": 2016,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Геометрія» для 8 класу (Істер, 2016). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Геометрія 8 клас Істер 2016 в pdf форматі.pdf",
-    "fileSizeBytes": 5467018,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-444",
-    "slug": "heometriia-8-klas-ister-2021",
-    "urlSlug": "ister-2021",
-    "title": "Геометрія 8 клас (Істер, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Геометрія",
-    "subjectSlug": "heometriia",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Істер"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Геометрія» для 8 класу (Істер, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Геометрія 8 клас Істер 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 25217603,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -10745,28 +2627,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-446",
-    "slug": "heometriia-8-klas-merzliak-2021",
-    "urlSlug": "merzliak-2021",
-    "title": "Геометрія 8 клас (Мерзляк, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Геометрія",
-    "subjectSlug": "heometriia",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Мерзляк"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Геометрія» для 8 класу (Мерзляк, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Геометрія 8 клас Мерзляк 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 6539007,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
     "id": "book-8-447",
     "slug": "heometriia-8-klas-merzliak-2025",
     "urlSlug": "merzliak-2025",
@@ -10785,6 +2645,28 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "description": "Офіційний шкільний підручник «Геометрія» для 8 класу (Мерзляк, 2025). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Завантажити підручник Геометрія 8 клас Мерзляк 2025.pdf",
     "fileSizeBytes": 7034291,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-8-444",
+    "slug": "heometriia-8-klas-ister-2021",
+    "urlSlug": "ister-2021",
+    "title": "Геометрія 8 клас (Істер, 2021)",
+    "type": "TEXTBOOK",
+    "subjectName": "Геометрія",
+    "subjectSlug": "heometriia",
+    "gradeNumbers": [
+      8
+    ],
+    "authorNames": [
+      "Істер"
+    ],
+    "year": 2021,
+    "part": null,
+    "description": "Офіційний шкільний підручник «Геометрія» для 8 класу (Істер, 2021). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Геометрія 8 клас Істер 2021 в pdf форматі.pdf",
+    "fileSizeBytes": 25217603,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -10833,336 +2715,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-450",
-    "slug": "zarubizhna-literatura-8-klas-voloshchuk-2016",
-    "urlSlug": "voloshchuk-2016",
-    "title": "Зарубіжна література 8 клас (Волощук, 2016)",
-    "type": "TEXTBOOK",
-    "subjectName": "Зарубіжна література",
-    "subjectSlug": "zarubizhna-literatura",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Волощук"
-    ],
-    "year": 2016,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Зарубіжна література» для 8 класу (Волощук, 2016). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Зарубіжна література 8 клас Волощук 2016 в pdf форматі.pdf",
-    "fileSizeBytes": 11003045,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-451",
-    "slug": "zarubizhna-literatura-8-klas-voloshchuk-2021",
-    "urlSlug": "voloshchuk-2021",
-    "title": "Зарубіжна література 8 клас (Волощук, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Зарубіжна література",
-    "subjectSlug": "zarubizhna-literatura",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Волощук"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Зарубіжна література» для 8 класу (Волощук, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Зарубіжна література 8 клас Волощук 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 37274700,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-452",
-    "slug": "zarubizhna-literatura-8-klas-voloshchuk-2025",
-    "urlSlug": "voloshchuk-2025",
-    "title": "Зарубіжна література 8 клас (Волощук, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Зарубіжна література",
-    "subjectSlug": "zarubizhna-literatura",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Волощук"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Зарубіжна література» для 8 класу (Волощук, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Зарубіжна література 8 клас Волощук 2025.pdf",
-    "fileSizeBytes": 11245560,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-453",
-    "slug": "zarubizhna-literatura-8-klas-kovbasenko-2021",
-    "urlSlug": "kovbasenko-2021",
-    "title": "Зарубіжна література 8 клас (Ковбасенко, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Зарубіжна література",
-    "subjectSlug": "zarubizhna-literatura",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Ковбасенко"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Зарубіжна література» для 8 класу (Ковбасенко, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Зарубіжна література 8 клас Ковбасенко 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 4268876,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-454",
-    "slug": "zarubizhna-literatura-8-klas-kovbasenko-2025",
-    "urlSlug": "kovbasenko-2025",
-    "title": "Зарубіжна література 8 клас (Ковбасенко, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Зарубіжна література",
-    "subjectSlug": "zarubizhna-literatura",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Ковбасенко"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Зарубіжна література» для 8 класу (Ковбасенко, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Зарубіжна література 8 клас Ковбасенко 2025.pdf",
-    "fileSizeBytes": 25141432,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-455",
-    "slug": "zarubizhna-literatura-8-klas-milianovska-2016",
-    "urlSlug": "milianovska-2016",
-    "title": "Зарубіжна література 8 клас (Міляновська, 2016)",
-    "type": "TEXTBOOK",
-    "subjectName": "Зарубіжна література",
-    "subjectSlug": "zarubizhna-literatura",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Міляновська"
-    ],
-    "year": 2016,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Зарубіжна література» для 8 класу (Міляновська, 2016). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Зарубіжна література 8 клас Міляновська 2016 в pdf форматі.pdf",
-    "fileSizeBytes": 18883275,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-456",
-    "slug": "zarubizhna-literatura-8-klas-milianovska-2021",
-    "urlSlug": "milianovska-2021",
-    "title": "Зарубіжна література 8 клас (Міляновська, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Зарубіжна література",
-    "subjectSlug": "zarubizhna-literatura",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Міляновська"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Зарубіжна література» для 8 класу (Міляновська, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Зарубіжна література 8 клас Міляновська 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 7720072,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-457",
-    "slug": "zarubizhna-literatura-8-klas-milianovska-2025",
-    "urlSlug": "milianovska-2025",
-    "title": "Зарубіжна література 8 клас (Міляновська, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Зарубіжна література",
-    "subjectSlug": "zarubizhna-literatura",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Міляновська"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Зарубіжна література» для 8 класу (Міляновська, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Зарубіжна література 8 клас Міляновська 2025.pdf",
-    "fileSizeBytes": 21691223,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-458",
-    "slug": "zarubizhna-literatura-8-klas-nikolenko-2025",
-    "urlSlug": "nikolenko-2025",
-    "title": "Зарубіжна література 8 клас (Ніколенко, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Зарубіжна література",
-    "subjectSlug": "zarubizhna-literatura",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Ніколенко"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Зарубіжна література» для 8 класу (Ніколенко, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Зарубіжна література 8 клас Ніколенко 2025.pdf",
-    "fileSizeBytes": 16606067,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-459",
-    "slug": "zdorovia-bezpeka-ta-dobrobut-8-klas-vasylenko-2025",
-    "urlSlug": "vasylenko-2025",
-    "title": "Здоров'я, безпека та добробут 8 клас (Василенко, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Здоров'я, безпека та добробут",
-    "subjectSlug": "zdorovia-bezpeka-ta-dobrobut",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Василенко"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Здоров'я, безпека та добробут» для 8 класу (Василенко, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Здоров'я, безпека та добробут 8 клас Василенко 2025.pdf",
-    "fileSizeBytes": 38406378,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-460",
-    "slug": "zdorovia-bezpeka-ta-dobrobut-8-klas-vorontsova-2025",
-    "urlSlug": "vorontsova-2025",
-    "title": "Здоров'я, безпека та добробут 8 клас (Воронцова, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Здоров'я, безпека та добробут",
-    "subjectSlug": "zdorovia-bezpeka-ta-dobrobut",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Воронцова"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Здоров'я, безпека та добробут» для 8 класу (Воронцова, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Здоров'я, безпека та добробут 8 клас Воронцова 2025.pdf",
-    "fileSizeBytes": 51733683,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-461",
-    "slug": "zdorovia-bezpeka-ta-dobrobut-8-klas-hushchyna-2025",
-    "urlSlug": "hushchyna-2025",
-    "title": "Здоров'я, безпека та добробут 8 клас (Гущина, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Здоров'я, безпека та добробут",
-    "subjectSlug": "zdorovia-bezpeka-ta-dobrobut",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Гущина"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Здоров'я, безпека та добробут» для 8 класу (Гущина, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Здоров'я, безпека та добробут 8 клас Гущина 2025.pdf",
-    "fileSizeBytes": 18916772,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-462",
-    "slug": "zdorovia-bezpeka-ta-dobrobut-8-klas-zadorozhna-2025",
-    "urlSlug": "zadorozhna-2025",
-    "title": "Здоров'я, безпека та добробут 8 клас (Задорожна, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Здоров'я, безпека та добробут",
-    "subjectSlug": "zdorovia-bezpeka-ta-dobrobut",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Задорожна"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Здоров'я, безпека та добробут» для 8 класу (Задорожна, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Здоров'я, безпека та добробут 8 клас Задорожна 2025.pdf",
-    "fileSizeBytes": 10209515,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-463",
-    "slug": "zdorovia-bezpeka-ta-dobrobut-8-klas-polishchuk-2025",
-    "urlSlug": "polishchuk-2025",
-    "title": "Здоров'я, безпека та добробут 8 клас (Поліщук, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Здоров'я, безпека та добробут",
-    "subjectSlug": "zdorovia-bezpeka-ta-dobrobut",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Поліщук"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Здоров'я, безпека та добробут» для 8 класу (Поліщук, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Здоров'я, безпека та добробут 8 клас Поліщук 2025.pdf",
-    "fileSizeBytes": 42134531,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-464",
-    "slug": "zdorovia-bezpeka-ta-dobrobut-8-klas-shyian-2025",
-    "urlSlug": "shyian-2025",
-    "title": "Здоров'я, безпека та добробут 8 клас (Шиян, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Здоров'я, безпека та добробут",
-    "subjectSlug": "zdorovia-bezpeka-ta-dobrobut",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Шиян"
-    ],
-    "year": 2025,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Здоров'я, безпека та добробут» для 8 класу (Шиян, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Здоров'я, безпека та добробут 8 клас Шиян 2025.pdf",
-    "fileSizeBytes": 56108120,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
     "id": "book-8-465",
     "slug": "informatyka-8-klas-bios-2025",
     "urlSlug": "bios-2025",
@@ -11181,50 +2733,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "description": "Офіційний шкільний підручник «Інформатика» для 8 класу (Біос, 2025). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Завантажити підручник Інформатика 8 клас Біос 2025.pdf",
     "fileSizeBytes": 26201123,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-466",
-    "slug": "informatyka-8-klas-bondarenko-2016",
-    "urlSlug": "bondarenko-2016",
-    "title": "Інформатика 8 клас (Бондаренко, 2016)",
-    "type": "TEXTBOOK",
-    "subjectName": "Інформатика",
-    "subjectSlug": "informatyka",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Бондаренко"
-    ],
-    "year": 2016,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Інформатика» для 8 класу (Бондаренко, 2016). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Інформатика 8 клас Бондаренко 2016 в pdf форматі.pdf",
-    "fileSizeBytes": 7565135,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-467",
-    "slug": "informatyka-8-klas-bondarenko-2021",
-    "urlSlug": "bondarenko-2021",
-    "title": "Інформатика 8 клас (Бондаренко, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Інформатика",
-    "subjectSlug": "informatyka",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Бондаренко"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Інформатика» для 8 класу (Бондаренко, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Інформатика 8 клас Бондаренко 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 6190400,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -11251,28 +2759,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-469",
-    "slug": "informatyka-8-klas-korshunova-2021",
-    "urlSlug": "korshunova-2021",
-    "title": "Інформатика 8 клас (Коршунова, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Інформатика",
-    "subjectSlug": "informatyka",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Коршунова"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Інформатика» для 8 класу (Коршунова, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Інформатика 8 клас Коршунова 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 8406636,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
     "id": "book-8-470",
     "slug": "informatyka-8-klas-korshunova-2025",
     "urlSlug": "korshunova-2025",
@@ -11291,50 +2777,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "description": "Офіційний шкільний підручник «Інформатика» для 8 класу (Коршунова, 2025). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Завантажити підручник Інформатика 8 клас Коршунова 2025.pdf",
     "fileSizeBytes": 42634346,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-471",
-    "slug": "informatyka-8-klas-morze-2016",
-    "urlSlug": "morze-2016",
-    "title": "Інформатика 8 клас (Морзе, 2016)",
-    "type": "TEXTBOOK",
-    "subjectName": "Інформатика",
-    "subjectSlug": "informatyka",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Морзе"
-    ],
-    "year": 2016,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Інформатика» для 8 класу (Морзе, 2016). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Інформатика 8 клас Морзе 2016 в pdf форматі.pdf",
-    "fileSizeBytes": 13154337,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-472",
-    "slug": "informatyka-8-klas-morze-2021",
-    "urlSlug": "morze-2021",
-    "title": "Інформатика 8 клас (Морзе, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Інформатика",
-    "subjectSlug": "informatyka",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Морзе"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Інформатика» для 8 класу (Морзе, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Інформатика 8 клас Морзе 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 6248608,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -11361,50 +2803,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-474",
-    "slug": "informatyka-8-klas-ryvkind-2016",
-    "urlSlug": "ryvkind-2016",
-    "title": "Інформатика 8 клас (Ривкінд, 2016)",
-    "type": "TEXTBOOK",
-    "subjectName": "Інформатика",
-    "subjectSlug": "informatyka",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Ривкінд"
-    ],
-    "year": 2016,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Інформатика» для 8 класу (Ривкінд, 2016). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Інформатика 8 клас Ривкінд 2016 в pdf форматі.pdf",
-    "fileSizeBytes": 30762088,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-475",
-    "slug": "informatyka-8-klas-ryvkind-2021",
-    "urlSlug": "ryvkind-2021",
-    "title": "Інформатика 8 клас (Ривкінд, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Інформатика",
-    "subjectSlug": "informatyka",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Ривкінд"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Інформатика» для 8 класу (Ривкінд, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Інформатика 8 клас Ривкінд 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 28426723,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
     "id": "book-8-476",
     "slug": "informatyka-8-klas-ryvkind-2025",
     "urlSlug": "ryvkind-2025",
@@ -11427,24 +2825,46 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-477",
-    "slug": "istoriia-ukrainy-8-klas-vlasov-2021",
-    "urlSlug": "vlasov-2021",
-    "title": "Історія України 8 клас (Власов, 2021)",
+    "id": "book-8-487",
+    "slug": "istoriia-ukraina-i-svit-8-klas-vasylkiv-2025",
+    "urlSlug": "vasylkiv-2025",
+    "title": "Історія: Україна і світ 8 клас (Васильків, 2025)",
     "type": "TEXTBOOK",
-    "subjectName": "Історія України",
-    "subjectSlug": "istoriia-ukrainy",
+    "subjectName": "Історія: Україна і світ",
+    "subjectSlug": "istoriia-ukraina-i-svit",
     "gradeNumbers": [
       8
     ],
     "authorNames": [
-      "Власов"
+      "Васильків"
     ],
-    "year": 2021,
+    "year": 2025,
     "part": null,
-    "description": "Офіційний шкільний підручник «Історія України» для 8 класу (Власов, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Історія України 8 клас Власов 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 12286632,
+    "description": "Офіційний шкільний підручник «Історія: Україна і світ» для 8 класу (Васильків, 2025). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Історія Україна і світ 8 клас Васильків 2025.pdf",
+    "fileSizeBytes": 39391581,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-8-488",
+    "slug": "istoriia-ukraina-i-svit-8-klas-shchupak-2025",
+    "urlSlug": "shchupak-2025",
+    "title": "Історія: Україна і світ 8 клас (Щупак, 2025)",
+    "type": "TEXTBOOK",
+    "subjectName": "Історія: Україна і світ",
+    "subjectSlug": "istoriia-ukraina-i-svit",
+    "gradeNumbers": [
+      8
+    ],
+    "authorNames": [
+      "Щупак"
+    ],
+    "year": 2025,
+    "part": null,
+    "description": "Офіційний шкільний підручник «Історія: Україна і світ» для 8 класу (Щупак, 2025). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Історія Україна і світ 8 клас Щупак 2025.pdf",
+    "fileSizeBytes": 43474552,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -11493,28 +2913,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-480",
-    "slug": "istoriia-ukrainy-8-klas-hupan-2016",
-    "urlSlug": "hupan-2016",
-    "title": "Історія України 8 клас (Гупан, 2016)",
-    "type": "TEXTBOOK",
-    "subjectName": "Історія України",
-    "subjectSlug": "istoriia-ukrainy",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Гупан"
-    ],
-    "year": 2016,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Історія України» для 8 класу (Гупан, 2016). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Історія України Гупан 8 клас 2016 в pdf форматі.pdf",
-    "fileSizeBytes": 41115332,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
     "id": "book-8-481",
     "slug": "istoriia-ukrainy-8-klas-panarin-2025",
     "urlSlug": "panarin-2025",
@@ -11559,28 +2957,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-483",
-    "slug": "istoriia-ukrainy-8-klas-khlibovska-2021",
-    "urlSlug": "khlibovska-2021",
-    "title": "Історія України 8 клас (Хлібовська, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Історія України",
-    "subjectSlug": "istoriia-ukrainy",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Хлібовська"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Історія України» для 8 класу (Хлібовська, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Історія України Хлібовська 8 клас 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 7768136,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
     "id": "book-8-484",
     "slug": "istoriia-ukrainy-8-klas-khlibovska-2025",
     "urlSlug": "khlibovska-2025",
@@ -11599,28 +2975,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "description": "Офіційний шкільний підручник «Історія України» для 8 класу (Хлібовська, 2025). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Завантажити підручник Історія України 8 клас Хлібовська 2025.pdf",
     "fileSizeBytes": 34094230,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-485",
-    "slug": "istoriia-ukrainy-8-klas-shchupak-2021",
-    "urlSlug": "shchupak-2021",
-    "title": "Історія України 8 клас (Щупак, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Історія України",
-    "subjectSlug": "istoriia-ukrainy",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Щупак"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Історія України» для 8 класу (Щупак, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Історія України Щупак 8 клас 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 12870241,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -11647,46 +3001,90 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-487",
-    "slug": "istoriia-ukraina-i-svit-8-klas-vasylkiv-2025",
-    "urlSlug": "vasylkiv-2025",
-    "title": "Історія: Україна і світ 8 клас (Васильків, 2025)",
+    "id": "book-8-540",
+    "slug": "khimiia-8-klas-hryhorovych-2025",
+    "urlSlug": "hryhorovych-2025",
+    "title": "Хімія 8 клас (Григорович, 2025)",
     "type": "TEXTBOOK",
-    "subjectName": "Історія: Україна і світ",
-    "subjectSlug": "istoriia-ukraina-i-svit",
+    "subjectName": "Хімія",
+    "subjectSlug": "khimiia",
     "gradeNumbers": [
       8
     ],
     "authorNames": [
-      "Васильків"
+      "Григорович"
     ],
     "year": 2025,
     "part": null,
-    "description": "Офіційний шкільний підручник «Історія: Україна і світ» для 8 класу (Васильків, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Історія Україна і світ 8 клас Васильків 2025.pdf",
-    "fileSizeBytes": 39391581,
+    "description": "Офіційний шкільний підручник «Хімія» для 8 класу (Григорович, 2025). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Хімія 8 клас Григорович 2025.pdf",
+    "fileSizeBytes": 36617130,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-8-488",
-    "slug": "istoriia-ukraina-i-svit-8-klas-shchupak-2025",
-    "urlSlug": "shchupak-2025",
-    "title": "Історія: Україна і світ 8 клас (Щупак, 2025)",
+    "id": "book-8-542",
+    "slug": "khimiia-8-klas-lashevska-2025",
+    "urlSlug": "lashevska-2025",
+    "title": "Хімія 8 клас (Лашевська, 2025)",
     "type": "TEXTBOOK",
-    "subjectName": "Історія: Україна і світ",
-    "subjectSlug": "istoriia-ukraina-i-svit",
+    "subjectName": "Хімія",
+    "subjectSlug": "khimiia",
     "gradeNumbers": [
       8
     ],
     "authorNames": [
-      "Щупак"
+      "Лашевська"
     ],
     "year": 2025,
     "part": null,
-    "description": "Офіційний шкільний підручник «Історія: Україна і світ» для 8 класу (Щупак, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Історія Україна і світ 8 клас Щупак 2025.pdf",
-    "fileSizeBytes": 43474552,
+    "description": "Офіційний шкільний підручник «Хімія» для 8 класу (Лашевська, 2025). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Хімія 8 клас Лашевська 2025.pdf",
+    "fileSizeBytes": 76490625,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-8-544",
+    "slug": "khimiia-8-klas-popel-2025",
+    "urlSlug": "popel-2025",
+    "title": "Хімія 8 клас (Попель, 2025)",
+    "type": "TEXTBOOK",
+    "subjectName": "Хімія",
+    "subjectSlug": "khimiia",
+    "gradeNumbers": [
+      8
+    ],
+    "authorNames": [
+      "Попель"
+    ],
+    "year": 2025,
+    "part": null,
+    "description": "Офіційний шкільний підручник «Хімія» для 8 класу (Попель, 2025). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Хімія 8 клас Попель 2025.pdf",
+    "fileSizeBytes": 8025659,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-8-546",
+    "slug": "khimiia-8-klas-yaroshenko-2025",
+    "urlSlug": "yaroshenko-2025",
+    "title": "Хімія 8 клас (Ярошенко, 2025)",
+    "type": "TEXTBOOK",
+    "subjectName": "Хімія",
+    "subjectSlug": "khimiia",
+    "gradeNumbers": [
+      8
+    ],
+    "authorNames": [
+      "Ярошенко"
+    ],
+    "year": 2025,
+    "part": null,
+    "description": "Офіційний шкільний підручник «Хімія» для 8 класу (Ярошенко, 2025). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Хімія 8 клас Ярошенко 2025.pdf",
+    "fileSizeBytes": 54922039,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -11779,28 +3177,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-493",
-    "slug": "mystetstvo-8-klas-haidamaka-2021",
-    "urlSlug": "haidamaka-2021",
-    "title": "Мистецтво 8 клас (Гайдамака, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Гайдамака"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 8 класу (Гайдамака, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Мистецтво 8 клас Гайдамака 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 42028186,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
     "id": "book-8-494",
     "slug": "mystetstvo-8-klas-haidamaka-2025",
     "urlSlug": "haidamaka-2025",
@@ -11867,28 +3243,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-497",
-    "slug": "mystetstvo-8-klas-masol-2021",
-    "urlSlug": "masol-2021-2",
-    "title": "Мистецтво 8 клас (Масол, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Масол"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 8 класу (Масол, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Мистецтво 8 клас Масол 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 24907471,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
     "id": "book-8-498",
     "slug": "mystetstvo-8-klas-masol-2025",
     "urlSlug": "masol-2025-2",
@@ -11911,28 +3265,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-499",
-    "slug": "nimetska-mova-8-klas-basai-2021",
-    "urlSlug": "basai-2021",
-    "title": "Німецька мова 8 клас (Басай, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Німецька мова",
-    "subjectSlug": "nimetska-mova",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Басай"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Німецька мова» для 8 класу (Басай, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Німецька мова 8 клас Басай 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 13058499,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
     "id": "book-8-500",
     "slug": "nimetska-mova-8-klas-basai-2025",
     "urlSlug": "basai-2025",
@@ -11951,50 +3283,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "description": "Офіційний шкільний підручник «Німецька мова» для 8 класу (Басай, 2025). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Завантажити підручник Німецька мова 8 клас Басай 2025.pdf",
     "fileSizeBytes": 31820861,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-501",
-    "slug": "nimetska-mova-8-klas-sotnykova-2021-4-y-rik-navchannia",
-    "urlSlug": "sotnykova-2021-4-y-rik-navchannia",
-    "title": "Німецька мова 8 клас (Сотникова, 2021, 4-й рік навчання)",
-    "type": "TEXTBOOK",
-    "subjectName": "Німецька мова",
-    "subjectSlug": "nimetska-mova",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Сотникова"
-    ],
-    "year": 2021,
-    "part": "4-й рік навчання",
-    "description": "Офіційний шкільний підручник «Німецька мова» для 8 класу (Сотникова, 2021, 4-й рік навчання). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Німецька мова 8 клас Сотникова 2021 4-й рік навчання в pdf форматі.pdf",
-    "fileSizeBytes": 5418384,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-502",
-    "slug": "nimetska-mova-8-klas-sotnykova-2021-8-y-rik",
-    "urlSlug": "sotnykova-2021-8-y-rik",
-    "title": "Німецька мова 8 клас (Сотникова, 2021, 8-й рік навчання)",
-    "type": "TEXTBOOK",
-    "subjectName": "Німецька мова",
-    "subjectSlug": "nimetska-mova",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Сотникова"
-    ],
-    "year": 2021,
-    "part": "8-й рік навчання",
-    "description": "Офіційний шкільний підручник «Німецька мова» для 8 класу (Сотникова, 2021, 8-й рік навчання). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Німецька мова 8 клас Сотникова 2021 8-й рік в pdf форматі.pdf",
-    "fileSizeBytes": 6549677,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -12197,28 +3485,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-512",
-    "slug": "ukrainska-literatura-8-klas-avramenko-2021",
-    "urlSlug": "avramenko-2021",
-    "title": "Українська література 8 клас (Авраменко, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська література",
-    "subjectSlug": "ukrainska-literatura",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Авраменко"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Українська література» для 8 класу (Авраменко, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська література 8 клас Авраменко 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 7045034,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
     "id": "book-8-513",
     "slug": "ukrainska-literatura-8-klas-avramenko-2025",
     "urlSlug": "avramenko-2025",
@@ -12307,28 +3573,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-517",
-    "slug": "ukrainska-literatura-8-klas-pakharenko-2016",
-    "urlSlug": "pakharenko-2016",
-    "title": "Українська література 8 клас (Пахаренко, 2016)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська література",
-    "subjectSlug": "ukrainska-literatura",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Пахаренко"
-    ],
-    "year": 2016,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Українська література» для 8 класу (Пахаренко, 2016). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська література 8 клас Пахаренко 2016 в pdf форматі.pdf",
-    "fileSizeBytes": 12349313,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
     "id": "book-8-518",
     "slug": "ukrainska-literatura-8-klas-yatsenko-2025",
     "urlSlug": "yatsenko-2025",
@@ -12347,28 +3591,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "description": "Офіційний шкільний підручник «Українська література» для 8 класу (Яценко, 2025). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Завантажити підручник Українська література 8 клас Яценко 2025.pdf",
     "fileSizeBytes": 85550298,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-519",
-    "slug": "ukrainska-mova-8-klas-avramenko-2021",
-    "urlSlug": "avramenko-2021",
-    "title": "Українська мова 8 клас (Авраменко, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Авраменко"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Українська мова» для 8 класу (Авраменко, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська мова 8 клас Авраменко 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 14600828,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -12413,28 +3635,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "description": "Офіційний шкільний підручник «Українська мова» для 8 класу (Голуб, 2025). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Завантажити підручник Українська мова 8 клас Голуб 2025.pdf",
     "fileSizeBytes": 74192320,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-522",
-    "slug": "ukrainska-mova-8-klas-zabolotnyi-2021",
-    "urlSlug": "zabolotnyi-2021",
-    "title": "Українська мова 8 клас (Заболотний, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Заболотний"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Українська мова» для 8 класу (Заболотний, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська мова 8 клас Заболотний 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 31409920,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -12549,464 +3749,332 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-8-528",
-    "slug": "fizyka-8-klas-bariakhtar-2016",
-    "urlSlug": "bariakhtar-2016",
-    "title": "Фізика 8 клас (Бар’яхтар, 2016)",
+    "id": "book-8-417",
+    "slug": "vsesvitnia-istoriia-8-klas-vasylkiv-2025",
+    "urlSlug": "vasylkiv-2025",
+    "title": "Всесвітня історія 8 клас (Васильків, 2025)",
     "type": "TEXTBOOK",
-    "subjectName": "Фізика",
-    "subjectSlug": "fizyka",
+    "subjectName": "Всесвітня історія",
+    "subjectSlug": "vsesvitnia-istoriia",
     "gradeNumbers": [
       8
     ],
     "authorNames": [
-      "Бар’яхтар"
-    ],
-    "year": 2016,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Фізика» для 8 класу (Бар’яхтар, 2016). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Фізика 8 клас Бар’яхтар 2016 в pdf форматі.pdf",
-    "fileSizeBytes": 10217296,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-529",
-    "slug": "fizyka-8-klas-bariakhtar-2021",
-    "urlSlug": "bariakhtar-2021",
-    "title": "Фізика 8 клас (Бар'яхтар, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Фізика",
-    "subjectSlug": "fizyka",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Бар'яхтар"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Фізика» для 8 класу (Бар'яхтар, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Фізика 8 клас Бар'яхтар 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 13969103,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-530",
-    "slug": "fizyka-8-klas-bariakhtar-2025",
-    "urlSlug": "bariakhtar-2025",
-    "title": "Фізика 8 клас (Бар'яхтар, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Фізика",
-    "subjectSlug": "fizyka",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Бар'яхтар"
+      "Васильків"
     ],
     "year": 2025,
     "part": null,
-    "description": "Офіційний шкільний підручник «Фізика» для 8 класу (Бар'яхтар, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Фізика 8 клас Бар'яхтар 2025.pdf",
-    "fileSizeBytes": 38426693,
+    "description": "Офіційний шкільний підручник «Всесвітня історія» для 8 класу (Васильків, 2025). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Всесвітня історія 8 клас Васильків 2025.pdf",
+    "fileSizeBytes": 25671559,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-8-531",
-    "slug": "fizyka-8-klas-zasiekina-2016",
-    "urlSlug": "zasiekina-2016",
-    "title": "Фізика 8 клас (Засєкіна, 2016)",
+    "id": "book-8-419",
+    "slug": "vsesvitnia-istoriia-8-klas-hisem-2025",
+    "urlSlug": "hisem-2025",
+    "title": "Всесвітня історія 8 клас (Гісем, 2025)",
     "type": "TEXTBOOK",
-    "subjectName": "Фізика",
-    "subjectSlug": "fizyka",
+    "subjectName": "Всесвітня історія",
+    "subjectSlug": "vsesvitnia-istoriia",
     "gradeNumbers": [
       8
     ],
     "authorNames": [
-      "Засєкіна"
-    ],
-    "year": 2016,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Фізика» для 8 класу (Засєкіна, 2016). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Фізика 8 клас Засєкіна 2016 в pdf форматі.pdf",
-    "fileSizeBytes": 18795962,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-532",
-    "slug": "fizyka-8-klas-zasiekina-2021",
-    "urlSlug": "zasiekina-2021",
-    "title": "Фізика 8 клас (Засєкіна, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Фізика",
-    "subjectSlug": "fizyka",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Засєкіна"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Фізика» для 8 класу (Засєкіна, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Фізика 8 клас Засєкіна 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 21971280,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-533",
-    "slug": "fizyka-8-klas-zasiekina-2025",
-    "urlSlug": "zasiekina-2025",
-    "title": "Фізика 8 клас (Засєкіна, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Фізика",
-    "subjectSlug": "fizyka",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Засєкіна"
+      "Гісем"
     ],
     "year": 2025,
     "part": null,
-    "description": "Офіційний шкільний підручник «Фізика» для 8 класу (Засєкіна, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Фізика 8 клас Засєкіна 2025.pdf",
-    "fileSizeBytes": 58007979,
+    "description": "Офіційний шкільний підручник «Всесвітня історія» для 8 класу (Гісем, 2025). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Всесвітня історія мова 8 клас Гісем 2025.pdf",
+    "fileSizeBytes": 77344414,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-8-534",
-    "slug": "fizyka-8-klas-maksymovych-2025",
-    "urlSlug": "maksymovych-2025",
-    "title": "Фізика 8 клас (Максимович, 2025)",
+    "id": "book-8-421",
+    "slug": "vsesvitnia-istoriia-8-klas-ladychenko-2025",
+    "urlSlug": "ladychenko-2025",
+    "title": "Всесвітня історія 8 клас (Ладиченко, 2025)",
     "type": "TEXTBOOK",
-    "subjectName": "Фізика",
-    "subjectSlug": "fizyka",
+    "subjectName": "Всесвітня історія",
+    "subjectSlug": "vsesvitnia-istoriia",
     "gradeNumbers": [
       8
     ],
     "authorNames": [
-      "Максимович"
+      "Ладиченко"
     ],
     "year": 2025,
     "part": null,
-    "description": "Офіційний шкільний підручник «Фізика» для 8 класу (Максимович, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Фізика 8 клас Максимович 2025.pdf",
-    "fileSizeBytes": 16391615,
+    "description": "Офіційний шкільний підручник «Всесвітня історія» для 8 класу (Ладиченко, 2025). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Всесвітня історія 8 клас Ладиченко 2025.pdf",
+    "fileSizeBytes": 14405398,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-8-535",
-    "slug": "frantsuzka-mova-8-klas-uraieva-2025",
-    "urlSlug": "uraieva-2025-2",
-    "title": "Французька мова 8 клас (Ураєва, 2025)",
+    "id": "book-8-422",
+    "slug": "vsesvitnia-istoriia-8-klas-pometun-2025",
+    "urlSlug": "pometun-2025",
+    "title": "Всесвітня історія 8 клас (Пометун, 2025)",
     "type": "TEXTBOOK",
-    "subjectName": "Французька мова",
-    "subjectSlug": "frantsuzka-mova",
+    "subjectName": "Всесвітня історія",
+    "subjectSlug": "vsesvitnia-istoriia",
     "gradeNumbers": [
       8
     ],
     "authorNames": [
-      "Ураєва"
+      "Пометун"
     ],
     "year": 2025,
     "part": null,
-    "description": "Офіційний шкільний підручник «Французька мова» для 8 класу (Ураєва, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Французька мова 8 клас Ураєва 2025.pdf",
-    "fileSizeBytes": 12969540,
+    "description": "Офіційний шкільний підручник «Всесвітня історія» для 8 класу (Пометун, 2025). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Всесвітня історія 8 клас Пометун 2025.pdf",
+    "fileSizeBytes": 50426347,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-8-536",
-    "slug": "frantsuzka-mova-8-klas-chumak-2016",
-    "urlSlug": "chumak-2016",
-    "title": "Французька мова 8 клас (Чумак, 2016)",
+    "id": "book-8-424",
+    "slug": "vsesvitnia-istoriia-8-klas-shchupak-2025",
+    "urlSlug": "shchupak-2025",
+    "title": "Всесвітня історія 8 клас (Щупак, 2025)",
     "type": "TEXTBOOK",
-    "subjectName": "Французька мова",
-    "subjectSlug": "frantsuzka-mova",
+    "subjectName": "Всесвітня історія",
+    "subjectSlug": "vsesvitnia-istoriia",
     "gradeNumbers": [
       8
     ],
     "authorNames": [
-      "Чумак"
-    ],
-    "year": 2016,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Французька мова» для 8 класу (Чумак, 2016). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Французька мова 8 клас Чумак 2016 в pdf форматі.pdf",
-    "fileSizeBytes": 22551496,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-537",
-    "slug": "frantsuzka-mova-8-klas-chumak-2025",
-    "urlSlug": "chumak-2025",
-    "title": "Французька мова 8 клас (Чумак, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Французька мова",
-    "subjectSlug": "frantsuzka-mova",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Чумак"
+      "Щупак"
     ],
     "year": 2025,
     "part": null,
-    "description": "Офіційний шкільний підручник «Французька мова» для 8 класу (Чумак, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Французька мова 8 клас Чумак 2025.pdf",
-    "fileSizeBytes": 30298830,
+    "description": "Офіційний шкільний підручник «Всесвітня історія» для 8 класу (Щупак, 2025). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Всесвітня історія 8 клас Щупак 2025.pdf",
+    "fileSizeBytes": 71866116,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-8-538",
-    "slug": "khimiia-8-klas-hryhorovych-2016",
-    "urlSlug": "hryhorovych-2016",
-    "title": "Хімія 8 клас (Григорович, 2016)",
+    "id": "book-8-452",
+    "slug": "zarubizhna-literatura-8-klas-voloshchuk-2025",
+    "urlSlug": "voloshchuk-2025",
+    "title": "Зарубіжна література 8 клас (Волощук, 2025)",
     "type": "TEXTBOOK",
-    "subjectName": "Хімія",
-    "subjectSlug": "khimiia",
+    "subjectName": "Зарубіжна література",
+    "subjectSlug": "zarubizhna-literatura",
     "gradeNumbers": [
       8
     ],
     "authorNames": [
-      "Григорович"
-    ],
-    "year": 2016,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Хімія» для 8 класу (Григорович, 2016). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Хімія 8 клас Григорович 2016 в pdf форматі.pdf",
-    "fileSizeBytes": 13336471,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-539",
-    "slug": "khimiia-8-klas-hryhorovych-2021",
-    "urlSlug": "hryhorovych-2021",
-    "title": "Хімія 8 клас (Григорович, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Хімія",
-    "subjectSlug": "khimiia",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Григорович"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Хімія» для 8 класу (Григорович, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Хімія 8 клас Григорович 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 14717306,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-540",
-    "slug": "khimiia-8-klas-hryhorovych-2025",
-    "urlSlug": "hryhorovych-2025",
-    "title": "Хімія 8 клас (Григорович, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Хімія",
-    "subjectSlug": "khimiia",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Григорович"
+      "Волощук"
     ],
     "year": 2025,
     "part": null,
-    "description": "Офіційний шкільний підручник «Хімія» для 8 класу (Григорович, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Хімія 8 клас Григорович 2025.pdf",
-    "fileSizeBytes": 36617130,
+    "description": "Офіційний шкільний підручник «Зарубіжна література» для 8 класу (Волощук, 2025). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Зарубіжна література 8 клас Волощук 2025.pdf",
+    "fileSizeBytes": 11245560,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-8-541",
-    "slug": "khimiia-8-klas-lashevska-2016",
-    "urlSlug": "lashevska-2016",
-    "title": "Хімія 8 клас (Лашевська, 2016)",
+    "id": "book-8-454",
+    "slug": "zarubizhna-literatura-8-klas-kovbasenko-2025",
+    "urlSlug": "kovbasenko-2025",
+    "title": "Зарубіжна література 8 клас (Ковбасенко, 2025)",
     "type": "TEXTBOOK",
-    "subjectName": "Хімія",
-    "subjectSlug": "khimiia",
+    "subjectName": "Зарубіжна література",
+    "subjectSlug": "zarubizhna-literatura",
     "gradeNumbers": [
       8
     ],
     "authorNames": [
-      "Лашевська"
-    ],
-    "year": 2016,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Хімія» для 8 класу (Лашевська, 2016). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Хімія 8 клас Лашевська 2016 в pdf форматі.pdf",
-    "fileSizeBytes": 8159666,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-542",
-    "slug": "khimiia-8-klas-lashevska-2025",
-    "urlSlug": "lashevska-2025",
-    "title": "Хімія 8 клас (Лашевська, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Хімія",
-    "subjectSlug": "khimiia",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Лашевська"
+      "Ковбасенко"
     ],
     "year": 2025,
     "part": null,
-    "description": "Офіційний шкільний підручник «Хімія» для 8 класу (Лашевська, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Хімія 8 клас Лашевська 2025.pdf",
-    "fileSizeBytes": 76490625,
+    "description": "Офіційний шкільний підручник «Зарубіжна література» для 8 класу (Ковбасенко, 2025). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Зарубіжна література 8 клас Ковбасенко 2025.pdf",
+    "fileSizeBytes": 25141432,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-8-543",
-    "slug": "khimiia-8-klas-popel-2021",
-    "urlSlug": "popel-2021",
-    "title": "Хімія 8 клас (Попель, 2021)",
+    "id": "book-8-457",
+    "slug": "zarubizhna-literatura-8-klas-milianovska-2025",
+    "urlSlug": "milianovska-2025",
+    "title": "Зарубіжна література 8 клас (Міляновська, 2025)",
     "type": "TEXTBOOK",
-    "subjectName": "Хімія",
-    "subjectSlug": "khimiia",
+    "subjectName": "Зарубіжна література",
+    "subjectSlug": "zarubizhna-literatura",
     "gradeNumbers": [
       8
     ],
     "authorNames": [
-      "Попель"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Хімія» для 8 класу (Попель, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Хімія 8 клас Попель 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 15777526,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-544",
-    "slug": "khimiia-8-klas-popel-2025",
-    "urlSlug": "popel-2025",
-    "title": "Хімія 8 клас (Попель, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Хімія",
-    "subjectSlug": "khimiia",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Попель"
+      "Міляновська"
     ],
     "year": 2025,
     "part": null,
-    "description": "Офіційний шкільний підручник «Хімія» для 8 класу (Попель, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Хімія 8 клас Попель 2025.pdf",
-    "fileSizeBytes": 8025659,
+    "description": "Офіційний шкільний підручник «Зарубіжна література» для 8 класу (Міляновська, 2025). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Зарубіжна література 8 клас Міляновська 2025.pdf",
+    "fileSizeBytes": 21691223,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-8-545",
-    "slug": "khimiia-8-klas-yaroshenko-2021",
-    "urlSlug": "yaroshenko-2021",
-    "title": "Хімія 8 клас (Ярошенко, 2021)",
+    "id": "book-8-458",
+    "slug": "zarubizhna-literatura-8-klas-nikolenko-2025",
+    "urlSlug": "nikolenko-2025",
+    "title": "Зарубіжна література 8 клас (Ніколенко, 2025)",
     "type": "TEXTBOOK",
-    "subjectName": "Хімія",
-    "subjectSlug": "khimiia",
+    "subjectName": "Зарубіжна література",
+    "subjectSlug": "zarubizhna-literatura",
     "gradeNumbers": [
       8
     ],
     "authorNames": [
-      "Ярошенко"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Хімія» для 8 класу (Ярошенко, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Хімія 8 клас Ярошенко 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 18357858,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-8-546",
-    "slug": "khimiia-8-klas-yaroshenko-2025",
-    "urlSlug": "yaroshenko-2025",
-    "title": "Хімія 8 клас (Ярошенко, 2025)",
-    "type": "TEXTBOOK",
-    "subjectName": "Хімія",
-    "subjectSlug": "khimiia",
-    "gradeNumbers": [
-      8
-    ],
-    "authorNames": [
-      "Ярошенко"
+      "Ніколенко"
     ],
     "year": 2025,
     "part": null,
-    "description": "Офіційний шкільний підручник «Хімія» для 8 класу (Ярошенко, 2025). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Хімія 8 клас Ярошенко 2025.pdf",
-    "fileSizeBytes": 54922039,
+    "description": "Офіційний шкільний підручник «Зарубіжна література» для 8 класу (Ніколенко, 2025). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Зарубіжна література 8 клас Ніколенко 2025.pdf",
+    "fileSizeBytes": 16606067,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-9-547",
-    "slug": "alhebra-9-klas-ister-2017",
-    "urlSlug": "ister-2017",
-    "title": "Алгебра 9 клас (Істер, 2017)",
+    "id": "book-8-459",
+    "slug": "zdorovia-bezpeka-ta-dobrobut-8-klas-vasylenko-2025",
+    "urlSlug": "vasylenko-2025",
+    "title": "Здоров'я, безпека та добробут 8 клас (Василенко, 2025)",
     "type": "TEXTBOOK",
-    "subjectName": "Алгебра",
-    "subjectSlug": "alhebra",
+    "subjectName": "Здоров'я, безпека та добробут",
+    "subjectSlug": "zdorovia-bezpeka-ta-dobrobut",
     "gradeNumbers": [
-      9
+      8
     ],
     "authorNames": [
-      "Істер"
+      "Василенко"
     ],
-    "year": 2017,
+    "year": 2025,
     "part": null,
-    "description": "Офіційний шкільний підручник «Алгебра» для 9 класу (Істер, 2017). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Алгебра 9 клас Істер 2017 в pdf форматі.pdf",
-    "fileSizeBytes": 10574096,
+    "description": "Офіційний шкільний підручник «Здоров'я, безпека та добробут» для 8 класу (Василенко, 2025). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Здоров'я, безпека та добробут 8 клас Василенко 2025.pdf",
+    "fileSizeBytes": 38406378,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-9-548",
-    "slug": "alhebra-9-klas-ister-2022",
-    "urlSlug": "ister-2022",
-    "title": "Алгебра 9 клас (Істер, 2022)",
+    "id": "book-8-460",
+    "slug": "zdorovia-bezpeka-ta-dobrobut-8-klas-vorontsova-2025",
+    "urlSlug": "vorontsova-2025",
+    "title": "Здоров'я, безпека та добробут 8 клас (Воронцова, 2025)",
     "type": "TEXTBOOK",
-    "subjectName": "Алгебра",
-    "subjectSlug": "alhebra",
+    "subjectName": "Здоров'я, безпека та добробут",
+    "subjectSlug": "zdorovia-bezpeka-ta-dobrobut",
     "gradeNumbers": [
-      9
+      8
     ],
     "authorNames": [
-      "Істер"
+      "Воронцова"
     ],
-    "year": 2022,
+    "year": 2025,
     "part": null,
-    "description": "Офіційний шкільний підручник «Алгебра» для 9 класу (Істер, 2022). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Алгебра 9 клас Істер 2022 в pdf форматі.pdf",
-    "fileSizeBytes": 21485265,
+    "description": "Офіційний шкільний підручник «Здоров'я, безпека та добробут» для 8 класу (Воронцова, 2025). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Здоров'я, безпека та добробут 8 клас Воронцова 2025.pdf",
+    "fileSizeBytes": 51733683,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-8-461",
+    "slug": "zdorovia-bezpeka-ta-dobrobut-8-klas-hushchyna-2025",
+    "urlSlug": "hushchyna-2025",
+    "title": "Здоров'я, безпека та добробут 8 клас (Гущина, 2025)",
+    "type": "TEXTBOOK",
+    "subjectName": "Здоров'я, безпека та добробут",
+    "subjectSlug": "zdorovia-bezpeka-ta-dobrobut",
+    "gradeNumbers": [
+      8
+    ],
+    "authorNames": [
+      "Гущина"
+    ],
+    "year": 2025,
+    "part": null,
+    "description": "Офіційний шкільний підручник «Здоров'я, безпека та добробут» для 8 класу (Гущина, 2025). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Здоров'я, безпека та добробут 8 клас Гущина 2025.pdf",
+    "fileSizeBytes": 18916772,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-8-462",
+    "slug": "zdorovia-bezpeka-ta-dobrobut-8-klas-zadorozhna-2025",
+    "urlSlug": "zadorozhna-2025",
+    "title": "Здоров'я, безпека та добробут 8 клас (Задорожна, 2025)",
+    "type": "TEXTBOOK",
+    "subjectName": "Здоров'я, безпека та добробут",
+    "subjectSlug": "zdorovia-bezpeka-ta-dobrobut",
+    "gradeNumbers": [
+      8
+    ],
+    "authorNames": [
+      "Задорожна"
+    ],
+    "year": 2025,
+    "part": null,
+    "description": "Офіційний шкільний підручник «Здоров'я, безпека та добробут» для 8 класу (Задорожна, 2025). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Здоров'я, безпека та добробут 8 клас Задорожна 2025.pdf",
+    "fileSizeBytes": 10209515,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-8-463",
+    "slug": "zdorovia-bezpeka-ta-dobrobut-8-klas-polishchuk-2025",
+    "urlSlug": "polishchuk-2025",
+    "title": "Здоров'я, безпека та добробут 8 клас (Поліщук, 2025)",
+    "type": "TEXTBOOK",
+    "subjectName": "Здоров'я, безпека та добробут",
+    "subjectSlug": "zdorovia-bezpeka-ta-dobrobut",
+    "gradeNumbers": [
+      8
+    ],
+    "authorNames": [
+      "Поліщук"
+    ],
+    "year": 2025,
+    "part": null,
+    "description": "Офіційний шкільний підручник «Здоров'я, безпека та добробут» для 8 класу (Поліщук, 2025). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Здоров'я, безпека та добробут 8 клас Поліщук 2025.pdf",
+    "fileSizeBytes": 42134531,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-8-464",
+    "slug": "zdorovia-bezpeka-ta-dobrobut-8-klas-shyian-2025",
+    "urlSlug": "shyian-2025",
+    "title": "Здоров'я, безпека та добробут 8 клас (Шиян, 2025)",
+    "type": "TEXTBOOK",
+    "subjectName": "Здоров'я, безпека та добробут",
+    "subjectSlug": "zdorovia-bezpeka-ta-dobrobut",
+    "gradeNumbers": [
+      8
+    ],
+    "authorNames": [
+      "Шиян"
+    ],
+    "year": 2025,
+    "part": null,
+    "description": "Офіційний шкільний підручник «Здоров'я, безпека та добробут» для 8 класу (Шиян, 2025). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Здоров'я, безпека та добробут 8 клас Шиян 2025.pdf",
+    "fileSizeBytes": 56108120,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -13033,10 +4101,10 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-550",
-    "slug": "alhebra-9-klas-merzliak-2017",
-    "urlSlug": "merzliak-2017",
-    "title": "Алгебра 9 клас (Мерзляк, 2017)",
+    "id": "book-9-552",
+    "slug": "alhebra-9-klas-merzliak-2026-z-vsho",
+    "urlSlug": "merzliak-2026-z-vsho",
+    "title": "Алгебра 9 клас (Мерзляк, 2026, з ВШО)",
     "type": "TEXTBOOK",
     "subjectName": "Алгебра",
     "subjectSlug": "alhebra",
@@ -13046,11 +4114,33 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "authorNames": [
       "Мерзляк"
     ],
-    "year": 2017,
+    "year": 2026,
+    "part": "з ВШО",
+    "description": "Офіційний шкільний підручник «Алгебра» для 9 класу (Мерзляк, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Алгебра 9 клас Мерзляк 2026 з ВШО.pdf",
+    "fileSizeBytes": 12193200,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-9-548",
+    "slug": "alhebra-9-klas-ister-2022",
+    "urlSlug": "ister-2022",
+    "title": "Алгебра 9 клас (Істер, 2022)",
+    "type": "TEXTBOOK",
+    "subjectName": "Алгебра",
+    "subjectSlug": "alhebra",
+    "gradeNumbers": [
+      9
+    ],
+    "authorNames": [
+      "Істер"
+    ],
+    "year": 2022,
     "part": null,
-    "description": "Офіційний шкільний підручник «Алгебра» для 9 класу (Мерзляк, 2017). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Алгебра 9 клас Мерзляк 2017 в pdf форматі.pdf",
-    "fileSizeBytes": 4945968,
+    "description": "Офіційний шкільний підручник «Алгебра» для 9 класу (Істер, 2022). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Алгебра 9 клас Істер 2022 в pdf форматі.pdf",
+    "fileSizeBytes": 21485265,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -13073,28 +4163,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "description": "Офіційний шкільний підручник «Алгебра» для 9 класу (Мерзляк, 2021). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Завантажити підручник Алгебра 9 клас Мерзляк 2021 в pdf форматі.pdf",
     "fileSizeBytes": 23427684,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-552",
-    "slug": "alhebra-9-klas-merzliak-2026-z-vsho",
-    "urlSlug": "merzliak-2026-z-vsho",
-    "title": "Алгебра 9 клас (Мерзляк, 2026, з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Алгебра",
-    "subjectSlug": "alhebra",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Мерзляк"
-    ],
-    "year": 2026,
-    "part": "з ВШО",
-    "description": "Офіційний шкільний підручник «Алгебра» для 9 класу (Мерзляк, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Алгебра 9 клас Мерзляк 2026 з ВШО.pdf",
-    "fileSizeBytes": 12193200,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -13187,200 +4255,68 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-557",
-    "slug": "vsesvitnia-istoriia-9-klas-hisem-2017",
-    "urlSlug": "hisem-2017",
-    "title": "Всесвітня історія 9 клас (Гісем, 2017)",
+    "id": "book-9-622",
+    "slug": "fizyka-9-klas-bariakhtar-2026",
+    "urlSlug": "bariakhtar-2026",
+    "title": "Фізика 9 клас (Бар’яхтар, 2026)",
     "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
+    "subjectName": "Фізика",
+    "subjectSlug": "fizyka",
     "gradeNumbers": [
       9
     ],
     "authorNames": [
-      "Гісем"
-    ],
-    "year": 2017,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 9 класу (Гісем, 2017). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Всесвітня історія 9 клас Гісем 2017 в pdf форматі.pdf",
-    "fileSizeBytes": 16075473,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-558",
-    "slug": "vsesvitnia-istoriia-9-klas-hisem-2022",
-    "urlSlug": "hisem-2022",
-    "title": "Всесвітня історія 9 клас (Гісем, 2022)",
-    "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Гісем"
-    ],
-    "year": 2022,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 9 класу (Гісем, 2022). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Всесвітня історія 9 клас Гісем 2022 в pdf форматі.pdf",
-    "fileSizeBytes": 13308382,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-559",
-    "slug": "vsesvitnia-istoriia-9-klas-hisem-2026",
-    "urlSlug": "hisem-2026",
-    "title": "Всесвітня історія 9 клас (Гісем, 2026)",
-    "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Гісем"
+      "Бар’яхтар"
     ],
     "year": 2026,
     "part": null,
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 9 класу (Гісем, 2026). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Всесвітня історія 9 клас Гісем 2026.pdf",
-    "fileSizeBytes": 88449547,
+    "description": "Офіційний шкільний підручник «Фізика» для 9 класу (Бар’яхтар, 2026). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Фізика 9 клас Бар’яхтар 2026.pdf",
+    "fileSizeBytes": 34495353,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-9-560",
-    "slug": "vsesvitnia-istoriia-9-klas-shchupak-2017",
-    "urlSlug": "shchupak-2017",
-    "title": "Всесвітня історія 9 клас (Щупак, 2017)",
+    "id": "book-9-621",
+    "slug": "fizyka-9-klas-bariakhtar-2023-ch-2",
+    "urlSlug": "bariakhtar-2023-ch-2-3",
+    "title": "Фізика 9 клас (Бар'яхтар, 2023, Частина 2)",
     "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
+    "subjectName": "Фізика",
+    "subjectSlug": "fizyka",
     "gradeNumbers": [
       9
     ],
     "authorNames": [
-      "Щупак"
+      "Бар'яхтар"
     ],
-    "year": 2017,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 9 класу (Щупак, 2017). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Всесвітня історія 9 клас Щупак 2017 в pdf форматі.pdf",
-    "fileSizeBytes": 30762016,
+    "year": 2023,
+    "part": "Частина 2",
+    "description": "Офіційний шкільний підручник «Фізика» для 9 класу (Бар'яхтар, 2023, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Фізика 9 клас Бар'яхтар_part2.pdf",
+    "fileSizeBytes": 34495353,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-9-561",
-    "slug": "vsesvitnia-istoriia-9-klas-shchupak-2022",
-    "urlSlug": "shchupak-2022",
-    "title": "Всесвітня історія 9 клас (Щупак, 2022)",
+    "id": "book-9-624",
+    "slug": "frantsuzka-mova-9-klas-chumak-2026-z-vsho",
+    "urlSlug": "chumak-2026-z-vsho",
+    "title": "Французька мова 9 клас (Чумак, 2026, з ВШО)",
     "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
+    "subjectName": "Французька мова",
+    "subjectSlug": "frantsuzka-mova",
     "gradeNumbers": [
       9
     ],
     "authorNames": [
-      "Щупак"
-    ],
-    "year": 2022,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 9 класу (Щупак, 2022). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Всесвітня історія 9 клас Щупак 2022 в pdf форматі.pdf",
-    "fileSizeBytes": 86203452,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-562",
-    "slug": "vsesvitnia-istoriia-9-klas-shchupak-2026-z-vsho",
-    "urlSlug": "shchupak-2026-z-vsho",
-    "title": "Всесвітня історія 9 клас (Щупак, 2026, з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Щупак"
+      "Чумак"
     ],
     "year": 2026,
     "part": "з ВШО",
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 9 класу (Щупак, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Всесвітня історія 9 клас Щупак 2026 з ВШО.pdf",
-    "fileSizeBytes": 76476948,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-563",
-    "slug": "vsesvitnia-istoriia-9-klas-shchupak-2026",
-    "urlSlug": "shchupak-2026",
-    "title": "Всесвітня історія 9 клас (Щупак, 2026)",
-    "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Щупак"
-    ],
-    "year": 2026,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 9 класу (Щупак, 2026). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Всесвітня історія 9 клас Щупак 2026.pdf",
-    "fileSizeBytes": 79725309,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-564",
-    "slug": "heohrafiia-9-klas-hilberh-2017",
-    "urlSlug": "hilberh-2017",
-    "title": "Географія 9 клас (Гільберг, 2017)",
-    "type": "TEXTBOOK",
-    "subjectName": "Географія",
-    "subjectSlug": "heohrafiia",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Гільберг"
-    ],
-    "year": 2017,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Географія» для 9 класу (Гільберг, 2017). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Географія 9 клас Гільберг 2017 в pdf форматі.pdf",
-    "fileSizeBytes": 30962108,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-565",
-    "slug": "heohrafiia-9-klas-hilberh-2022",
-    "urlSlug": "hilberh-2022",
-    "title": "Географія 9 клас (Гільберг, 2022)",
-    "type": "TEXTBOOK",
-    "subjectName": "Географія",
-    "subjectSlug": "heohrafiia",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Гільберг"
-    ],
-    "year": 2022,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Географія» для 9 класу (Гільберг, 2022). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Географія 9 клас Гільберг 2022 в pdf форматі.pdf",
-    "fileSizeBytes": 46902156,
+    "description": "Офіційний шкільний підручник «Французька мова» для 9 класу (Чумак, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Французька мова 9 клас Чумак 2026 з ВШО.pdf",
+    "fileSizeBytes": 21849403,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -13429,46 +4365,24 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-568",
-    "slug": "heometriia-9-klas-ister-2017",
-    "urlSlug": "ister-2017",
-    "title": "Геометрія 9 клас (Істер, 2017)",
+    "id": "book-9-565",
+    "slug": "heohrafiia-9-klas-hilberh-2022",
+    "urlSlug": "hilberh-2022",
+    "title": "Географія 9 клас (Гільберг, 2022)",
     "type": "TEXTBOOK",
-    "subjectName": "Геометрія",
-    "subjectSlug": "heometriia",
+    "subjectName": "Географія",
+    "subjectSlug": "heohrafiia",
     "gradeNumbers": [
       9
     ],
     "authorNames": [
-      "Істер"
-    ],
-    "year": 2017,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Геометрія» для 9 класу (Істер, 2017). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Геометрія 9 клас Істер 2017 в pdf форматі.pdf",
-    "fileSizeBytes": 8443009,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-569",
-    "slug": "heometriia-9-klas-ister-2022",
-    "urlSlug": "ister-2022",
-    "title": "Геометрія 9 клас (Істер, 2022)",
-    "type": "TEXTBOOK",
-    "subjectName": "Геометрія",
-    "subjectSlug": "heometriia",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Істер"
+      "Гільберг"
     ],
     "year": 2022,
     "part": null,
-    "description": "Офіційний шкільний підручник «Геометрія» для 9 класу (Істер, 2022). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Геометрія 9 клас Істер 2022 в pdf форматі.pdf",
-    "fileSizeBytes": 21871750,
+    "description": "Офіційний шкільний підручник «Географія» для 9 класу (Гільберг, 2022). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Географія 9 клас Гільберг 2022 в pdf форматі.pdf",
+    "fileSizeBytes": 46902156,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -13495,10 +4409,10 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-571",
-    "slug": "heometriia-9-klas-merzliak-2017",
-    "urlSlug": "merzliak-2017",
-    "title": "Геометрія 9 клас (Мерзляк, 2017)",
+    "id": "book-9-573",
+    "slug": "heometriia-9-klas-merzliak-2026-z-vsho",
+    "urlSlug": "merzliak-2026-z-vsho",
+    "title": "Геометрія 9 клас (Мерзляк, 2026, з ВШО)",
     "type": "TEXTBOOK",
     "subjectName": "Геометрія",
     "subjectSlug": "heometriia",
@@ -13508,11 +4422,33 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "authorNames": [
       "Мерзляк"
     ],
-    "year": 2017,
+    "year": 2026,
+    "part": "з ВШО",
+    "description": "Офіційний шкільний підручник «Геометрія» для 9 класу (Мерзляк, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Геометрія 9 клас Мерзляк 2026 з ВШО.pdf",
+    "fileSizeBytes": 8028929,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-9-569",
+    "slug": "heometriia-9-klas-ister-2022",
+    "urlSlug": "ister-2022",
+    "title": "Геометрія 9 клас (Істер, 2022)",
+    "type": "TEXTBOOK",
+    "subjectName": "Геометрія",
+    "subjectSlug": "heometriia",
+    "gradeNumbers": [
+      9
+    ],
+    "authorNames": [
+      "Істер"
+    ],
+    "year": 2022,
     "part": null,
-    "description": "Офіційний шкільний підручник «Геометрія» для 9 класу (Мерзляк, 2017). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Геометрія 9 клас Мерзляк 2017 в pdf форматі.pdf",
-    "fileSizeBytes": 2892375,
+    "description": "Офіційний шкільний підручник «Геометрія» для 9 класу (Істер, 2022). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Геометрія 9 клас Істер 2022 в pdf форматі.pdf",
+    "fileSizeBytes": 21871750,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -13535,28 +4471,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "description": "Офіційний шкільний підручник «Геометрія» для 9 класу (Мерзляк, 2021). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Завантажити підручник Геометрія 9 клас Мерзляк 2021 в pdf форматі.pdf",
     "fileSizeBytes": 24999953,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-573",
-    "slug": "heometriia-9-klas-merzliak-2026-z-vsho",
-    "urlSlug": "merzliak-2026-z-vsho",
-    "title": "Геометрія 9 клас (Мерзляк, 2026, з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Геометрія",
-    "subjectSlug": "heometriia",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Мерзляк"
-    ],
-    "year": 2026,
-    "part": "з ВШО",
-    "description": "Офіційний шкільний підручник «Геометрія» для 9 класу (Мерзляк, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Геометрія 9 клас Мерзляк 2026 з ВШО.pdf",
-    "fileSizeBytes": 8028929,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -13605,248 +4519,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-576",
-    "slug": "zarubizhna-literatura-9-klas-milianovska-2017",
-    "urlSlug": "milianovska-2017",
-    "title": "Зарубіжна література 9 клас (Міляновська, 2017)",
-    "type": "TEXTBOOK",
-    "subjectName": "Зарубіжна література",
-    "subjectSlug": "zarubizhna-literatura",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Міляновська"
-    ],
-    "year": 2017,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Зарубіжна література» для 9 класу (Міляновська, 2017). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Зарубіжна література 9 клас Міляновська 2017 в pdf форматі.pdf",
-    "fileSizeBytes": 8466995,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-577",
-    "slug": "zarubizhna-literatura-9-klas-milianovska-2022",
-    "urlSlug": "milianovska-2022",
-    "title": "Зарубіжна література 9 клас (Міляновська, 2022)",
-    "type": "TEXTBOOK",
-    "subjectName": "Зарубіжна література",
-    "subjectSlug": "zarubizhna-literatura",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Міляновська"
-    ],
-    "year": 2022,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Зарубіжна література» для 9 класу (Міляновська, 2022). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Зарубіжна література 9 клас Міляновська 2022 в pdf форматі.pdf",
-    "fileSizeBytes": 8552830,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-578",
-    "slug": "zarubizhna-literatura-9-klas-milianovska-2026-z-vsho",
-    "urlSlug": "milianovska-2026-z-vsho",
-    "title": "Зарубіжна література 9 клас (Міляновська, 2026, з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Зарубіжна література",
-    "subjectSlug": "zarubizhna-literatura",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Міляновська"
-    ],
-    "year": 2026,
-    "part": "з ВШО",
-    "description": "Офіційний шкільний підручник «Зарубіжна література» для 9 класу (Міляновська, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Зарубіжна література 9 клас Міляновська 2026 з ВШО.pdf",
-    "fileSizeBytes": 18719696,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-579",
-    "slug": "zarubizhna-literatura-9-klas-nikolenko-2017",
-    "urlSlug": "nikolenko-2017",
-    "title": "Зарубіжна література 9 клас (Ніколенко, 2017)",
-    "type": "TEXTBOOK",
-    "subjectName": "Зарубіжна література",
-    "subjectSlug": "zarubizhna-literatura",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Ніколенко"
-    ],
-    "year": 2017,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Зарубіжна література» для 9 класу (Ніколенко, 2017). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Зарубіжна література 9 клас Ніколенко 2017 в pdf форматі.pdf",
-    "fileSizeBytes": 7000227,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-580",
-    "slug": "zarubizhna-literatura-9-klas-nikolenko-2022",
-    "urlSlug": "nikolenko-2022-2",
-    "title": "Зарубіжна література 9 клас (Ніколенко, 2022)",
-    "type": "TEXTBOOK",
-    "subjectName": "Зарубіжна література",
-    "subjectSlug": "zarubizhna-literatura",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Ніколенко"
-    ],
-    "year": 2022,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Зарубіжна література» для 9 класу (Ніколенко, 2022). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Зарубіжна література 9 клас Ніколенко 2022 в pdf форматі.pdf",
-    "fileSizeBytes": 11685872,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-581",
-    "slug": "zarubizhna-literatura-9-klas-nikolenko-2026-z-vsho",
-    "urlSlug": "nikolenko-2026-z-vsho",
-    "title": "Зарубіжна література 9 клас (Ніколенко, 2026, з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Зарубіжна література",
-    "subjectSlug": "zarubizhna-literatura",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Ніколенко"
-    ],
-    "year": 2026,
-    "part": "з ВШО",
-    "description": "Офіційний шкільний підручник «Зарубіжна література» для 9 класу (Ніколенко, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Зарубіжна література 9 клас Ніколенко 2026 з ВШО.pdf",
-    "fileSizeBytes": 13339721,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-582",
-    "slug": "zarubizhna-literatura-9-klas-nikolenko-2026",
-    "urlSlug": "nikolenko-2026",
-    "title": "Зарубіжна література 9 клас (Ніколенко, 2026)",
-    "type": "TEXTBOOK",
-    "subjectName": "Зарубіжна література",
-    "subjectSlug": "zarubizhna-literatura",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Ніколенко"
-    ],
-    "year": 2026,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Зарубіжна література» для 9 класу (Ніколенко, 2026). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Зарубіжна література 9 клас Ніколенко 2026.pdf",
-    "fileSizeBytes": 13407572,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-583",
-    "slug": "zdorovia-bezpeka-ta-dobrobut-9-klas-vorontsova-2026-z-vsho",
-    "urlSlug": "vorontsova-2026-z-vsho",
-    "title": "Здоров'я, безпека та добробут 9 клас (Воронцова, 2026, з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Здоров'я, безпека та добробут",
-    "subjectSlug": "zdorovia-bezpeka-ta-dobrobut",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Воронцова"
-    ],
-    "year": 2026,
-    "part": "з ВШО",
-    "description": "Офіційний шкільний підручник «Здоров'я, безпека та добробут» для 9 класу (Воронцова, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Здоров’я, безпека та добробут 9 клас Воронцова 2026 з ВШО.pdf",
-    "fileSizeBytes": 38669071,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-584",
-    "slug": "zdorovia-bezpeka-ta-dobrobut-9-klas-shyian-2026",
-    "urlSlug": "shyian-2026",
-    "title": "Здоров'я, безпека та добробут 9 клас (Шиян, 2026)",
-    "type": "TEXTBOOK",
-    "subjectName": "Здоров'я, безпека та добробут",
-    "subjectSlug": "zdorovia-bezpeka-ta-dobrobut",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Шиян"
-    ],
-    "year": 2026,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Здоров'я, безпека та добробут» для 9 класу (Шиян, 2026). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Здоров’я, безпека та добробут 9 клас Шиян 2026.pdf",
-    "fileSizeBytes": 20040438,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-585",
-    "slug": "informatyka-9-klas-morze-2017",
-    "urlSlug": "morze-2017",
-    "title": "Інформатика 9 клас (Морзе, 2017)",
-    "type": "TEXTBOOK",
-    "subjectName": "Інформатика",
-    "subjectSlug": "informatyka",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Морзе"
-    ],
-    "year": 2017,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Інформатика» для 9 класу (Морзе, 2017). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Інформатика 9 клас Морзе 2017 в pdf форматі.pdf",
-    "fileSizeBytes": 10344804,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-586",
-    "slug": "informatyka-9-klas-morze-2022",
-    "urlSlug": "morze-2022",
-    "title": "Інформатика 9 клас (Морзе, 2022)",
-    "type": "TEXTBOOK",
-    "subjectName": "Інформатика",
-    "subjectSlug": "informatyka",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Морзе"
-    ],
-    "year": 2022,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Інформатика» для 9 класу (Морзе, 2022). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Інформатика 9 клас Морзе 2022 в pdf форматі.pdf",
-    "fileSizeBytes": 6759949,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
     "id": "book-9-587",
     "slug": "informatyka-9-klas-morze-2026-z-vsho",
     "urlSlug": "morze-2026-z-vsho-2",
@@ -13891,10 +4563,10 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-589",
-    "slug": "informatyka-9-klas-ryvkind-2017",
-    "urlSlug": "ryvkind-2017",
-    "title": "Інформатика 9 клас (Ривкінд, 2017)",
+    "id": "book-9-591",
+    "slug": "informatyka-9-klas-ryvkind-2026-z-vsho",
+    "urlSlug": "ryvkind-2026-z-vsho",
+    "title": "Інформатика 9 клас (Ривкінд, 2026, з ВШО)",
     "type": "TEXTBOOK",
     "subjectName": "Інформатика",
     "subjectSlug": "informatyka",
@@ -13904,11 +4576,11 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "authorNames": [
       "Ривкінд"
     ],
-    "year": 2017,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Інформатика» для 9 класу (Ривкінд, 2017). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Інформатика 9 клас Ривкінд 2017 в pdf форматі.pdf",
-    "fileSizeBytes": 27731366,
+    "year": 2026,
+    "part": "з ВШО",
+    "description": "Офіційний шкільний підручник «Інформатика» для 9 класу (Ривкінд, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Інформатика 9 клас Ривкінд 2026 з ВШО.pdf",
+    "fileSizeBytes": 15116857,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -13935,28 +4607,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-9-591",
-    "slug": "informatyka-9-klas-ryvkind-2026-z-vsho",
-    "urlSlug": "ryvkind-2026-z-vsho",
-    "title": "Інформатика 9 клас (Ривкінд, 2026, з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Інформатика",
-    "subjectSlug": "informatyka",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Ривкінд"
-    ],
-    "year": 2026,
-    "part": "з ВШО",
-    "description": "Офіційний шкільний підручник «Інформатика» для 9 класу (Ривкінд, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Інформатика 9 клас Ривкінд 2026 з ВШО.pdf",
-    "fileSizeBytes": 15116857,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
     "id": "book-9-592",
     "slug": "istoriia-ukrainy-9-klas-halimov-2026",
     "urlSlug": "halimov-2026",
@@ -13975,28 +4625,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "description": "Офіційний шкільний підручник «Історія України» для 9 класу (Галімов, 2026). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Завантажити підручник Історія України 9 клас Галімов 2026.pdf",
     "fileSizeBytes": 64394352,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-593",
-    "slug": "istoriia-ukrainy-9-klas-shchupak-2021",
-    "urlSlug": "shchupak-2021-2",
-    "title": "Історія України 9 клас (Щупак, 2021)",
-    "type": "TEXTBOOK",
-    "subjectName": "Історія України",
-    "subjectSlug": "istoriia-ukrainy",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Щупак"
-    ],
-    "year": 2021,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Історія України» для 9 класу (Щупак, 2021). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Історії України 9 клас Щупак 2021 в pdf форматі.pdf",
-    "fileSizeBytes": 93464712,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -14041,666 +4669,6 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "description": "Офіційний шкільний підручник «Історія України» для 9 класу (Щупак, 2026). Доступний для читання онлайн та завантаження у PDF.",
     "fileName": "Завантажити підручник Історія України 9 клас Щупак 2026.pdf",
     "fileSizeBytes": 96361959,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-596",
-    "slug": "mystetstvo-9-klas-kondratova-2026-z-vsho",
-    "urlSlug": "kondratova-2026-z-vsho",
-    "title": "Мистецтво 9 клас (Кондратова, 2026, з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Кондратова"
-    ],
-    "year": 2026,
-    "part": "з ВШО",
-    "description": "Офіційний шкільний підручник «Мистецтво» для 9 класу (Кондратова, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Мистецтво 9 клас Кондратова 2026 з ВШО.pdf",
-    "fileSizeBytes": 40082541,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-597",
-    "slug": "mystetstvo-9-klas-masol-2017",
-    "urlSlug": "masol-2017",
-    "title": "Мистецтво 9 клас (Масол, 2017)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Масол"
-    ],
-    "year": 2017,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 9 класу (Масол, 2017). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Мистецтво 9 клас Масол 2017 в pdf форматі.pdf",
-    "fileSizeBytes": 17456054,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-598",
-    "slug": "mystetstvo-9-klas-masol-2022",
-    "urlSlug": "masol-2022-2",
-    "title": "Мистецтво 9 клас (Масол, 2022)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Масол"
-    ],
-    "year": 2022,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Мистецтво» для 9 класу (Масол, 2022). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Мистецтво 9 клас Масол 2022 в pdf форматі.pdf",
-    "fileSizeBytes": 27432860,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-599",
-    "slug": "mystetstvo-9-klas-masol-2026-z-vsho",
-    "urlSlug": "masol-2026-z-vsho-2",
-    "title": "Мистецтво 9 клас (Масол, 2026, з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Мистецтво",
-    "subjectSlug": "mystetstvo",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Масол"
-    ],
-    "year": 2026,
-    "part": "з ВШО",
-    "description": "Офіційний шкільний підручник «Мистецтво» для 9 класу (Масол, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Мистецтво 9 клас Масол 2026 з ВШО.pdf",
-    "fileSizeBytes": 18471622,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-600",
-    "slug": "nimetska-mova-9-klas-sotnykova-2023-5-rik-navchannia-2026",
-    "urlSlug": "sotnykova-2023-5-rik-navchannia-2026",
-    "title": "Німецька мова 9 клас (Сотникова, 2023, 5 рік навчання 2026)",
-    "type": "TEXTBOOK",
-    "subjectName": "Німецька мова",
-    "subjectSlug": "nimetska-mova",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Сотникова"
-    ],
-    "year": 2023,
-    "part": "5 рік навчання 2026",
-    "description": "Офіційний шкільний підручник «Німецька мова» для 9 класу (Сотникова, 2023, 5 рік навчання 2026). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Німецька мова 9 клас Сотникова 5 рік навчання 2026.pdf",
-    "fileSizeBytes": 11702352,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-601",
-    "slug": "pidpryiemnytstvo-i-finansova-hramotnist-9-klas-plastun-2026",
-    "urlSlug": "plastun-2026",
-    "title": "Підприємництво і фінансова грамотність 9 клас (Пластун, 2026)",
-    "type": "TEXTBOOK",
-    "subjectName": "Підприємництво і фінансова грамотність",
-    "subjectSlug": "pidpryiemnytstvo-i-finansova-hramotnist",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Пластун"
-    ],
-    "year": 2026,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Підприємництво і фінансова грамотність» для 9 класу (Пластун, 2026). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Підприємництво і фінансова грамотність 9 клас Пластун 2026.pdf",
-    "fileSizeBytes": 29341029,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-602",
-    "slug": "pidpryiemnytstvo-i-finansova-hramotnist-9-klas-rolik-2026-z-vsho",
-    "urlSlug": "rolik-2026-z-vsho",
-    "title": "Підприємництво і фінансова грамотність 9 клас (Ролік, 2026, з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Підприємництво і фінансова грамотність",
-    "subjectSlug": "pidpryiemnytstvo-i-finansova-hramotnist",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Ролік"
-    ],
-    "year": 2026,
-    "part": "з ВШО",
-    "description": "Офіційний шкільний підручник «Підприємництво і фінансова грамотність» для 9 класу (Ролік, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Підприємництво і фінансова грамотність 9 клас Ролік 2026 з ВШО.pdf",
-    "fileSizeBytes": 31791136,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-603",
-    "slug": "pravoznavstvo-9-klas-vasylkiv-2017",
-    "urlSlug": "vasylkiv-2017",
-    "title": "Правознавство 9 клас (Васильків, 2017)",
-    "type": "TEXTBOOK",
-    "subjectName": "Правознавство",
-    "subjectSlug": "pravoznavstvo",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Васильків"
-    ],
-    "year": 2017,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Правознавство» для 9 класу (Васильків, 2017). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Основи правознавства 9 клас Васильків 2017 в pdf форматі.pdf",
-    "fileSizeBytes": 13201811,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-604",
-    "slug": "pravoznavstvo-9-klas-vasylkiv-2022",
-    "urlSlug": "vasylkiv-2022",
-    "title": "Правознавство 9 клас (Васильків, 2022)",
-    "type": "TEXTBOOK",
-    "subjectName": "Правознавство",
-    "subjectSlug": "pravoznavstvo",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Васильків"
-    ],
-    "year": 2022,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Правознавство» для 9 класу (Васильків, 2022). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Основи правознавства 9 клас Васильків 2022 в pdf форматі.pdf",
-    "fileSizeBytes": 5848615,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-605",
-    "slug": "pravoznavstvo-9-klas-vasylkiv-2026-z-vsho",
-    "urlSlug": "vasylkiv-2026-z-vsho",
-    "title": "Правознавство 9 клас (Васильків, 2026, з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Правознавство",
-    "subjectSlug": "pravoznavstvo",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Васильків"
-    ],
-    "year": 2026,
-    "part": "з ВШО",
-    "description": "Офіційний шкільний підручник «Правознавство» для 9 класу (Васильків, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Правознавство 9 клас Васильків 2026 з ВШО.pdf",
-    "fileSizeBytes": 4935949,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-606",
-    "slug": "pravoznavstvo-9-klas-narovlianskyi-2017",
-    "urlSlug": "narovlianskyi-2017",
-    "title": "Правознавство 9 клас (Наровлянський, 2017)",
-    "type": "TEXTBOOK",
-    "subjectName": "Правознавство",
-    "subjectSlug": "pravoznavstvo",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Наровлянський"
-    ],
-    "year": 2017,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Правознавство» для 9 класу (Наровлянський, 2017). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Основи правознавства 9 клас Наровлянський 2017 в pdf форматі.pdf",
-    "fileSizeBytes": 6178520,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-607",
-    "slug": "pravoznavstvo-9-klas-narovlianskyi-2022",
-    "urlSlug": "narovlianskyi-2022",
-    "title": "Правознавство 9 клас (Наровлянський, 2022)",
-    "type": "TEXTBOOK",
-    "subjectName": "Правознавство",
-    "subjectSlug": "pravoznavstvo",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Наровлянський"
-    ],
-    "year": 2022,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Правознавство» для 9 класу (Наровлянський, 2022). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Основи правознавства 9 клас Наровлянський 2022 в pdf форматі.pdf",
-    "fileSizeBytes": 5056898,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-608",
-    "slug": "pravoznavstvo-9-klas-narovlianskyi-2026-z-vsho",
-    "urlSlug": "narovlianskyi-2026-z-vsho",
-    "title": "Правознавство 9 клас (Наровлянський, 2026, з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Правознавство",
-    "subjectSlug": "pravoznavstvo",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Наровлянський"
-    ],
-    "year": 2026,
-    "part": "з ВШО",
-    "description": "Офіційний шкільний підручник «Правознавство» для 9 класу (Наровлянський, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Правознавство 9 клас Наровлянський 2026 з ВШО.pdf",
-    "fileSizeBytes": 26541424,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-609",
-    "slug": "pryrodnychi-nauky-9-klas-mandrenko-2026",
-    "urlSlug": "mandrenko-2026-2",
-    "title": "Природничі науки 9 клас (Мандренко, 2026)",
-    "type": "TEXTBOOK",
-    "subjectName": "Природничі науки",
-    "subjectSlug": "pryrodnychi-nauky",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Мандренко"
-    ],
-    "year": 2026,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Природничі науки» для 9 класу (Мандренко, 2026). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Природничі науки 9 клас Мандренко 2026.pdf",
-    "fileSizeBytes": 54649761,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-610",
-    "slug": "tekhnolohii-9-klas-tereshchuk-2026-z-vsho",
-    "urlSlug": "tereshchuk-2026-z-vsho",
-    "title": "Технології 9 клас (Терещук, 2026, з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Технології",
-    "subjectSlug": "tekhnolohii",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Терещук"
-    ],
-    "year": 2026,
-    "part": "з ВШО",
-    "description": "Офіційний шкільний підручник «Технології» для 9 класу (Терещук, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Технології 9 клас Терещук 2026 з ВШО.pdf",
-    "fileSizeBytes": 32493309,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-611",
-    "slug": "ukrainska-literatura-9-klas-avramenko-2017",
-    "urlSlug": "avramenko-2017",
-    "title": "Українська література 9 клас (Авраменко, 2017)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська література",
-    "subjectSlug": "ukrainska-literatura",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Авраменко"
-    ],
-    "year": 2017,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Українська література» для 9 класу (Авраменко, 2017). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська література 9 клас Авраменко 2017 в pdf форматі.pdf",
-    "fileSizeBytes": 6800496,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-612",
-    "slug": "ukrainska-literatura-9-klas-avramenko-2022",
-    "urlSlug": "avramenko-2022-2",
-    "title": "Українська література 9 клас (Авраменко, 2022)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська література",
-    "subjectSlug": "ukrainska-literatura",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Авраменко"
-    ],
-    "year": 2022,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Українська література» для 9 класу (Авраменко, 2022). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська література 9 клас Авраменко 2022 в pdf форматі.pdf",
-    "fileSizeBytes": 11155611,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-613",
-    "slug": "ukrainska-literatura-9-klas-avramenko-2026-z-vsho",
-    "urlSlug": "avramenko-2026-z-vsho",
-    "title": "Українська література 9 клас (Авраменко, 2026, з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська література",
-    "subjectSlug": "ukrainska-literatura",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Авраменко"
-    ],
-    "year": 2026,
-    "part": "з ВШО",
-    "description": "Офіційний шкільний підручник «Українська література» для 9 класу (Авраменко, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська література 9 клас Авраменко 2026 з ВШО.pdf",
-    "fileSizeBytes": 35344606,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-614",
-    "slug": "ukrainska-literatura-9-klas-zabolotnyi-2026-z-vsho",
-    "urlSlug": "zabolotnyi-2026-z-vsho",
-    "title": "Українська література 9 клас (Заболотний, 2026, з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська література",
-    "subjectSlug": "ukrainska-literatura",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Заболотний"
-    ],
-    "year": 2026,
-    "part": "з ВШО",
-    "description": "Офіційний шкільний підручник «Українська література» для 9 класу (Заболотний, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська література 9 клас Заболотний 2026 з ВШО.pdf",
-    "fileSizeBytes": 10139434,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-615",
-    "slug": "ukrainska-mova-9-klas-avramenko-2017",
-    "urlSlug": "avramenko-2017",
-    "title": "Українська мова 9 клас (Авраменко, 2017)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Авраменко"
-    ],
-    "year": 2017,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Українська мова» для 9 класу (Авраменко, 2017). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська мова 9 клас Авраменко 2017 в pdf форматі.pdf",
-    "fileSizeBytes": 9451487,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-616",
-    "slug": "ukrainska-mova-9-klas-avramenko-2026-z-vsho",
-    "urlSlug": "avramenko-2026-z-vsho",
-    "title": "Українська мова 9 клас (Авраменко, 2026, з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Авраменко"
-    ],
-    "year": 2026,
-    "part": "з ВШО",
-    "description": "Офіційний шкільний підручник «Українська мова» для 9 класу (Авраменко, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська мова 9 клас Авраменко 2026 з ВШО.pdf",
-    "fileSizeBytes": 97978113,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-617",
-    "slug": "ukrainska-mova-9-klas-zabolotnyi-2017",
-    "urlSlug": "zabolotnyi-2017",
-    "title": "Українська мова 9 клас (Заболотний, 2017)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Заболотний"
-    ],
-    "year": 2017,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Українська мова» для 9 класу (Заболотний, 2017). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська мова 9 клас Заболотний 2017 в pdf форматі.pdf",
-    "fileSizeBytes": 7589504,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-618",
-    "slug": "ukrainska-mova-9-klas-zabolotnyi-2022",
-    "urlSlug": "zabolotnyi-2022-2",
-    "title": "Українська мова 9 клас (Заболотний, 2022)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Заболотний"
-    ],
-    "year": 2022,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Українська мова» для 9 класу (Заболотний, 2022). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська мова 9 клас Заболотний 2022 в pdf форматі.pdf",
-    "fileSizeBytes": 37329528,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-619",
-    "slug": "ukrainska-mova-9-klas-zabolotnyi-2026-z-vsho",
-    "urlSlug": "zabolotnyi-2026-z-vsho",
-    "title": "Українська мова 9 клас (Заболотний, 2026, з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Заболотний"
-    ],
-    "year": 2026,
-    "part": "з ВШО",
-    "description": "Офіційний шкільний підручник «Українська мова» для 9 класу (Заболотний, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Українська мова 9 клас Заболотний 2026 з ВШО.pdf",
-    "fileSizeBytes": 22899188,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-620",
-    "slug": "fizyka-9-klas-bariakhtar-2022",
-    "urlSlug": "bariakhtar-2022",
-    "title": "Фізика 9 клас (Бар’яхтар, 2022)",
-    "type": "TEXTBOOK",
-    "subjectName": "Фізика",
-    "subjectSlug": "fizyka",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Бар’яхтар"
-    ],
-    "year": 2022,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Фізика» для 9 класу (Бар’яхтар, 2022). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Фізика 9 клас Бар’яхтар 2022 в pdf форматі.pdf",
-    "fileSizeBytes": 16137514,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-621",
-    "slug": "fizyka-9-klas-bariakhtar-2023-ch-2",
-    "urlSlug": "bariakhtar-2023-ch-2-3",
-    "title": "Фізика 9 клас (Бар'яхтар, 2023, Частина 2)",
-    "type": "TEXTBOOK",
-    "subjectName": "Фізика",
-    "subjectSlug": "fizyka",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Бар'яхтар"
-    ],
-    "year": 2023,
-    "part": "Частина 2",
-    "description": "Офіційний шкільний підручник «Фізика» для 9 класу (Бар'яхтар, 2023, Частина 2). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Фізика 9 клас Бар'яхтар_part2.pdf",
-    "fileSizeBytes": 34495353,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-622",
-    "slug": "fizyka-9-klas-bariakhtar-2026",
-    "urlSlug": "bariakhtar-2026",
-    "title": "Фізика 9 клас (Бар’яхтар, 2026)",
-    "type": "TEXTBOOK",
-    "subjectName": "Фізика",
-    "subjectSlug": "fizyka",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Бар’яхтар"
-    ],
-    "year": 2026,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Фізика» для 9 класу (Бар’яхтар, 2026). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Фізика 9 клас Бар’яхтар 2026.pdf",
-    "fileSizeBytes": 34495353,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-623",
-    "slug": "frantsuzka-mova-9-klas-chumak-2017",
-    "urlSlug": "chumak-2017",
-    "title": "Французька мова 9 клас (Чумак, 2017)",
-    "type": "TEXTBOOK",
-    "subjectName": "Французька мова",
-    "subjectSlug": "frantsuzka-mova",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Чумак"
-    ],
-    "year": 2017,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Французька мова» для 9 класу (Чумак, 2017). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Французька мова 9 клас Чумак 2017 в pdf форматі.pdf",
-    "fileSizeBytes": 17614279,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-624",
-    "slug": "frantsuzka-mova-9-klas-chumak-2026-z-vsho",
-    "urlSlug": "chumak-2026-z-vsho",
-    "title": "Французька мова 9 клас (Чумак, 2026, з ВШО)",
-    "type": "TEXTBOOK",
-    "subjectName": "Французька мова",
-    "subjectSlug": "frantsuzka-mova",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Чумак"
-    ],
-    "year": 2026,
-    "part": "з ВШО",
-    "description": "Офіційний шкільний підручник «Французька мова» для 9 класу (Чумак, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Французька мова 9 клас Чумак 2026 з ВШО.pdf",
-    "fileSizeBytes": 21849403,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-9-625",
-    "slug": "khimiia-9-klas-hryhorovych-2022",
-    "urlSlug": "hryhorovych-2022",
-    "title": "Хімія 9 клас (Григорович, 2022)",
-    "type": "TEXTBOOK",
-    "subjectName": "Хімія",
-    "subjectSlug": "khimiia",
-    "gradeNumbers": [
-      9
-    ],
-    "authorNames": [
-      "Григорович"
-    ],
-    "year": 2022,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Хімія» для 9 класу (Григорович, 2022). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Хімія 9 клас Григорович 2022 в pdf форматі.pdf",
-    "fileSizeBytes": 17531476,
     "gdzCount": 0,
     "viewsCount": 0
   },
@@ -14771,1652 +4739,574 @@ export const REAL_BOOKS_8: RealBookItem[] = [
     "viewsCount": 0
   },
   {
-    "id": "book-10-629",
-    "slug": "alhebra-10-klas-ister-2018",
-    "urlSlug": "ister-2018",
-    "title": "Алгебра 10 клас (Істер, 2018)",
+    "id": "book-9-625",
+    "slug": "khimiia-9-klas-hryhorovych-2022",
+    "urlSlug": "hryhorovych-2022",
+    "title": "Хімія 9 клас (Григорович, 2022)",
     "type": "TEXTBOOK",
-    "subjectName": "Алгебра",
-    "subjectSlug": "alhebra",
+    "subjectName": "Хімія",
+    "subjectSlug": "khimiia",
     "gradeNumbers": [
-      10
+      9
     ],
     "authorNames": [
-      "Істер"
+      "Григорович"
     ],
-    "year": 2018,
+    "year": 2022,
     "part": null,
-    "description": "Офіційний шкільний підручник «Алгебра» для 10 класу (Істер, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Алгебра 10 клас Істер 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 16780454,
+    "description": "Офіційний шкільний підручник «Хімія» для 9 класу (Григорович, 2022). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Хімія 9 клас Григорович 2022 в pdf форматі.pdf",
+    "fileSizeBytes": 17531476,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-10-630",
-    "slug": "alhebra-10-klas-merzliak-2018",
-    "urlSlug": "merzliak-2018",
-    "title": "Алгебра 10 клас (Мерзляк, 2018)",
+    "id": "book-9-596",
+    "slug": "mystetstvo-9-klas-kondratova-2026-z-vsho",
+    "urlSlug": "kondratova-2026-z-vsho",
+    "title": "Мистецтво 9 клас (Кондратова, 2026, з ВШО)",
     "type": "TEXTBOOK",
-    "subjectName": "Алгебра",
-    "subjectSlug": "alhebra",
+    "subjectName": "Мистецтво",
+    "subjectSlug": "mystetstvo",
     "gradeNumbers": [
-      10
+      9
     ],
     "authorNames": [
-      "Мерзляк"
+      "Кондратова"
     ],
-    "year": 2018,
+    "year": 2026,
+    "part": "з ВШО",
+    "description": "Офіційний шкільний підручник «Мистецтво» для 9 класу (Кондратова, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Мистецтво 9 клас Кондратова 2026 з ВШО.pdf",
+    "fileSizeBytes": 40082541,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-9-599",
+    "slug": "mystetstvo-9-klas-masol-2026-z-vsho",
+    "urlSlug": "masol-2026-z-vsho-2",
+    "title": "Мистецтво 9 клас (Масол, 2026, з ВШО)",
+    "type": "TEXTBOOK",
+    "subjectName": "Мистецтво",
+    "subjectSlug": "mystetstvo",
+    "gradeNumbers": [
+      9
+    ],
+    "authorNames": [
+      "Масол"
+    ],
+    "year": 2026,
+    "part": "з ВШО",
+    "description": "Офіційний шкільний підручник «Мистецтво» для 9 класу (Масол, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Мистецтво 9 клас Масол 2026 з ВШО.pdf",
+    "fileSizeBytes": 18471622,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-9-598",
+    "slug": "mystetstvo-9-klas-masol-2022",
+    "urlSlug": "masol-2022-2",
+    "title": "Мистецтво 9 клас (Масол, 2022)",
+    "type": "TEXTBOOK",
+    "subjectName": "Мистецтво",
+    "subjectSlug": "mystetstvo",
+    "gradeNumbers": [
+      9
+    ],
+    "authorNames": [
+      "Масол"
+    ],
+    "year": 2022,
     "part": null,
-    "description": "Офіційний шкільний підручник «Алгебра» для 10 класу (Мерзляк, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Алгебра 10 клас Мерзляк 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 6632801,
+    "description": "Офіційний шкільний підручник «Мистецтво» для 9 класу (Масол, 2022). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Мистецтво 9 клас Масол 2022 в pdf форматі.pdf",
+    "fileSizeBytes": 27432860,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-10-631",
-    "slug": "anhliiska-mova-10-klas-burenko-2018",
-    "urlSlug": "burenko-2018",
-    "title": "Англійська мова 10 клас (Буренко, 2018)",
+    "id": "book-9-600",
+    "slug": "nimetska-mova-9-klas-sotnykova-2023-5-rik-navchannia-2026",
+    "urlSlug": "sotnykova-2023-5-rik-navchannia-2026",
+    "title": "Німецька мова 9 клас (Сотникова, 2023, 5 рік навчання 2026)",
     "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
+    "subjectName": "Німецька мова",
+    "subjectSlug": "nimetska-mova",
     "gradeNumbers": [
-      10
+      9
     ],
     "authorNames": [
-      "Буренко"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 10 класу (Буренко, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова 10 клас Буренко 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 6700553,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-632",
-    "slug": "anhliiska-mova-10-klas-karpiuk-2018",
-    "urlSlug": "karpiuk-2018-2",
-    "title": "Англійська мова 10 клас (Карпюк, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Карпюк"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 10 класу (Карпюк, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова 10 клас Карпюк 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 14556270,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-633",
-    "slug": "biolohiia-i-ekolohiia-10-klas-zadorozhnyi-2018-profilnyi-riven",
-    "urlSlug": "zadorozhnyi-2018-profilnyi-riven",
-    "title": "Біологія і екологія 10 клас (Задорожний, 2018, профільний рівень)",
-    "type": "TEXTBOOK",
-    "subjectName": "Біологія і екологія",
-    "subjectSlug": "biolohiia-i-ekolohiia",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Задорожний"
-    ],
-    "year": 2018,
-    "part": "профільний рівень",
-    "description": "Офіційний шкільний підручник «Біологія і екологія» для 10 класу (Задорожний, 2018, профільний рівень). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Біологія і екологія 10 клас Задорожний 2018 профільний рівень в pdf форматі.pdf",
-    "fileSizeBytes": 26332104,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-634",
-    "slug": "biolohiia-i-ekolohiia-10-klas-zadorozhnyi-2018-riven-standartu",
-    "urlSlug": "zadorozhnyi-2018-riven-standartu",
-    "title": "Біологія і екологія 10 клас (Задорожний, 2018, рівень стандарту)",
-    "type": "TEXTBOOK",
-    "subjectName": "Біологія і екологія",
-    "subjectSlug": "biolohiia-i-ekolohiia",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Задорожний"
-    ],
-    "year": 2018,
-    "part": "рівень стандарту",
-    "description": "Офіційний шкільний підручник «Біологія і екологія» для 10 класу (Задорожний, 2018, рівень стандарту). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Біологія і екологія 10 клас Задорожний 2018 рівень стандарту в pdf форматі.pdf",
-    "fileSizeBytes": 16280916,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-635",
-    "slug": "biolohiia-i-ekolohiia-10-klas-sobol-2018",
-    "urlSlug": "sobol-2018",
-    "title": "Біологія і екологія 10 клас (Соболь, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Біологія і екологія",
-    "subjectSlug": "biolohiia-i-ekolohiia",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Соболь"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Біологія і екологія» для 10 класу (Соболь, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Біологія і екологія 10 клас Соболь 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 19597419,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-636",
-    "slug": "vsesvitnia-istoriia-10-klas-hisem-2018-prof",
-    "urlSlug": "hisem-2018-prof",
-    "title": "Всесвітня історія 10 клас (Гісем, 2018, Профільний рівень)",
-    "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Гісем"
-    ],
-    "year": 2018,
-    "part": "Профільний рівень",
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 10 класу (Гісем, 2018, Профільний рівень). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Всесвітня історія 10 клас Гісем 2018 проф в pdf форматі.pdf",
-    "fileSizeBytes": 10901024,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-637",
-    "slug": "vsesvitnia-istoriia-10-klas-hisem-2018-stand",
-    "urlSlug": "hisem-2018-stand",
-    "title": "Всесвітня історія 10 клас (Гісем, 2018, Рівень стандарту)",
-    "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Гісем"
-    ],
-    "year": 2018,
-    "part": "Рівень стандарту",
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 10 класу (Гісем, 2018, Рівень стандарту). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Всесвітня історія 10 клас Гісем 2018 станд в pdf форматі.pdf",
-    "fileSizeBytes": 3303193,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-638",
-    "slug": "vsesvitnia-istoriia-10-klas-shchupak-2018",
-    "urlSlug": "shchupak-2018",
-    "title": "Всесвітня історія 10 клас (Щупак, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Щупак"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 10 класу (Щупак, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Всесвітня історія 10 клас Щупак 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 49294423,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-639",
-    "slug": "vsesvitnia-istoriia-10-klas-shchupak-2023",
-    "urlSlug": "shchupak-2023",
-    "title": "Всесвітня історія 10 клас (Щупак, 2023)",
-    "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Щупак"
+      "Сотникова"
     ],
     "year": 2023,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 10 класу (Щупак, 2023). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Всесвітня історія 10 клас Щупак 2023.pdf",
-    "fileSizeBytes": 20000862,
+    "part": "5 рік навчання 2026",
+    "description": "Офіційний шкільний підручник «Німецька мова» для 9 класу (Сотникова, 2023, 5 рік навчання 2026). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Німецька мова 9 клас Сотникова 5 рік навчання 2026.pdf",
+    "fileSizeBytes": 11702352,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-10-640",
-    "slug": "heohrafiia-10-klas-boiko-2018",
-    "urlSlug": "boiko-2018",
-    "title": "Географія 10 клас (Бойко, 2018)",
+    "id": "book-9-601",
+    "slug": "pidpryiemnytstvo-i-finansova-hramotnist-9-klas-plastun-2026",
+    "urlSlug": "plastun-2026",
+    "title": "Підприємництво і фінансова грамотність 9 клас (Пластун, 2026)",
     "type": "TEXTBOOK",
-    "subjectName": "Географія",
-    "subjectSlug": "heohrafiia",
+    "subjectName": "Підприємництво і фінансова грамотність",
+    "subjectSlug": "pidpryiemnytstvo-i-finansova-hramotnist",
     "gradeNumbers": [
-      10
+      9
     ],
     "authorNames": [
-      "Бойко"
+      "Пластун"
     ],
-    "year": 2018,
+    "year": 2026,
     "part": null,
-    "description": "Офіційний шкільний підручник «Географія» для 10 класу (Бойко, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Географія 10 клас Бойко 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 4945154,
+    "description": "Офіційний шкільний підручник «Підприємництво і фінансова грамотність» для 9 класу (Пластун, 2026). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Підприємництво і фінансова грамотність 9 клас Пластун 2026.pdf",
+    "fileSizeBytes": 29341029,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-10-641",
-    "slug": "heohrafiia-10-klas-boiko-2024",
-    "urlSlug": "boiko-2024",
-    "title": "Географія 10 клас (Бойко, 2024)",
+    "id": "book-9-602",
+    "slug": "pidpryiemnytstvo-i-finansova-hramotnist-9-klas-rolik-2026-z-vsho",
+    "urlSlug": "rolik-2026-z-vsho",
+    "title": "Підприємництво і фінансова грамотність 9 клас (Ролік, 2026, з ВШО)",
     "type": "TEXTBOOK",
-    "subjectName": "Географія",
-    "subjectSlug": "heohrafiia",
+    "subjectName": "Підприємництво і фінансова грамотність",
+    "subjectSlug": "pidpryiemnytstvo-i-finansova-hramotnist",
     "gradeNumbers": [
-      10
+      9
     ],
     "authorNames": [
-      "Бойко"
+      "Ролік"
     ],
-    "year": 2024,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Географія» для 10 класу (Бойко, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Географія 10 клас Бойко 2024.pdf",
-    "fileSizeBytes": 49542292,
+    "year": 2026,
+    "part": "з ВШО",
+    "description": "Офіційний шкільний підручник «Підприємництво і фінансова грамотність» для 9 класу (Ролік, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Підприємництво і фінансова грамотність 9 клас Ролік 2026 з ВШО.pdf",
+    "fileSizeBytes": 31791136,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-10-642",
-    "slug": "heohrafiia-10-klas-kobernik-2018",
-    "urlSlug": "kobernik-2018",
-    "title": "Географія 10 клас (Кобернік, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Географія",
-    "subjectSlug": "heohrafiia",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Кобернік"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Географія» для 10 класу (Кобернік, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Географія 10 клас Кобернік 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 16395564,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-643",
-    "slug": "heohrafiia-10-klas-kobernik-2024",
-    "urlSlug": "kobernik-2024",
-    "title": "Географія 10 клас (Кобернік, 2024)",
-    "type": "TEXTBOOK",
-    "subjectName": "Географія",
-    "subjectSlug": "heohrafiia",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Кобернік"
-    ],
-    "year": 2024,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Географія» для 10 класу (Кобернік, 2024). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Географія 10 клас Кобернік 2024.pdf",
-    "fileSizeBytes": 67051783,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-644",
-    "slug": "heometriia-10-klas-ister-2018",
-    "urlSlug": "ister-2018",
-    "title": "Геометрія 10 клас (Істер, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Геометрія",
-    "subjectSlug": "heometriia",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Істер"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Геометрія» для 10 класу (Істер, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Геометрія 10 клас Істер 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 12631024,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-645",
-    "slug": "heometriia-10-klas-merzliak-2018",
-    "urlSlug": "merzliak-2018",
-    "title": "Геометрія 10 клас (Мерзляк, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Геометрія",
-    "subjectSlug": "heometriia",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Мерзляк"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Геометрія» для 10 класу (Мерзляк, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Геометрія 10 клас Мерзляк 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 4012704,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-646",
-    "slug": "hromadianska-osvita-10-klas-hisem-2018",
-    "urlSlug": "hisem-2018",
-    "title": "Громадянська освіта 10 клас (Гісем, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Громадянська освіта",
-    "subjectSlug": "hromadianska-osvita",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Гісем"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Громадянська освіта» для 10 класу (Гісем, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Громадянська освіта 10 клас Гісем 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 8415149,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-647",
-    "slug": "ekonomika-10-klas-krupska-2018",
-    "urlSlug": "krupska-2018",
-    "title": "Економіка 10 клас (Крупська, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Економіка",
-    "subjectSlug": "ekonomika",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Крупська"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Економіка» для 10 класу (Крупська, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Економіка 10 клас Крупська 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 6468344,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-648",
-    "slug": "zarubizhna-literatura-10-klas-kovbasenko-2018",
-    "urlSlug": "kovbasenko-2018",
-    "title": "Зарубіжна література 10 клас (Ковбасенко, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Зарубіжна література",
-    "subjectSlug": "zarubizhna-literatura",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Ковбасенко"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Зарубіжна література» для 10 класу (Ковбасенко, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Зарубіжна література 10 клас Ковбасенко 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 6777715,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-649",
-    "slug": "zakhyst-vitchyzny-10-klas-herasymiv-2018",
-    "urlSlug": "herasymiv-2018",
-    "title": "Захист Вітчизни 10 клас (Герасимів, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Захист Вітчизни",
-    "subjectSlug": "zakhyst-vitchyzny",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Герасимів"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Захист Вітчизни» для 10 класу (Герасимів, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Захист Вітчизни 10 клас Герасимів 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 4333130,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-650",
-    "slug": "zakhyst-vitchyzny-10-klas-hudyma-2018",
-    "urlSlug": "hudyma-2018",
-    "title": "Захист Вітчизни 10 клас (Гудима, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Захист Вітчизни",
-    "subjectSlug": "zakhyst-vitchyzny",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Гудима"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Захист Вітчизни» для 10 класу (Гудима, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Захист Вітчизни 10 клас Гудима 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 3284125,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-651",
-    "slug": "istoriia-ukrainy-10-klas-hisem-2018",
-    "urlSlug": "hisem-2018",
-    "title": "Історія України 10 клас (Гісем, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Історія України",
-    "subjectSlug": "istoriia-ukrainy",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Гісем"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Історія України» для 10 класу (Гісем, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Історія України 10 клас Гісем 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 3780734,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-652",
-    "slug": "istoriia-ukraina-i-svit-10-klas-hisem-2018",
-    "urlSlug": "hisem-2018",
-    "title": "Історія: Україна і світ 10 клас (Гісем, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Історія: Україна і світ",
-    "subjectSlug": "istoriia-ukraina-i-svit",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Гісем"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Історія: Україна і світ» для 10 класу (Гісем, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Історія Україна і світ 10 клас Гісем 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 9499670,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-653",
-    "slug": "matematyka-10-klas-ister-2018",
-    "urlSlug": "ister-2018",
-    "title": "Математика 10 клас (Істер, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Істер"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 10 класу (Істер, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 10 клас Істер 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 40979146,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-654",
-    "slug": "matematyka-10-klas-merzliak-2018",
-    "urlSlug": "merzliak-2018",
-    "title": "Математика 10 клас (Мерзляк, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Мерзляк"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 10 класу (Мерзляк, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Математика 10 клас Мерзляк 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 4142356,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-655",
-    "slug": "nimetska-mova-10-klas-sotnykova-2018-6-rik",
-    "urlSlug": "sotnykova-2018-6-rik",
-    "title": "Німецька мова 10 клас (Сотникова, 2018, 6 рік)",
-    "type": "TEXTBOOK",
-    "subjectName": "Німецька мова",
-    "subjectSlug": "nimetska-mova",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Сотникова"
-    ],
-    "year": 2018,
-    "part": "6 рік",
-    "description": "Офіційний шкільний підручник «Німецька мова» для 10 класу (Сотникова, 2018, 6 рік). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Німецька мова 10 клас Сотникова 2018 6 рік в pdf форматі.pdf",
-    "fileSizeBytes": 6458559,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-656",
-    "slug": "pravoznavstvo-10-klas-narovlianskyi-2018",
-    "urlSlug": "narovlianskyi-2018",
-    "title": "Правознавство 10 клас (Наровлянський, 2018)",
+    "id": "book-9-605",
+    "slug": "pravoznavstvo-9-klas-vasylkiv-2026-z-vsho",
+    "urlSlug": "vasylkiv-2026-z-vsho",
+    "title": "Правознавство 9 клас (Васильків, 2026, з ВШО)",
     "type": "TEXTBOOK",
     "subjectName": "Правознавство",
     "subjectSlug": "pravoznavstvo",
     "gradeNumbers": [
-      10
+      9
     ],
     "authorNames": [
-      "Наровлянський"
+      "Васильків"
     ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Правознавство» для 10 класу (Наровлянський, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Правознавство 10 клас Наровлянський 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 4033710,
+    "year": 2026,
+    "part": "з ВШО",
+    "description": "Офіційний шкільний підручник «Правознавство» для 9 класу (Васильків, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Правознавство 9 клас Васильків 2026 з ВШО.pdf",
+    "fileSizeBytes": 4935949,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-10-657",
-    "slug": "ukrainska-literatura-10-klas-avramenko-2018",
-    "urlSlug": "avramenko-2018",
-    "title": "Українська література 10 клас (Авраменко, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська література",
-    "subjectSlug": "ukrainska-literatura",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Авраменко"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Українська література» для 10 класу (Авраменко, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська література 10 клас Авраменко 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 18907866,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-658",
-    "slug": "ukrainska-mova-10-klas-avramenko-2018",
-    "urlSlug": "avramenko-2018",
-    "title": "Українська мова 10 клас (Авраменко, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Авраменко"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Українська мова» для 10 класу (Авраменко, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 10 клас Авраменко 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 11506603,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-659",
-    "slug": "ukrainska-mova-10-klas-hlazova-2018",
-    "urlSlug": "hlazova-2018",
-    "title": "Українська мова 10 клас (Глазова, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Глазова"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Українська мова» для 10 класу (Глазова, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 10 клас Глазова 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 3602239,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-660",
-    "slug": "ukrainska-mova-10-klas-zabolotnyi-2018",
-    "urlSlug": "zabolotnyi-2018",
-    "title": "Українська мова 10 клас (Заболотний, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Заболотний"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Українська мова» для 10 класу (Заболотний, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 10 клас Заболотний 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 4404468,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-661",
-    "slug": "fizyka-10-klas-bariakhtar-2018",
-    "urlSlug": "bariakhtar-2018",
-    "title": "Фізика 10 клас (Бар’яхтар, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Фізика",
-    "subjectSlug": "fizyka",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Бар’яхтар"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Фізика» для 10 класу (Бар’яхтар, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Фізика 10 клас Бар’яхтар 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 11445152,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-662",
-    "slug": "khimiia-10-klas-hryhorovych-2018",
-    "urlSlug": "hryhorovych-2018",
-    "title": "Хімія 10 клас (Григорович, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Хімія",
-    "subjectSlug": "khimiia",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Григорович"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Хімія» для 10 класу (Григорович, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Хімія 10 клас Григорович 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 6013403,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-663",
-    "slug": "khimiia-10-klas-popel-2018",
-    "urlSlug": "popel-2018",
-    "title": "Хімія 10 клас (Попель, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Хімія",
-    "subjectSlug": "khimiia",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Попель"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Хімія» для 10 класу (Попель, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Хімія 10 клас Попель 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 4216993,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-664",
-    "slug": "khimiia-10-klas-savchyn-2018",
-    "urlSlug": "savchyn-2018",
-    "title": "Хімія 10 клас (Савчин, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Хімія",
-    "subjectSlug": "khimiia",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Савчин"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Хімія» для 10 класу (Савчин, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Хімія 10 клас Савчин 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 9365037,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-10-665",
-    "slug": "khimiia-10-klas-yaroshenko-2018",
-    "urlSlug": "yaroshenko-2018",
-    "title": "Хімія 10 клас (Ярошенко, 2018)",
-    "type": "TEXTBOOK",
-    "subjectName": "Хімія",
-    "subjectSlug": "khimiia",
-    "gradeNumbers": [
-      10
-    ],
-    "authorNames": [
-      "Ярошенко"
-    ],
-    "year": 2018,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Хімія» для 10 класу (Ярошенко, 2018). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Хімія 10 клас Ярошенко 2018 в pdf форматі.pdf",
-    "fileSizeBytes": 6654234,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-666",
-    "slug": "alhebra-11-klas-ister-2019",
-    "urlSlug": "ister-2019",
-    "title": "Алгебра 11 клас (Істер, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Алгебра",
-    "subjectSlug": "alhebra",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Істер"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Алгебра» для 11 класу (Істер, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Алгебра 11 клас Істер 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 12510128,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-667",
-    "slug": "alhebra-11-klas-merzliak-2019-pohlyblene",
-    "urlSlug": "merzliak-2019-pohlyblene",
-    "title": "Алгебра 11 клас (Мерзляк, 2019, поглиблене)",
-    "type": "TEXTBOOK",
-    "subjectName": "Алгебра",
-    "subjectSlug": "alhebra",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Мерзляк"
-    ],
-    "year": 2019,
-    "part": "поглиблене",
-    "description": "Офіційний шкільний підручник «Алгебра» для 11 класу (Мерзляк, 2019, поглиблене). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Алгебра 11 клас Мерзляк 2019 поглиблене в pdf форматі.pdf",
-    "fileSizeBytes": 6809833,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-668",
-    "slug": "alhebra-11-klas-merzliak-2019",
-    "urlSlug": "merzliak-2019",
-    "title": "Алгебра 11 клас (Мерзляк, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Алгебра",
-    "subjectSlug": "alhebra",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Мерзляк"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Алгебра» для 11 класу (Мерзляк, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Алгебра 11 клас Мерзляк 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 7417819,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-669",
-    "slug": "anhliiska-mova-11-klas-burenko-2019",
-    "urlSlug": "burenko-2019",
-    "title": "Англійська мова 11 клас (Буренко, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Буренко"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 11 класу (Буренко, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова 11 клас Буренко 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 15064847,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-670",
-    "slug": "anhliiska-mova-11-klas-karpiuk-2019",
-    "urlSlug": "karpiuk-2019",
-    "title": "Англійська мова 11 клас (Карпюк, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Англійська мова",
-    "subjectSlug": "anhliiska-mova",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Карпюк"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Англійська мова» для 11 класу (Карпюк, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Англійська мова 11 клас Карпюк 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 20172005,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-671",
-    "slug": "astronomiia-11-klas-pryshliak-2019-prof",
-    "urlSlug": "pryshliak-2019-prof",
-    "title": "Астрономія 11 клас (Пришляк, 2019, Профільний рівень)",
-    "type": "TEXTBOOK",
-    "subjectName": "Астрономія",
-    "subjectSlug": "astronomiia",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Пришляк"
-    ],
-    "year": 2019,
-    "part": "Профільний рівень",
-    "description": "Офіційний шкільний підручник «Астрономія» для 11 класу (Пришляк, 2019, Профільний рівень). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Астрономія 11 клас Пришляк 2019 проф в pdf форматі.pdf",
-    "fileSizeBytes": 8041335,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-672",
-    "slug": "astronomiia-11-klas-pryshliak-2019",
-    "urlSlug": "pryshliak-2019",
-    "title": "Астрономія 11 клас (Пришляк, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Астрономія",
-    "subjectSlug": "astronomiia",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Пришляк"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Астрономія» для 11 класу (Пришляк, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Астрономія 11 клас Пришляк 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 10804062,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-673",
-    "slug": "biolohiia-11-klas-zadorozhnyi-2019-prof",
-    "urlSlug": "zadorozhnyi-2019-prof",
-    "title": "Біологія 11 клас (Задорожний, 2019, Профільний рівень)",
-    "type": "TEXTBOOK",
-    "subjectName": "Біологія",
-    "subjectSlug": "biolohiia",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Задорожний"
-    ],
-    "year": 2019,
-    "part": "Профільний рівень",
-    "description": "Офіційний шкільний підручник «Біологія» для 11 класу (Задорожний, 2019, Профільний рівень). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Біологія 11 клас Задорожний 2019 проф в pdf форматі.pdf",
-    "fileSizeBytes": 17220666,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-674",
-    "slug": "biolohiia-11-klas-sobol-2019",
-    "urlSlug": "sobol-2019",
-    "title": "Біологія 11 клас (Соболь, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Біологія",
-    "subjectSlug": "biolohiia",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Соболь"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Біологія» для 11 класу (Соболь, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Біологія 11 клас Соболь 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 17930619,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-675",
-    "slug": "biolohiia-11-klas-shalamov-2019",
-    "urlSlug": "shalamov-2019",
-    "title": "Біологія 11 клас (Шаламов, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Біологія",
-    "subjectSlug": "biolohiia",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Шаламов"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Біологія» для 11 класу (Шаламов, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Біологія 11 клас Шаламов 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 32622755,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-676",
-    "slug": "vsesvitnia-istoriia-11-klas-hisem-2019-prof",
-    "urlSlug": "hisem-2019-prof",
-    "title": "Всесвітня історія 11 клас (Гісем, 2019, Профільний рівень)",
-    "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Гісем"
-    ],
-    "year": 2019,
-    "part": "Профільний рівень",
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 11 класу (Гісем, 2019, Профільний рівень). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Всесвітня історія 11 клас Гісем 2019 проф в pdf форматі.pdf",
-    "fileSizeBytes": 18998252,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-677",
-    "slug": "vsesvitnia-istoriia-11-klas-hisem-2019-stand",
-    "urlSlug": "hisem-2019-stand",
-    "title": "Всесвітня історія 11 клас (Гісем, 2019, Рівень стандарту)",
-    "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Гісем"
-    ],
-    "year": 2019,
-    "part": "Рівень стандарту",
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 11 класу (Гісем, 2019, Рівень стандарту). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Всесвітня історія 11 клас Гісем 2019 станд в pdf форматі.pdf",
-    "fileSizeBytes": 7796265,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-678",
-    "slug": "vsesvitnia-istoriia-11-klas-shchupak-2019-riven-standartu",
-    "urlSlug": "shchupak-2019-riven-standartu",
-    "title": "Всесвітня історія 11 клас (Щупак, 2019, (рівень стандарту))",
-    "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Щупак"
-    ],
-    "year": 2019,
-    "part": "(рівень стандарту)",
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 11 класу (Щупак, 2019, (рівень стандарту)). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Всесвітня історія 11 клас Щупак 2019 (рівень стандарту) в pdf форматі.pdf",
-    "fileSizeBytes": 5035022,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-679",
-    "slug": "vsesvitnia-istoriia-11-klas-shchupak-2024-riven-standartu",
-    "urlSlug": "shchupak-2024-riven-standartu",
-    "title": "Всесвітня історія 11 клас (Щупак, 2024, (рівень стандарту))",
-    "type": "TEXTBOOK",
-    "subjectName": "Всесвітня історія",
-    "subjectSlug": "vsesvitnia-istoriia",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Щупак"
-    ],
-    "year": 2024,
-    "part": "(рівень стандарту)",
-    "description": "Офіційний шкільний підручник «Всесвітня історія» для 11 класу (Щупак, 2024, (рівень стандарту)). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Всесвітня історія 11 клас Щупак 2024 (рівень стандарту).pdf",
-    "fileSizeBytes": 15536441,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-680",
-    "slug": "heohrafiia-11-klas-kobernik-2019",
-    "urlSlug": "kobernik-2019",
-    "title": "Географія 11 клас (Кобернік, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Географія",
-    "subjectSlug": "heohrafiia",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Кобернік"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Географія» для 11 класу (Кобернік, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Географія 11 клас Кобернік 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 19477959,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-681",
-    "slug": "heometriia-11-klas-ister-2019",
-    "urlSlug": "ister-2019",
-    "title": "Геометрія 11 клас (Істер, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Геометрія",
-    "subjectSlug": "heometriia",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Істер"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Геометрія» для 11 класу (Істер, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Геометрія 11 клас Істер 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 20226712,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-682",
-    "slug": "heometriia-11-klas-merzliak-2019-pohlyblene",
-    "urlSlug": "merzliak-2019-pohlyblene",
-    "title": "Геометрія 11 клас (Мерзляк, 2019, поглиблене)",
-    "type": "TEXTBOOK",
-    "subjectName": "Геометрія",
-    "subjectSlug": "heometriia",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Мерзляк"
-    ],
-    "year": 2019,
-    "part": "поглиблене",
-    "description": "Офіційний шкільний підручник «Геометрія» для 11 класу (Мерзляк, 2019, поглиблене). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Геометрія 11 клас Мерзляк 2019 поглиблене в pdf форматі.pdf",
-    "fileSizeBytes": 5195856,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-683",
-    "slug": "heometriia-11-klas-merzliak-2019",
-    "urlSlug": "merzliak-2019",
-    "title": "Геометрія 11 клас (Мерзляк, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Геометрія",
-    "subjectSlug": "heometriia",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Мерзляк"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Геометрія» для 11 класу (Мерзляк, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Геометрія 11 клас Мерзляк 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 4320289,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-684",
-    "slug": "ekonomika-11-klas-krupska-2019",
-    "urlSlug": "krupska-2019",
-    "title": "Економіка 11 клас (Крупська, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Економіка",
-    "subjectSlug": "ekonomika",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Крупська"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Економіка» для 11 класу (Крупська, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Економіка 11 клас Крупська 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 8750838,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-685",
-    "slug": "zarubizhna-literatura-11-klas-isaieva-2019",
-    "urlSlug": "isaieva-2019",
-    "title": "Зарубіжна література 11 клас (Ісаєва, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Зарубіжна література",
-    "subjectSlug": "zarubizhna-literatura",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Ісаєва"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Зарубіжна література» для 11 класу (Ісаєва, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Зарубіжна література 11 клас Ісаєва 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 9478676,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-686",
-    "slug": "zarubizhna-literatura-11-klas-kovbasenko-2019",
-    "urlSlug": "kovbasenko-2019",
-    "title": "Зарубіжна література 11 клас (Ковбасенко, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Зарубіжна література",
-    "subjectSlug": "zarubizhna-literatura",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Ковбасенко"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Зарубіжна література» для 11 класу (Ковбасенко, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Зарубіжна література 11 клас Ковбасенко 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 12152470,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-687",
-    "slug": "zakhyst-vitchyzny-11-klas-hudyma-2019",
-    "urlSlug": "hudyma-2019",
-    "title": "Захист Вітчизни 11 клас (Гудима, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Захист Вітчизни",
-    "subjectSlug": "zakhyst-vitchyzny",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Гудима"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Захист Вітчизни» для 11 класу (Гудима, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Захист Вітчизни 11 клас Гудима 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 13946666,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-688",
-    "slug": "informatyka-11-klas-rudenko-2019",
-    "urlSlug": "rudenko-2019",
-    "title": "Інформатика 11 клас (Руденко, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Інформатика",
-    "subjectSlug": "informatyka",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Руденко"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Інформатика» для 11 класу (Руденко, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Інформатика 11 клас Руденко 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 19929757,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-689",
-    "slug": "istoriia-ukrainy-11-klas-vlasov-2019-profilnyi-riven",
-    "urlSlug": "vlasov-2019-profilnyi-riven",
-    "title": "Історія України 11 клас (Власов, 2019, (профільний рівень))",
-    "type": "TEXTBOOK",
-    "subjectName": "Історія України",
-    "subjectSlug": "istoriia-ukrainy",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Власов"
-    ],
-    "year": 2019,
-    "part": "(профільний рівень)",
-    "description": "Офіційний шкільний підручник «Історія України» для 11 класу (Власов, 2019, (профільний рівень)). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Історія України 11 клас Власов 2019 (профільний рівень) в pdf форматі.pdf",
-    "fileSizeBytes": 31520071,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-690",
-    "slug": "istoriia-ukrainy-11-klas-vlasov-2024-profilnyi-riven",
-    "urlSlug": "vlasov-2024-profilnyi-riven",
-    "title": "Історія України 11 клас (Власов, 2024, (профільний рівень))",
-    "type": "TEXTBOOK",
-    "subjectName": "Історія України",
-    "subjectSlug": "istoriia-ukrainy",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Власов"
-    ],
-    "year": 2024,
-    "part": "(профільний рівень)",
-    "description": "Офіційний шкільний підручник «Історія України» для 11 класу (Власов, 2024, (профільний рівень)). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Завантажити підручник Історія України 11 клас Власов 2024 (профільний рівень).pdf",
-    "fileSizeBytes": 16579492,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-691",
-    "slug": "istoriia-ukrainy-11-klas-hisem-2019-stand",
-    "urlSlug": "hisem-2019-stand",
-    "title": "Історія України 11 клас (Гісем, 2019, Рівень стандарту)",
-    "type": "TEXTBOOK",
-    "subjectName": "Історія України",
-    "subjectSlug": "istoriia-ukrainy",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Гісем"
-    ],
-    "year": 2019,
-    "part": "Рівень стандарту",
-    "description": "Офіційний шкільний підручник «Історія України» для 11 класу (Гісем, 2019, Рівень стандарту). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Історії України 11 клас Гісем 2019 станд в pdf форматі.pdf",
-    "fileSizeBytes": 4638434,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-692",
-    "slug": "matematyka-11-klas-bevz-2019",
-    "urlSlug": "bevz-2019",
-    "title": "Математика 11 клас (Бевз, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Бевз"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 11 класу (Бевз, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 11 клас Бевз 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 5498345,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-693",
-    "slug": "matematyka-11-klas-ister-2019",
-    "urlSlug": "ister-2019",
-    "title": "Математика 11 клас (Істер, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Істер"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 11 класу (Істер, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 11 клас Істер 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 8910763,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-694",
-    "slug": "matematyka-11-klas-merzliak-2019",
-    "urlSlug": "merzliak-2019",
-    "title": "Математика 11 клас (Мерзляк, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Математика",
-    "subjectSlug": "matematyka",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Мерзляк"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Математика» для 11 класу (Мерзляк, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Математика 11 клас Мерзляк 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 4472668,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-695",
-    "slug": "nimetska-mova-11-klas-sotnykova-2019-11-y-rik",
-    "urlSlug": "sotnykova-2019-11-y-rik",
-    "title": "Німецька мова 11 клас (Сотникова, 2019, 11-й рік навчання)",
-    "type": "TEXTBOOK",
-    "subjectName": "Німецька мова",
-    "subjectSlug": "nimetska-mova",
-    "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Сотникова"
-    ],
-    "year": 2019,
-    "part": "11-й рік навчання",
-    "description": "Офіційний шкільний підручник «Німецька мова» для 11 класу (Сотникова, 2019, 11-й рік навчання). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Німецька мова 11 клас Сотникова 2019 11-й рік в pdf форматі.pdf",
-    "fileSizeBytes": 8524712,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-696",
-    "slug": "pravoznavstvo-11-klas-narovlianskyi-2019",
-    "urlSlug": "narovlianskyi-2019",
-    "title": "Правознавство 11 клас (Наровлянський, 2019)",
+    "id": "book-9-608",
+    "slug": "pravoznavstvo-9-klas-narovlianskyi-2026-z-vsho",
+    "urlSlug": "narovlianskyi-2026-z-vsho",
+    "title": "Правознавство 9 клас (Наровлянський, 2026, з ВШО)",
     "type": "TEXTBOOK",
     "subjectName": "Правознавство",
     "subjectSlug": "pravoznavstvo",
     "gradeNumbers": [
-      11
+      9
     ],
     "authorNames": [
       "Наровлянський"
     ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Правознавство» для 11 класу (Наровлянський, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Правознавство 11 клас Наровлянський 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 5532776,
+    "year": 2026,
+    "part": "з ВШО",
+    "description": "Офіційний шкільний підручник «Правознавство» для 9 класу (Наровлянський, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Правознавство 9 клас Наровлянський 2026 з ВШО.pdf",
+    "fileSizeBytes": 26541424,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-11-697",
-    "slug": "ukrainska-literatura-11-klas-avramenko-2019",
-    "urlSlug": "avramenko-2019",
-    "title": "Українська література 11 клас (Авраменко, 2019)",
+    "id": "book-9-609",
+    "slug": "pryrodnychi-nauky-9-klas-mandrenko-2026",
+    "urlSlug": "mandrenko-2026-2",
+    "title": "Природничі науки 9 клас (Мандренко, 2026)",
+    "type": "TEXTBOOK",
+    "subjectName": "Природничі науки",
+    "subjectSlug": "pryrodnychi-nauky",
+    "gradeNumbers": [
+      9
+    ],
+    "authorNames": [
+      "Мандренко"
+    ],
+    "year": 2026,
+    "part": null,
+    "description": "Офіційний шкільний підручник «Природничі науки» для 9 класу (Мандренко, 2026). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Природничі науки 9 клас Мандренко 2026.pdf",
+    "fileSizeBytes": 54649761,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-9-610",
+    "slug": "tekhnolohii-9-klas-tereshchuk-2026-z-vsho",
+    "urlSlug": "tereshchuk-2026-z-vsho",
+    "title": "Технології 9 клас (Терещук, 2026, з ВШО)",
+    "type": "TEXTBOOK",
+    "subjectName": "Технології",
+    "subjectSlug": "tekhnolohii",
+    "gradeNumbers": [
+      9
+    ],
+    "authorNames": [
+      "Терещук"
+    ],
+    "year": 2026,
+    "part": "з ВШО",
+    "description": "Офіційний шкільний підручник «Технології» для 9 класу (Терещук, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Технології 9 клас Терещук 2026 з ВШО.pdf",
+    "fileSizeBytes": 32493309,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-9-613",
+    "slug": "ukrainska-literatura-9-klas-avramenko-2026-z-vsho",
+    "urlSlug": "avramenko-2026-z-vsho",
+    "title": "Українська література 9 клас (Авраменко, 2026, з ВШО)",
     "type": "TEXTBOOK",
     "subjectName": "Українська література",
     "subjectSlug": "ukrainska-literatura",
     "gradeNumbers": [
-      11
+      9
     ],
     "authorNames": [
       "Авраменко"
     ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Українська література» для 11 класу (Авраменко, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська література 11 клас Авраменко 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 9890112,
+    "year": 2026,
+    "part": "з ВШО",
+    "description": "Офіційний шкільний підручник «Українська література» для 9 класу (Авраменко, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Українська література 9 клас Авраменко 2026 з ВШО.pdf",
+    "fileSizeBytes": 35344606,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-11-698",
-    "slug": "ukrainska-mova-11-klas-avramenko-2019",
-    "urlSlug": "avramenko-2019",
-    "title": "Українська мова 11 клас (Авраменко, 2019)",
+    "id": "book-9-614",
+    "slug": "ukrainska-literatura-9-klas-zabolotnyi-2026-z-vsho",
+    "urlSlug": "zabolotnyi-2026-z-vsho",
+    "title": "Українська література 9 клас (Заболотний, 2026, з ВШО)",
     "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
+    "subjectName": "Українська література",
+    "subjectSlug": "ukrainska-literatura",
     "gradeNumbers": [
-      11
-    ],
-    "authorNames": [
-      "Авраменко"
-    ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Українська мова» для 11 класу (Авраменко, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 11 клас Авраменко 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 3676043,
-    "gdzCount": 0,
-    "viewsCount": 0
-  },
-  {
-    "id": "book-11-699",
-    "slug": "ukrainska-mova-11-klas-zabolotnyi-2019",
-    "urlSlug": "zabolotnyi-2019",
-    "title": "Українська мова 11 клас (Заболотний, 2019)",
-    "type": "TEXTBOOK",
-    "subjectName": "Українська мова",
-    "subjectSlug": "ukrainska-mova",
-    "gradeNumbers": [
-      11
+      9
     ],
     "authorNames": [
       "Заболотний"
     ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Українська мова» для 11 класу (Заболотний, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Українська мова 11 клас Заболотний 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 4891833,
+    "year": 2026,
+    "part": "з ВШО",
+    "description": "Офіційний шкільний підручник «Українська література» для 9 класу (Заболотний, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Українська література 9 клас Заболотний 2026 з ВШО.pdf",
+    "fileSizeBytes": 10139434,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-11-700",
-    "slug": "fizyka-11-klas-bariakhtar-2019",
-    "urlSlug": "bariakhtar-2019",
-    "title": "Фізика 11 клас (Бар'яхтар, 2019)",
+    "id": "book-9-612",
+    "slug": "ukrainska-literatura-9-klas-avramenko-2022",
+    "urlSlug": "avramenko-2022-2",
+    "title": "Українська література 9 клас (Авраменко, 2022)",
     "type": "TEXTBOOK",
-    "subjectName": "Фізика",
-    "subjectSlug": "fizyka",
+    "subjectName": "Українська література",
+    "subjectSlug": "ukrainska-literatura",
     "gradeNumbers": [
-      11
+      9
     ],
     "authorNames": [
-      "Бар'яхтар"
+      "Авраменко"
     ],
-    "year": 2019,
+    "year": 2022,
     "part": null,
-    "description": "Офіційний шкільний підручник «Фізика» для 11 класу (Бар'яхтар, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Фізика 11 клас Бар'яхтар 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 11817271,
+    "description": "Офіційний шкільний підручник «Українська література» для 9 класу (Авраменко, 2022). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Українська література 9 клас Авраменко 2022 в pdf форматі.pdf",
+    "fileSizeBytes": 11155611,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-11-701",
-    "slug": "khimiia-11-klas-hryhorovych-2019",
-    "urlSlug": "hryhorovych-2019",
-    "title": "Хімія 11 клас (Григорович, 2019)",
+    "id": "book-9-616",
+    "slug": "ukrainska-mova-9-klas-avramenko-2026-z-vsho",
+    "urlSlug": "avramenko-2026-z-vsho",
+    "title": "Українська мова 9 клас (Авраменко, 2026, з ВШО)",
     "type": "TEXTBOOK",
-    "subjectName": "Хімія",
-    "subjectSlug": "khimiia",
+    "subjectName": "Українська мова",
+    "subjectSlug": "ukrainska-mova",
     "gradeNumbers": [
-      11
+      9
     ],
     "authorNames": [
-      "Григорович"
+      "Авраменко"
     ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Хімія» для 11 класу (Григорович, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Хімія 11 клас Григорович 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 13085746,
+    "year": 2026,
+    "part": "з ВШО",
+    "description": "Офіційний шкільний підручник «Українська мова» для 9 класу (Авраменко, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Українська мова 9 клас Авраменко 2026 з ВШО.pdf",
+    "fileSizeBytes": 97978113,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-11-702",
-    "slug": "khimiia-11-klas-popel-2019",
-    "urlSlug": "popel-2019",
-    "title": "Хімія 11 клас (Попель, 2019)",
+    "id": "book-9-619",
+    "slug": "ukrainska-mova-9-klas-zabolotnyi-2026-z-vsho",
+    "urlSlug": "zabolotnyi-2026-z-vsho",
+    "title": "Українська мова 9 клас (Заболотний, 2026, з ВШО)",
     "type": "TEXTBOOK",
-    "subjectName": "Хімія",
-    "subjectSlug": "khimiia",
+    "subjectName": "Українська мова",
+    "subjectSlug": "ukrainska-mova",
     "gradeNumbers": [
-      11
+      9
     ],
     "authorNames": [
-      "Попель"
+      "Заболотний"
     ],
-    "year": 2019,
-    "part": null,
-    "description": "Офіційний шкільний підручник «Хімія» для 11 класу (Попель, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Хімія 11 клас Попель 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 9994283,
+    "year": 2026,
+    "part": "з ВШО",
+    "description": "Офіційний шкільний підручник «Українська мова» для 9 класу (Заболотний, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Українська мова 9 клас Заболотний 2026 з ВШО.pdf",
+    "fileSizeBytes": 22899188,
     "gdzCount": 0,
     "viewsCount": 0
   },
   {
-    "id": "book-11-703",
-    "slug": "khimiia-11-klas-yaroshenko-2019",
-    "urlSlug": "yaroshenko-2019",
-    "title": "Хімія 11 клас (Ярошенко, 2019)",
+    "id": "book-9-618",
+    "slug": "ukrainska-mova-9-klas-zabolotnyi-2022",
+    "urlSlug": "zabolotnyi-2022-2",
+    "title": "Українська мова 9 клас (Заболотний, 2022)",
     "type": "TEXTBOOK",
-    "subjectName": "Хімія",
-    "subjectSlug": "khimiia",
+    "subjectName": "Українська мова",
+    "subjectSlug": "ukrainska-mova",
     "gradeNumbers": [
-      11
+      9
     ],
     "authorNames": [
-      "Ярошенко"
+      "Заболотний"
     ],
-    "year": 2019,
+    "year": 2022,
     "part": null,
-    "description": "Офіційний шкільний підручник «Хімія» для 11 класу (Ярошенко, 2019). Доступний для читання онлайн та завантаження у PDF.",
-    "fileName": "Скачати підручник Хімія 11 клас Ярошенко 2019 в pdf форматі.pdf",
-    "fileSizeBytes": 14324363,
+    "description": "Офіційний шкільний підручник «Українська мова» для 9 класу (Заболотний, 2022). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Українська мова 9 клас Заболотний 2022 в pdf форматі.pdf",
+    "fileSizeBytes": 37329528,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-9-559",
+    "slug": "vsesvitnia-istoriia-9-klas-hisem-2026",
+    "urlSlug": "hisem-2026",
+    "title": "Всесвітня історія 9 клас (Гісем, 2026)",
+    "type": "TEXTBOOK",
+    "subjectName": "Всесвітня історія",
+    "subjectSlug": "vsesvitnia-istoriia",
+    "gradeNumbers": [
+      9
+    ],
+    "authorNames": [
+      "Гісем"
+    ],
+    "year": 2026,
+    "part": null,
+    "description": "Офіційний шкільний підручник «Всесвітня історія» для 9 класу (Гісем, 2026). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Всесвітня історія 9 клас Гісем 2026.pdf",
+    "fileSizeBytes": 88449547,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-9-562",
+    "slug": "vsesvitnia-istoriia-9-klas-shchupak-2026-z-vsho",
+    "urlSlug": "shchupak-2026-z-vsho",
+    "title": "Всесвітня історія 9 клас (Щупак, 2026, з ВШО)",
+    "type": "TEXTBOOK",
+    "subjectName": "Всесвітня історія",
+    "subjectSlug": "vsesvitnia-istoriia",
+    "gradeNumbers": [
+      9
+    ],
+    "authorNames": [
+      "Щупак"
+    ],
+    "year": 2026,
+    "part": "з ВШО",
+    "description": "Офіційний шкільний підручник «Всесвітня історія» для 9 класу (Щупак, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Всесвітня історія 9 клас Щупак 2026 з ВШО.pdf",
+    "fileSizeBytes": 76476948,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-9-563",
+    "slug": "vsesvitnia-istoriia-9-klas-shchupak-2026",
+    "urlSlug": "shchupak-2026",
+    "title": "Всесвітня історія 9 клас (Щупак, 2026)",
+    "type": "TEXTBOOK",
+    "subjectName": "Всесвітня історія",
+    "subjectSlug": "vsesvitnia-istoriia",
+    "gradeNumbers": [
+      9
+    ],
+    "authorNames": [
+      "Щупак"
+    ],
+    "year": 2026,
+    "part": null,
+    "description": "Офіційний шкільний підручник «Всесвітня історія» для 9 класу (Щупак, 2026). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Всесвітня історія 9 клас Щупак 2026.pdf",
+    "fileSizeBytes": 79725309,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-9-578",
+    "slug": "zarubizhna-literatura-9-klas-milianovska-2026-z-vsho",
+    "urlSlug": "milianovska-2026-z-vsho",
+    "title": "Зарубіжна література 9 клас (Міляновська, 2026, з ВШО)",
+    "type": "TEXTBOOK",
+    "subjectName": "Зарубіжна література",
+    "subjectSlug": "zarubizhna-literatura",
+    "gradeNumbers": [
+      9
+    ],
+    "authorNames": [
+      "Міляновська"
+    ],
+    "year": 2026,
+    "part": "з ВШО",
+    "description": "Офіційний шкільний підручник «Зарубіжна література» для 9 класу (Міляновська, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Зарубіжна література 9 клас Міляновська 2026 з ВШО.pdf",
+    "fileSizeBytes": 18719696,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-9-581",
+    "slug": "zarubizhna-literatura-9-klas-nikolenko-2026-z-vsho",
+    "urlSlug": "nikolenko-2026-z-vsho",
+    "title": "Зарубіжна література 9 клас (Ніколенко, 2026, з ВШО)",
+    "type": "TEXTBOOK",
+    "subjectName": "Зарубіжна література",
+    "subjectSlug": "zarubizhna-literatura",
+    "gradeNumbers": [
+      9
+    ],
+    "authorNames": [
+      "Ніколенко"
+    ],
+    "year": 2026,
+    "part": "з ВШО",
+    "description": "Офіційний шкільний підручник «Зарубіжна література» для 9 класу (Ніколенко, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Зарубіжна література 9 клас Ніколенко 2026 з ВШО.pdf",
+    "fileSizeBytes": 13339721,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-9-582",
+    "slug": "zarubizhna-literatura-9-klas-nikolenko-2026",
+    "urlSlug": "nikolenko-2026",
+    "title": "Зарубіжна література 9 клас (Ніколенко, 2026)",
+    "type": "TEXTBOOK",
+    "subjectName": "Зарубіжна література",
+    "subjectSlug": "zarubizhna-literatura",
+    "gradeNumbers": [
+      9
+    ],
+    "authorNames": [
+      "Ніколенко"
+    ],
+    "year": 2026,
+    "part": null,
+    "description": "Офіційний шкільний підручник «Зарубіжна література» для 9 класу (Ніколенко, 2026). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Зарубіжна література 9 клас Ніколенко 2026.pdf",
+    "fileSizeBytes": 13407572,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-9-577",
+    "slug": "zarubizhna-literatura-9-klas-milianovska-2022",
+    "urlSlug": "milianovska-2022",
+    "title": "Зарубіжна література 9 клас (Міляновська, 2022)",
+    "type": "TEXTBOOK",
+    "subjectName": "Зарубіжна література",
+    "subjectSlug": "zarubizhna-literatura",
+    "gradeNumbers": [
+      9
+    ],
+    "authorNames": [
+      "Міляновська"
+    ],
+    "year": 2022,
+    "part": null,
+    "description": "Офіційний шкільний підручник «Зарубіжна література» для 9 класу (Міляновська, 2022). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Зарубіжна література 9 клас Міляновська 2022 в pdf форматі.pdf",
+    "fileSizeBytes": 8552830,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-9-583",
+    "slug": "zdorovia-bezpeka-ta-dobrobut-9-klas-vorontsova-2026-z-vsho",
+    "urlSlug": "vorontsova-2026-z-vsho",
+    "title": "Здоров'я, безпека та добробут 9 клас (Воронцова, 2026, з ВШО)",
+    "type": "TEXTBOOK",
+    "subjectName": "Здоров'я, безпека та добробут",
+    "subjectSlug": "zdorovia-bezpeka-ta-dobrobut",
+    "gradeNumbers": [
+      9
+    ],
+    "authorNames": [
+      "Воронцова"
+    ],
+    "year": 2026,
+    "part": "з ВШО",
+    "description": "Офіційний шкільний підручник «Здоров'я, безпека та добробут» для 9 класу (Воронцова, 2026, з ВШО). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Здоров’я, безпека та добробут 9 клас Воронцова 2026 з ВШО.pdf",
+    "fileSizeBytes": 38669071,
+    "gdzCount": 0,
+    "viewsCount": 0
+  },
+  {
+    "id": "book-9-584",
+    "slug": "zdorovia-bezpeka-ta-dobrobut-9-klas-shyian-2026",
+    "urlSlug": "shyian-2026",
+    "title": "Здоров'я, безпека та добробут 9 клас (Шиян, 2026)",
+    "type": "TEXTBOOK",
+    "subjectName": "Здоров'я, безпека та добробут",
+    "subjectSlug": "zdorovia-bezpeka-ta-dobrobut",
+    "gradeNumbers": [
+      9
+    ],
+    "authorNames": [
+      "Шиян"
+    ],
+    "year": 2026,
+    "part": null,
+    "description": "Офіційний шкільний підручник «Здоров'я, безпека та добробут» для 9 класу (Шиян, 2026). Доступний для читання онлайн та завантаження у PDF.",
+    "fileName": "Завантажити підручник Здоров’я, безпека та добробут 9 клас Шиян 2026.pdf",
+    "fileSizeBytes": 20040438,
     "gdzCount": 0,
     "viewsCount": 0
   }

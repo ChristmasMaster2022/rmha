@@ -2,6 +2,12 @@ import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
 import { verifyPassword } from "@/lib/auth/password";
 import {
+  checkLoginRateLimit,
+  clearLoginAttempts,
+  getClientIp,
+  recordFailedLogin,
+} from "@/lib/auth/rate-limit";
+import {
   createUserSessionToken,
   USER_SESSION_COOKIE_NAME,
   USER_SESSION_TTL_SECONDS,
@@ -31,6 +37,16 @@ export async function POST(request: NextRequest) {
   }
 
   const email = parsed.data.email.toLowerCase();
+  const rateKey = `user-login:${getClientIp(request)}:${email}`;
+  const rate = await checkLoginRateLimit(rateKey);
+  if (!rate.allowed) {
+    return NextResponse.json(
+      {
+        error: `Забагато невдалих спроб. Повторіть через ${Math.ceil(rate.retryAfterSeconds / 60)} хв.`,
+      },
+      { status: 429 }
+    );
+  }
 
   try {
     const user = await withDbTimeout(
@@ -38,11 +54,18 @@ export async function POST(request: NextRequest) {
       1500
     );
     if (!user || !(await verifyPassword(parsed.data.password, user.passwordHash))) {
+      const nextRate = await recordFailedLogin(rateKey);
       return NextResponse.json(
-        { error: "Невірний email або пароль" },
-        { status: 401 }
+        {
+          error: nextRate.allowed
+            ? "Невірний email або пароль"
+            : "Акаунт тимчасово заблоковано на 15 хвилин через перевищення спроб входу",
+        },
+        { status: nextRate.allowed ? 401 : 429 }
       );
     }
+
+    await clearLoginAttempts(rateKey);
 
     const token = createUserSessionToken({
       sub: user.id,

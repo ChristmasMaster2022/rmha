@@ -5,6 +5,25 @@ import { findPdfFileByBookSlug } from "@/lib/catalog";
 
 export const runtime = "nodejs";
 
+function isAllowedPdfHost(urlString: string): boolean {
+  try {
+    const u = new URL(urlString);
+    if (u.protocol !== "https:") return false;
+    const allowed = new Set<string>(["pub-19c818fb7b514e2d8a3293912ad5e0da.r2.dev"]);
+    const envPublic = process.env.S3_PUBLIC_URL?.trim();
+    if (envPublic) {
+      try {
+        allowed.add(new URL(envPublic).hostname);
+      } catch {
+        // ignore invalid env URL
+      }
+    }
+    return allowed.has(u.hostname);
+  } catch {
+    return false;
+  }
+}
+
 export async function GET(
   request: NextRequest,
   context: { params: Promise<{ slug: string }> }
@@ -18,8 +37,8 @@ export async function GET(
 
   const { book, localPath } = result;
 
-  // Якщо PDF розміщений на зовнішньому CDN / S3 / R2
-  if (!localPath && book.pdfUrl && /^https?:\/\//i.test(book.pdfUrl)) {
+  // Якщо PDF розміщений на дозволеному CDN / S3 / R2
+  if (!localPath && book.pdfUrl && isAllowedPdfHost(book.pdfUrl)) {
     return NextResponse.redirect(book.pdfUrl, 302);
   }
 

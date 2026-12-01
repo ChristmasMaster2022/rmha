@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/public/breadcrumbs";
 import { GdzGrid } from "@/components/public/gdz-grid";
+import { SubjectPageBackdrop } from "@/components/public/subject-page-backdrop";
 import { SubjectPatternBackground } from "@/components/public/subject-pattern-bg";
 import { getBookDetail } from "@/lib/catalog";
 
@@ -39,7 +40,8 @@ export default async function BookGdzIndexPage({
     book.unsectionedTasks.length;
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-6 animate-m3-up">
+      <SubjectPageBackdrop subjectSlug={book.subjectSlug} color={book.subjectColor} />
       <Breadcrumbs
         items={[
           { label: "Головна", href: "/" },
@@ -50,20 +52,20 @@ export default async function BookGdzIndexPage({
         ]}
       />
 
-      <div className="relative overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-6 shadow-xs">
+      <div className="relative overflow-hidden rounded-[28px] border border-[var(--border)] bg-[var(--surface)]/95 p-5 sm:p-6 shadow-xs backdrop-blur-xs">
         <SubjectPatternBackground subjectSlug={book.subjectSlug} color={book.subjectColor} subtle />
         <div className="relative z-10 flex flex-wrap items-center justify-between gap-3">
           <div>
-            <h1 className="text-2xl font-bold tracking-tight">ГДЗ · {book.title}</h1>
+            <h1 className="text-2xl font-extrabold tracking-tight">ГДЗ · {book.title}</h1>
             <p className="mt-1 text-sm text-[var(--text-muted)]">
               {totalTasks > 0
                 ? `Доступно розв'язків: ${totalTasks}`
-                : "Розв'язки до цієї книги ще готуються"}
+                : "Скоро буде! Розв'язки до цієї книги ще готуються"}
             </p>
           </div>
           <Link
             href={bookPath}
-            className="tap-target inline-flex items-center gap-1.5 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-4 text-xs font-semibold hover:border-[var(--accent)]"
+            className="tap-target m3-pill-btn inline-flex items-center gap-1.5 border border-[var(--border)] bg-[var(--surface)] px-4 text-xs font-bold hover:border-[var(--accent)]"
           >
             <ArrowLeft className="h-4 w-4" aria-hidden="true" />
             На сторінку книги

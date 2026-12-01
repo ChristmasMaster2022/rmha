@@ -4,7 +4,7 @@ import {
   type SubjectPatternVariant,
 } from "@/lib/subject-patterns";
 
-function renderPatternTiles(variant: SubjectPatternVariant) {
+export function renderPatternTiles(variant: SubjectPatternVariant) {
   switch (variant) {
     case "math":
       return (

@@ -11,7 +11,7 @@ export default async function PublicLayout({ children }: { children: React.React
   const grades = await getGradesWithCounts();
 
   return (
-    <div className="flex min-h-screen flex-col bg-[var(--bg)] text-[var(--text)]">
+    <div className="relative z-0 flex min-h-screen flex-col bg-transparent text-[var(--text)] pb-24 md:pb-0">
       <SiteHeader />
       <div className="mx-auto flex w-full max-w-7xl flex-1 flex-col lg:flex-row gap-6 px-4 py-5 sm:py-8">
         <GradesSidebar grades={grades} />
