@@ -123,7 +123,7 @@ export default async function GradePage({
             <h2 className="mb-3 text-lg font-extrabold tracking-tight">
               Книги {grade.number} класу ({topBooks.total})
             </h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4">
               {topBooks.books.map((book) => (
                 <BookCard key={book.slug} book={book} />
               ))}

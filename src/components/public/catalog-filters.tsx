@@ -13,33 +13,48 @@ interface CatalogFiltersProps {
   currentSort?: string;
 }
 
+interface FilterOption {
+  value: string;
+  label: string;
+}
+
 function FilterSelect({
   ariaLabel,
   value,
+  options,
   onChange,
   className = "",
-  children,
 }: {
   ariaLabel: string;
   value: string;
+  options: FilterOption[];
   onChange: (value: string) => void;
   className?: string;
-  children: React.ReactNode;
 }) {
+  const selectedLabel =
+    options.find((o) => o.value === value)?.label ?? options[0]?.label ?? "";
+
   return (
-    <div className={`relative inline-flex items-center ${className}`}>
+    <div className={`relative inline-flex ${className}`}>
+      <div className="inline-flex h-10 items-center gap-2 rounded-full border border-[var(--border)] bg-[var(--surface)] pl-4 pr-3 text-xs sm:text-sm font-semibold text-[var(--text)] transition-colors hover:border-[var(--accent)]">
+        <span className="whitespace-nowrap">{selectedLabel}</span>
+        <ChevronDown
+          className="h-4 w-4 shrink-0 text-[var(--text-muted)]"
+          aria-hidden="true"
+        />
+      </div>
       <select
         aria-label={ariaLabel}
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        className="h-10 cursor-pointer appearance-none rounded-full border border-[var(--border)] bg-[var(--surface)] pl-4 pr-9 text-xs sm:text-sm font-semibold text-[var(--text)] transition-colors hover:border-[var(--accent)]"
+        className="absolute inset-0 h-full w-full cursor-pointer opacity-0"
       >
-        {children}
+        {options.map((opt) => (
+          <option key={opt.value} value={opt.value}>
+            {opt.label}
+          </option>
+        ))}
       </select>
-      <ChevronDown
-        className="pointer-events-none absolute right-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[var(--text-muted)]"
-        aria-hidden="true"
-      />
     </div>
   );
 }
@@ -74,47 +89,54 @@ export function CatalogFilters({
 
   const hasAnyFilter = Boolean(currentType || currentYear || currentAuthor || currentHasGdz);
 
+  const typeOptions: FilterOption[] = [
+    { value: "", label: "Усі типи" },
+    { value: "TEXTBOOK", label: "Підручники" },
+    { value: "WORKBOOK", label: "Робочі зошити" },
+  ];
+
+  const yearOptions: FilterOption[] = [
+    { value: "", label: "Усі роки" },
+    ...availableYears.map((y) => ({ value: String(y), label: `${y} рік` })),
+  ];
+
+  const authorOptions: FilterOption[] = [
+    { value: "", label: "Усі автори" },
+    ...availableAuthors.map((author) => ({ value: author, label: author })),
+  ];
+
+  const sortOptions: FilterOption[] = [
+    { value: "newest", label: "Спочатку новіші" },
+    { value: "title", label: "За назвою" },
+    { value: "popular", label: "За переглядами" },
+  ];
+
   return (
     <div className="rounded-[28px] border border-[var(--border)] bg-[var(--m3-surface-container-low)]/95 p-3.5 sm:p-4 backdrop-blur-xs">
       <div className="flex flex-wrap items-center gap-2.5">
         <FilterSelect
           ariaLabel="Тип книги"
           value={currentType}
+          options={typeOptions}
           onChange={(v) => updateParam("type", v)}
-        >
-          <option value="">Усі типи</option>
-          <option value="TEXTBOOK">Підручники</option>
-          <option value="WORKBOOK">Робочі зошити</option>
-        </FilterSelect>
+        />
 
         {availableYears.length > 0 && (
           <FilterSelect
             ariaLabel="Рік видання"
             value={currentYear}
+            options={yearOptions}
             onChange={(v) => updateParam("year", v)}
-          >
-            <option value="">Усі роки</option>
-            {availableYears.map((y) => (
-              <option key={y} value={String(y)}>
-                {y} рік
-              </option>
-            ))}
-          </FilterSelect>
+          />
         )}
 
         {availableAuthors.length > 1 && (
           <FilterSelect
             ariaLabel="Автор"
             value={currentAuthor}
+            options={authorOptions}
             onChange={(v) => updateParam("author", v)}
-          >
-            <option value="">Усі автори</option>
-            {availableAuthors.map((author) => (
-              <option key={author} value={author}>
-                {author}
-              </option>
-            ))}
-          </FilterSelect>
+          />
         )}
 
         <label className="inline-flex h-10 cursor-pointer items-center gap-2 rounded-full border border-[var(--border)] bg-[var(--surface)] px-4 text-xs sm:text-sm font-semibold text-[var(--text)] transition-colors hover:border-[var(--accent)]">
@@ -130,13 +152,10 @@ export function CatalogFilters({
         <FilterSelect
           ariaLabel="Сортування"
           value={currentSort}
+          options={sortOptions}
           onChange={(v) => updateParam("sort", v)}
           className="sm:ml-auto"
-        >
-          <option value="newest">Спочатку новіші</option>
-          <option value="title">За назвою</option>
-          <option value="popular">За переглядами</option>
-        </FilterSelect>
+        />
 
         {hasAnyFilter && (
           <button
