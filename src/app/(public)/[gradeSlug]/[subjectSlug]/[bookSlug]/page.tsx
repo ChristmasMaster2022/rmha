@@ -52,9 +52,10 @@ export default async function BookDetailPage({
   const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://rmha-one.vercel.app").replace(/\/+$/, "");
 
   return (
-    <div className="space-y-8 animate-m3-up">
+    <>
       <SubjectPageBackdrop subjectSlug={book.subjectSlug} color={book.subjectColor} />
-      <JsonLd
+      <div className="space-y-8 animate-m3-up">
+        <JsonLd
         data={{
           "@context": "https://schema.org",
           "@graph": [
@@ -281,6 +282,7 @@ export default async function BookDetailPage({
           </p>
         </section>
       )}
-    </div>
+      </div>
+    </>
   );
 }

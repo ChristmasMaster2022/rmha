@@ -40,9 +40,10 @@ export default async function BookGdzIndexPage({
     book.unsectionedTasks.length;
 
   return (
-    <div className="space-y-6 animate-m3-up">
+    <>
       <SubjectPageBackdrop subjectSlug={book.subjectSlug} color={book.subjectColor} />
-      <Breadcrumbs
+      <div className="space-y-6 animate-m3-up">
+        <Breadcrumbs
         items={[
           { label: "Головна", href: "/" },
           { label: `${primaryGrade} клас`, href: `/${primaryGrade}-klas` },
@@ -94,6 +95,7 @@ export default async function BookGdzIndexPage({
           </Link>
         </div>
       )}
-    </div>
+      </div>
+    </>
   );
 }

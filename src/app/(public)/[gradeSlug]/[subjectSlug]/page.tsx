@@ -86,9 +86,10 @@ export default async function SubjectPage({
   const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://rmha-one.vercel.app").replace(/\/+$/, "");
 
   return (
-    <div className="space-y-6 animate-m3-up">
+    <>
       <SubjectPageBackdrop subjectSlug={subject.slug} color={subject.color} />
-      <JsonLd
+      <div className="space-y-6 animate-m3-up">
+        <JsonLd
         data={{
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
@@ -182,6 +183,7 @@ export default async function SubjectPage({
           </Link>
         </div>
       )}
-    </div>
+      </div>
+    </>
   );
 }

@@ -49,9 +49,10 @@ export default async function BookGdzTaskPage({
   const bookPath = `/${gradeSlug}/${subjectSlug}/${book.urlSlug}`;
 
   return (
-    <div className="space-y-5 animate-m3-up">
+    <>
       <SubjectPageBackdrop subjectSlug={book.subjectSlug} color={book.subjectColor} />
-      <Breadcrumbs
+      <div className="space-y-5 animate-m3-up">
+        <Breadcrumbs
         items={[
           { label: "Головна", href: "/" },
           { label: `${primaryGrade} клас`, href: `/${primaryGrade}-klas` },
@@ -91,6 +92,7 @@ export default async function BookGdzTaskPage({
         prevTask={prevTask}
         nextTask={nextTask}
       />
-    </div>
+      </div>
+    </>
   );
 }

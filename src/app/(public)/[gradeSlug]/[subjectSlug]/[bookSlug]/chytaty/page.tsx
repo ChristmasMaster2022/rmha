@@ -43,9 +43,10 @@ export default async function ReadBookPage({
   const hasExternalPdf = Boolean(book.pdfUrl && /^https?:\/\//i.test(book.pdfUrl));
 
   return (
-    <div className="space-y-4 animate-m3-up">
+    <>
       <SubjectPageBackdrop subjectSlug={book.subjectSlug} color={book.subjectColor} />
-      <Breadcrumbs
+      <div className="space-y-4 animate-m3-up">
+        <Breadcrumbs
         items={[
           { label: "Головна", href: "/" },
           { label: `${primaryGrade} клас`, href: `/${primaryGrade}-klas` },
@@ -66,6 +67,7 @@ export default async function ReadBookPage({
         pages={pages}
         initialPageParam={Number.isFinite(parsedPage) ? parsedPage : undefined}
       />
-    </div>
+      </div>
+    </>
   );
 }
