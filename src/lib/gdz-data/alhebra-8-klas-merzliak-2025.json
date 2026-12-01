@@ -1,0 +1,1182 @@
+{
+  "bookSlug": "alhebra-8-klas-merzliak-2025",
+  "sections": [
+    {
+      "title": "§ 1. Раціональні вирази · 1. Раціональні дроби",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "1",
+          "bookPage": 10,
+          "textMarkdown": "1) **Цілі вирази** (не містять ділення на вираз зі змінними):\n$\\frac{5x^2}{4} + \\frac{x}{7}$; $\\frac{1}{6}m^3n^5$; $\\frac{m^2 - 3mn}{18}$.\n2) **Дробові вирази** (містять ділення на вираз зі змінними):\n$\\frac{3a^2}{4b^3}$; $\\frac{8}{6n + 1}$; $3a - \\frac{b^2}{c^4}$; $\\frac{t^2 - 6t + 15}{2t}$; $\\frac{x - 2}{x + 2}$; $(y - 4)^3 + \\frac{1}{y}$.\n3) **Раціональні дроби** (дроби вигляду $\\frac{A}{B}$, де $A$ і $B$ — многочлени, причому $B$ містить змінну або є числом):\n$\\frac{3a^2}{4b^3}$; $\\frac{8}{6n + 1}$; $\\frac{t^2 - 6t + 15}{2t}$; $\\frac{x - 2}{x + 2}$; $\\frac{m^2 - 3mn}{18}$."
+        },
+        {
+          "number": "2",
+          "slug": "2",
+          "bookPage": 10,
+          "textMarkdown": "1) При $c = -3$: $\\frac{(-3)^2 - 4 \\cdot (-3)}{2 \\cdot (-3) + 1} = \\frac{9 + 12}{-6 + 1} = \\frac{21}{-5} = -4{,}2$.\n2) При $c = 0$: $\\frac{0^2 - 4 \\cdot 0}{2 \\cdot 0 + 1} = \\frac{0}{1} = 0$.\n**Відповідь:** 1) $-4{,}2$; 2) $0$."
+        },
+        {
+          "number": "3",
+          "slug": "3",
+          "bookPage": 10,
+          "textMarkdown": "1) При $m = -1$, $n = 1$: $\\frac{2(-1) - 1}{3(-1) + 2 \\cdot 1} = \\frac{-2 - 1}{-3 + 2} = \\frac{-3}{-1} = 3$.\n2) При $m = 4$, $n = -5$: $\\frac{2 \\cdot 4 - (-5)}{3 \\cdot 4 + 2(-5)} = \\frac{8 + 5}{12 - 10} = \\frac{13}{2} = 6{,}5$.\n**Відповідь:** 1) $3$; 2) $6{,}5$."
+        },
+        {
+          "number": "4",
+          "slug": "4",
+          "bookPage": 10,
+          "textMarkdown": "1) При $a = -4$: $\\frac{(-4)^2 - 1}{-4 - 5} = \\frac{16 - 1}{-9} = \\frac{15}{-9} = -\\frac{5}{3} = -1\\frac{2}{3}$.\n2) При $x = -5$, $y = 6$: $\\frac{-5 + 3}{6} - \\frac{6}{-5 + 2} = \\frac{-2}{6} - \\frac{6}{-3} = -\\frac{1}{3} + 2 = 1\\frac{2}{3}$.\n**Відповідь:** 1) $-1\\frac{2}{3}$; 2) $1\\frac{2}{3}$."
+        },
+        {
+          "number": "5",
+          "slug": "5",
+          "bookPage": 10,
+          "textMarkdown": "1) $2x - 5$: будь-яке число.\n2) $\\frac{18}{m}$: $m \\ne 0$.\n3) $\\frac{9}{x - 5}$: $x - 5 \\ne 0 \\Rightarrow x \\ne 5$.\n4) $\\frac{x - 5}{9}$: будь-яке число.\n5) $\\frac{2 + y}{1 + y}$: $1 + y \\ne 0 \\Rightarrow y \\ne -1$.\n6) $\\frac{1}{x^2 + 4}$: $x^2 + 4 > 0$ завжди, тому будь-яке число.\n7) $\\frac{5}{x^2 - 4}$: $x^2 - 4 \\ne 0 \\Rightarrow x \\ne -2$ і $x \\ne 2$.\n8) $\\frac{5}{|x| - 4}$: $|x| - 4 \\ne 0 \\Rightarrow |x| \\ne 4 \\Rightarrow x \\ne -4$ і $x \\ne 4$.\n9) $\\frac{2}{x - 2} + \\frac{3x}{x + 1}$: $x - 2 \\ne 0$ і $x + 1 \\ne 0 \\Rightarrow x \\ne 2$ і $x \\ne -1$.\n10) $\\frac{x + 4}{x(x - 6)}$: $x \\ne 0$ і $x \\ne 6$.\n11) $\\frac{x}{|x| + 1}$: $|x| + 1 \\ge 1 > 0$ завжди, тому будь-яке число.\n12) $\\frac{x^2}{(x - 3)(x + 5)}$: $x \\ne 3$ і $x \\ne -5$."
+        },
+        {
+          "number": "6",
+          "slug": "6",
+          "bookPage": 11,
+          "textMarkdown": "1) $y \\ne 0$.\n2) $x + 9 \\ne 0 \\Rightarrow x \\ne -9$.\n3) $m^2 - 9 \\ne 0 \\Rightarrow m \\ne -3$ і $m \\ne 3$.\n4) $|x| - 3 \\ne 0 \\Rightarrow |x| \\ne 3 \\Rightarrow x \\ne -3$ і $x \\ne 3$.\n5) $x - 8 \\ne 0$ і $x - 1 \\ne 0 \\Rightarrow x \\ne 8$ і $x \\ne 1$.\n6) $(x + 2)(x - 10) \\ne 0 \\Rightarrow x \\ne -2$ і $x \\ne 10$."
+        },
+        {
+          "number": "9",
+          "slug": "9",
+          "bookPage": 11,
+          "textMarkdown": "Час руху по шосе дорівнює $\\frac{a}{75}$ год, по ґрунтовій дорозі — $\\frac{20}{b}$ год.\nЗагальний час: $t = \\frac{a}{75} + \\frac{20}{b}$.\nПри $a = 150$, $b = 40$: $t = \\frac{150}{75} + \\frac{20}{40} = 2 + 0{,}5 = 2{,}5$ (год).\n**Відповідь:** $\\frac{a}{75} + \\frac{20}{b}$; $2{,}5$ год."
+        },
+        {
+          "number": "10",
+          "slug": "10",
+          "bookPage": 11,
+          "textMarkdown": "Зошитів по $m$ грн куплено $\\frac{24}{m}$ шт., а по $14$ грн — $\\frac{n}{14}$ шт.\nРазом: $\\frac{24}{m} + \\frac{n}{14}$.\nПри $m = 8$, $n = 56$: $\\frac{24}{8} + \\frac{56}{14} = 3 + 4 = 7$ (зошитів).\n**Відповідь:** $\\frac{24}{m} + \\frac{n}{14}$; $7$ зошитів."
+        }
+      ]
+    },
+    {
+      "title": "§ 1. Раціональні вирази · 2. Основна властивість раціонального дробу",
+      "tasks": [
+        {
+          "number": "26",
+          "slug": "26",
+          "bookPage": 18,
+          "textMarkdown": "Скоротимо дріб $\\frac{6a^2}{24a}$ на $6a$ ($a \\ne 0$): $\\frac{6a^2}{24a} = \\frac{a}{4}$.\nАле тотожно рівний вираз повинен мати ту саму область допустимих значень ($a \\ne 0$): у дробі $\\frac{12a^3}{48a}$ також $a \\ne 0$, і $\\frac{12a^3}{48a} = \\frac{a^2}{4}$ — ні; перевіримо $\\frac{3a^4}{12a^2} = \\frac{a^2}{4}$ — ні; а у $\\frac{a}{4}$ ОДЗ — усі числа, тоді як у $\\frac{6a^2}{24a}$ $a \\ne 0$.\nЯкщо розглядати тотожність на ОДЗ виразу, то $\\frac{6a^2}{24a} = \\frac{a}{4}$ (варіант 2)).\n**Відповідь:** 2) $\\frac{a}{4}$."
+        },
+        {
+          "number": "27",
+          "slug": "27",
+          "bookPage": 18,
+          "textMarkdown": "1) $\\frac{3m^2}{7m} = \\frac{3m}{7}$ — так (на ОДЗ $m \\ne 0$).\n2) $\\frac{4x^8}{16x^4} = \\frac{x^4}{4} \\ne \\frac{x^2}{4}$ — ні.\n3) $\\frac{8m^2}{9n} = \\frac{8m^2 \\cdot m^3}{9n \\cdot m^3} = \\frac{8m^5}{9nm^3}$ — так (на ОДЗ $n \\ne 0, m \\ne 0$)."
+        },
+        {
+          "number": "28",
+          "slug": "28",
+          "bookPage": 18,
+          "textMarkdown": "1) $\\frac{14a^3}{21a} = \\frac{2a^2}{3}$.\n2) $\\frac{8b^3c^2}{12bc^3} = \\frac{2b^2}{3c}$.\n3) $\\frac{5x}{20x} = \\frac{1}{4}$.\n4) $\\frac{24x^2y^2}{32xy} = \\frac{3xy}{4}$.\n5) $\\frac{4abc}{16ab^4} = \\frac{c}{4b^3}$.\n6) $\\frac{56m^5n^7}{42m^5n^{10}} = \\frac{4}{3n^3}$.\n7) $\\frac{-10n^{10}}{5n^4} = -2n^6$.\n8) $\\frac{3p^4q^6}{-9p^8q^7} = -\\frac{1}{3p^4q}$."
+        },
+        {
+          "number": "29",
+          "slug": "29",
+          "bookPage": 19,
+          "textMarkdown": "1) $6a : (18a^5) = \\frac{6a}{18a^5} = \\frac{1}{3a^4}$.\n2) $16b^7 : (48b^4) = \\frac{16b^7}{48b^4} = \\frac{b^3}{3}$.\n3) $35a^8b^6 : (-49a^6b^8) = \\frac{35a^8b^6}{-49a^6b^8} = -\\frac{5a^2}{7b^2}$."
+        },
+        {
+          "number": "30",
+          "slug": "30",
+          "bookPage": 19,
+          "textMarkdown": "1) $\\frac{3x}{21y} = \\frac{x}{7y}$.\n2) $\\frac{5x^2}{6x} = \\frac{5x}{6}$.\n3) $\\frac{5c^4}{10c^5} = \\frac{1}{2c}$.\n4) $\\frac{2m^4}{m^3} = 2m$.\n5) $\\frac{16ab^4}{40ab^2} = \\frac{2b^2}{5}$.\n6) $\\frac{63x^5y^4}{42x^4y^5} = \\frac{3x}{2y}$.\n7) $\\frac{12a^8}{-42a^2} = -\\frac{2a^6}{7}$.\n8) $\\frac{-13a^5b^5}{26a^4b^3} = -\\frac{ab^2}{2}$."
+        },
+        {
+          "number": "31",
+          "slug": "31",
+          "bookPage": 19,
+          "textMarkdown": "1) $\\frac{-a}{-b} = \\frac{a}{b}$.\n2) $-\\frac{-a}{b} = \\frac{a}{b}$.\n3) $-\\frac{a}{-b} = \\frac{a}{b}$.\n4) $-\\frac{-a}{-b} = -\\frac{a}{b}$."
+        },
+        {
+          "number": "33",
+          "slug": "33",
+          "bookPage": 19,
+          "textMarkdown": "1) $\\frac{a}{b^3} = \\frac{a \\cdot b^2}{b^3 \\cdot b^2} = \\frac{ab^2}{b^5}$.\n2) $\\frac{m}{9n} = \\frac{m \\cdot 3n^3}{9n \\cdot 3n^3} = \\frac{3mn^3}{27n^4}$.\n3) $\\frac{6}{7x^2y} = \\frac{6 \\cdot 5xy}{7x^2y \\cdot 5xy} = \\frac{30xy}{35x^3y^2}$.\n4) $\\frac{5k}{6p^5} = \\frac{5k \\cdot 4p^4c}{6p^5 \\cdot 4p^4c} = \\frac{20kp^4c}{24p^9c}$."
+        },
+        {
+          "number": "35",
+          "slug": "35",
+          "bookPage": 19,
+          "textMarkdown": "1) $\\frac{a(x + 2)}{b(x + 2)} = \\frac{a}{b}$.\n2) $\\frac{4(a - 6)^2}{(a - 6)^3} = \\frac{4}{a - 6}$.\n3) $\\frac{c^3(c - 4)^5}{c^6(c - 4)^3} = \\frac{(c - 4)^2}{c^3}$.\n4) $\\frac{2a + 2b}{7(a + b)} = \\frac{2(a + b)}{7(a + b)} = \\frac{2}{7}$.\n5) $\\frac{7x - 21y}{5x - 15y} = \\frac{7(x - 3y)}{5(x - 3y)} = \\frac{7}{5} = 1{,}4$.\n6) $\\frac{4a - 20b}{12ab} = \\frac{4(a - 5b)}{12ab} = \\frac{a - 5b}{3ab}$.\n7) $\\frac{6x + 12}{6x} = \\frac{6(x + 2)}{6x} = \\frac{x + 2}{x}$.\n8) $\\frac{a - 5b}{a^2 - 5ab} = \\frac{a - 5b}{a(a - 5b)} = \\frac{1}{a}$.\n9) $\\frac{y^2 - 25}{10 + 2y} = \\frac{(y - 5)(y + 5)}{2(y + 5)} = \\frac{y - 5}{2}$.\n10) $\\frac{a^2 + 4a + 4}{9a + 18} = \\frac{(a + 2)^2}{9(a + 2)} = \\frac{a + 2}{9}$.\n11) $\\frac{c^2 - 6c + 9}{c^2 - 9} = \\frac{(c - 3)^2}{(c - 3)(c + 3)} = \\frac{c - 3}{c + 3}$.\n12) $\\frac{m^3 + 1}{m^2 - m + 1} = \\frac{(m + 1)(m^2 - m + 1)}{m^2 - m + 1} = m + 1$."
+        }
+      ]
+    },
+    {
+      "title": "§ 1. Раціональні вирази · 3. Додавання і віднімання раціональних дробів з однаковими знаменниками",
+      "tasks": [
+        {
+          "number": "63",
+          "slug": "63",
+          "bookPage": 25,
+          "textMarkdown": "1) $\\frac{x}{6} + \\frac{y}{6} = \\frac{x + y}{6}$.\n2) $\\frac{a}{3} - \\frac{b}{3} = \\frac{a - b}{3}$.\n3) $\\frac{m}{n} + \\frac{4m}{n} = \\frac{5m}{n}$.\n4) $\\frac{6c}{d} - \\frac{2c}{d} = \\frac{4c}{d}$.\n5) $\\frac{m + n}{6} - \\frac{m - 2n}{6} = \\frac{m + n - m + 2n}{6} = \\frac{3n}{6} = \\frac{n}{2}$.\n6) $\\frac{2a - 3b}{6ab} + \\frac{9b - 2a}{6ab} = \\frac{2a - 3b + 9b - 2a}{6ab} = \\frac{6b}{6ab} = \\frac{1}{a}$.\n7) $-\\frac{5c + 4d}{cd} + \\frac{4d + 9c}{cd} = \\frac{-5c - 4d + 4d + 9c}{cd} = \\frac{4c}{cd} = \\frac{4}{d}$.\n8) $\\frac{8m + 3}{10m^2} - \\frac{2m + 3}{10m^2} = \\frac{8m + 3 - 2m - 3}{10m^2} = \\frac{6m}{10m^2} = \\frac{3}{5m}$."
+        },
+        {
+          "number": "64",
+          "slug": "64",
+          "bookPage": 26,
+          "textMarkdown": "1) $\\frac{7k}{18p} - \\frac{4k}{18p} = \\frac{3k}{18p} = \\frac{k}{6p}$.\n2) $\\frac{a - b}{2b} - \\frac{a}{2b} = \\frac{a - b - a}{2b} = -\\frac{b}{2b} = -\\frac{1}{2}$.\n3) $-\\frac{a - 12b}{27a} + \\frac{a + 15b}{27a} = \\frac{-a + 12b + a + 15b}{27a} = \\frac{27b}{27a} = \\frac{b}{a}$.\n4) $\\frac{x - 7y}{xy} - \\frac{x - 4y}{xy} = \\frac{x - 7y - x + 4y}{xy} = -\\frac{3y}{xy} = -\\frac{3}{x}$.\n5) $\\frac{10a + 6b}{11a^3} - \\frac{6b - a}{11a^3} = \\frac{10a + 6b - 6b + a}{11a^3} = \\frac{11a}{11a^3} = \\frac{1}{a^2}$.\n6) $\\frac{x^2 - xy}{x^2y} + \\frac{2xy - 3x^2}{x^2y} = \\frac{-2x^2 + xy}{x^2y} = \\frac{x(y - 2x)}{x^2y} = \\frac{y - 2x}{xy}$."
+        },
+        {
+          "number": "65",
+          "slug": "65",
+          "bookPage": 26,
+          "textMarkdown": "1) $\\frac{a^2 - 9}{a + 3} = \\frac{(a - 3)(a + 3)}{a + 3} = a - 3$.\n2) $\\frac{t - 4}{t^2 - 16} = \\frac{t - 4}{(t - 4)(t + 4)} = \\frac{1}{t + 4}$.\n3) $\\frac{m^2 - 25}{(m - 5)^2} = \\frac{(m - 5)(m + 5)}{(m - 5)^2} = \\frac{m + 5}{m - 5}$.\n4) $\\frac{5x + 9 - (4x + 8)}{x^2 - 1} = \\frac{x + 1}{(x - 1)(x + 1)} = \\frac{1}{x - 1}$.\n5) $\\frac{b^2 + 20b + 100}{b + 10} = \\frac{(b + 10)^2}{b + 10} = b + 10$.\n6) $\\frac{c^2 - (14c - 49)}{c - 7} = \\frac{c^2 - 14c + 49}{c - 7} = \\frac{(c - 7)^2}{c - 7} = c - 7$."
+        },
+        {
+          "number": "66",
+          "slug": "66",
+          "bookPage": 26,
+          "textMarkdown": "1) $\\frac{c^2 - 81}{c - 9} = \\frac{(c - 9)(c + 9)}{c - 9} = c + 9$.\n2) $\\frac{a^2 - 36}{(a - 6)^2} = \\frac{(a - 6)(a + 6)}{(a - 6)^2} = \\frac{a + 6}{a - 6}$.\n3) $\\frac{3x + 5 - (2x + 7)}{x^2 - 4} = \\frac{x - 2}{(x - 2)(x + 2)} = \\frac{1}{x + 2}$.\n4) $\\frac{y^2 - (4y - 4)}{y - 2} = \\frac{(y - 2)^2}{y - 2} = y - 2$."
+        },
+        {
+          "number": "67",
+          "slug": "67",
+          "bookPage": 26,
+          "textMarkdown": "1) $\\frac{a + b}{c - 7} - \\frac{a}{c - 7} = \\frac{b}{c - 7}$.\n2) $\\frac{5m}{m - n} - \\frac{5n}{m - n} = \\frac{5(m - n)}{m - n} = 5$.\n3) $\\frac{2x - 4y}{x - 3y} + \\frac{4x - 14y}{x - 3y} = \\frac{6x - 18y}{x - 3y} = \\frac{6(x - 3y)}{x - 3y} = 6$.\n4) $\\frac{81b^2}{9b - a} - \\frac{a^2}{9b - a} = \\frac{(9b - a)(9b + a)}{9b - a} = 9b + a$.\n5) $\\frac{t^2}{3t - 6} - \\frac{4}{3t - 6} = \\frac{(t - 2)(t + 2)}{3(t - 2)} = \\frac{t + 2}{3}$.\n6) $\\frac{y^2}{y - 1} + \\frac{1 - 2y}{y - 1} = \\frac{y^2 - 2y + 1}{y - 1} = \\frac{(y - 1)^2}{y - 1} = y - 1$."
+        },
+        {
+          "number": "68",
+          "slug": "68",
+          "bookPage": 26,
+          "textMarkdown": "1) $\\frac{x}{y - 1} - \\frac{2}{y - 1} = \\frac{x - 2}{y - 1}$.\n2) $\\frac{3c}{c - d} - \\frac{3d}{c - d} = \\frac{3(c - d)}{c - d} = 3$.\n3) $\\frac{3m + 2n}{2m - 3n} + \\frac{m - 8n}{2m - 3n} = \\frac{4m - 6n}{2m - 3n} = \\frac{2(2m - 3n)}{2m - 3n} = 2$.\n4) $\\frac{b^2}{2b - 14} - \\frac{49}{2b - 14} = \\frac{(b - 7)(b + 7)}{2(b - 7)} = \\frac{b + 7}{2}$."
+        },
+        {
+          "number": "69",
+          "slug": "69",
+          "bookPage": 26,
+          "textMarkdown": "1) $\\frac{a^2 - 48}{a - 8} - \\frac{16}{a - 8} = \\frac{a^2 - 64}{a - 8} = \\frac{(a - 8)(a + 8)}{a - 8} = a + 8$.\nПри $a = 32$: $32 + 8 = 40$.\n2) $\\frac{c^2 + 3c + 7}{c^3 - 8} - \\frac{c + 3}{c^3 - 8} = \\frac{c^2 + 2c + 4}{(c - 2)(c^2 + 2c + 4)} = \\frac{1}{c - 2}$.\nПри $c = -3$: $\\frac{1}{-3 - 2} = -\\frac{1}{5} = -0{,}2$.\n**Відповідь:** 1) $40$; 2) $-0{,}2$."
+        }
+      ]
+    },
+    {
+      "title": "§ 1. Раціональні вирази · 4. Додавання і віднімання раціональних дробів з різними знаменниками",
+      "tasks": [
+        {
+          "number": "91",
+          "slug": "91",
+          "bookPage": 31,
+          "textMarkdown": "1) $\\frac{3x + 8x}{12} = \\frac{11x}{12}$.\n2) $\\frac{5b - 2b}{14} = \\frac{3b}{14}$.\n3) $\\frac{3m - 4n}{24}$.\n4) $\\frac{4y - 3x}{xy}$.\n5) $\\frac{3m + 2m}{12n} = \\frac{5m}{12n}$.\n6) $\\frac{3c - d}{3b}$.\n7) $\\frac{a^2b^2 + 1}{ab^4}$.\n8) $\\frac{33b - 2c}{15ab}$.\n9) $\\frac{m^2 + c^2}{abcm}$."
+        },
+        {
+          "number": "92",
+          "slug": "92",
+          "bookPage": 31,
+          "textMarkdown": "1) $\\frac{3x - 2y}{24}$.\n2) $\\frac{16a + 7a}{28} = \\frac{23a}{28}$.\n3) $\\frac{m^2 - n^2}{mn}$.\n4) $\\frac{4x^3 + y^2}{8xy}$.\n5) $\\frac{7p + dk}{cdp}$.\n6) $\\frac{12a - 45bc^3}{70c^5}$."
+        },
+        {
+          "number": "93",
+          "slug": "93",
+          "bookPage": 31,
+          "textMarkdown": "1) $\\frac{3(a + 7) + 4(a - 4)}{36} = \\frac{7a + 5}{36}$.\n2) $\\frac{5(2b - 7c) - 2(3b + 2c)}{30} = \\frac{4b - 39c}{30}$.\n3) $\\frac{y(3x - 2) - x(3y - 1)}{xy} = \\frac{x - 2y}{xy}$.\n4) $\\frac{3(6p + 1) - (2p + 8)}{3p} = \\frac{16p - 5}{3p}$.\n5) $\\frac{5m - n - 2(m - 6n)}{14m} = \\frac{3m + 11n}{14m}$.\n6) $\\frac{y(x + 4) - x(y - 3)}{11xy} = \\frac{3x + 4y}{11xy}$.\n7) $\\frac{c(a + b) + b(a - c)}{abc} = \\frac{ac + ab}{abc} = \\frac{a(b + c)}{abc} = \\frac{b + c}{bc}$.\n8) $\\frac{k(k + 4) - (3k - 4)}{k^2} = \\frac{k^2 + k + 4}{k^2}$.\n9) $\\frac{y(x - y) - x(y - x^2)}{x^3y} = \\frac{x^3 - y^2}{x^3y}$.\n10) $\\frac{c^2(c + d) - d(c^2 - 8d)}{c^3d^4} = \\frac{c^3 + 8d^2}{c^3d^4}$."
+        },
+        {
+          "number": "94",
+          "slug": "94",
+          "bookPage": 32,
+          "textMarkdown": "1) $\\frac{c(9 - 5b) - b(7 - 5c)}{bc} = \\frac{9c - 7b}{bc}$.\n2) $\\frac{6(4d + 7) - 7(d - 6)}{42d} = \\frac{17d + 84}{42d}$.\n3) $\\frac{p(m - n) - m(p - n)}{mnp} = \\frac{mn - np}{mnp} = \\frac{n(m - p)}{mnp} = \\frac{m - p}{mp}$.\n4) $\\frac{a(6a + 2) - (2a + 4)}{a^2b} = \\frac{6a^2 - 4}{a^2b}$.\n5) $\\frac{x^2 - (1 + x^2)}{x^5} = -\\frac{1}{x^5}$.\n6) $\\frac{d(1 - ab) - b(1 - ad)}{abcd} = \\frac{d - b}{abcd}$."
+        },
+        {
+          "number": "95",
+          "slug": "95",
+          "bookPage": 32,
+          "textMarkdown": "1) $\\frac{2(x + 1) + x(3x - 2)}{x(x + 1)} = \\frac{3x^2 + 2}{x(x + 1)}$.\n2) $\\frac{m(m + n) - mn}{n(m + n)} = \\frac{m^2}{n(m + n)}$.\n3) $\\frac{a(a + 3) - 3(a - 3)}{(a - 3)(a + 3)} = \\frac{a^2 + 9}{a^2 - 9}$.\n4) $\\frac{c(3c + 1) - c(3c - 1)}{9c^2 - 1} = \\frac{2c}{9c^2 - 1}$.\n5) $\\frac{x(3y - 2) - x(2y + 1)}{(2y + 1)(3y - 2)} = \\frac{x(y - 3)}{(2y + 1)(3y - 2)}$.\n6) $\\frac{(a - b)(a + b) - b(a - b)}{b(a + b)} = \\frac{a(a - b)}{b(a + b)}$."
+        },
+        {
+          "number": "96",
+          "slug": "96",
+          "bookPage": 32,
+          "textMarkdown": "1) $\\frac{ab + a(a - b)}{b(a - b)} = \\frac{a^2}{b(a - b)}$.\n2) $\\frac{4(x + 2) - x(5x + 4)}{x(x + 2)} = \\frac{8 - 5x^2}{x(x + 2)}$.\n3) $\\frac{b(b + 2) - 2(b - 2)}{b^2 - 4} = \\frac{b^2 + 4}{b^2 - 4}$."
+        },
+        {
+          "number": "97",
+          "slug": "97",
+          "bookPage": 32,
+          "textMarkdown": "1) $\\frac{a - b}{ab(a - b)} = \\frac{1}{ab}$.\n2) $\\frac{5(a - 6) + 30}{a(a - 6)} = \\frac{5a}{a(a - 6)} = \\frac{5}{a - 6}$.\n3) $\\frac{3x - (2x + 2)}{x(x - 2)} = \\frac{x - 2}{x(x - 2)} = \\frac{1}{x}$.\n4) $\\frac{5y - 2y}{10(y + 3)} = \\frac{3y}{10(y + 3)}$.\n5) $\\frac{3(5m + 3) - 2(7m + 4)}{6(m + 1)} = \\frac{m + 1}{6(m + 1)} = \\frac{1}{6}$.\n6) $\\frac{b(c - a) + a(c + b)}{ab(a + b)} = \\frac{c(a + b)}{ab(a + b)} = \\frac{c}{ab}$."
+        },
+        {
+          "number": "98",
+          "slug": "98",
+          "bookPage": 32,
+          "textMarkdown": "1) $\\frac{b + a}{ab(a + b)} = \\frac{1}{ab}$.\n2) $\\frac{4(b + 2) - 8}{b(b + 2)} = \\frac{4b}{b(b + 2)} = \\frac{4}{b + 2}$.\n3) $\\frac{6x - 5x}{30(x + 7)} = \\frac{x}{30(x + 7)}$.\n4) $\\frac{4(4n + 2) - 3(5n + 3)}{12(n - 1)} = \\frac{n - 1}{12(n - 1)} = \\frac{1}{12}$."
+        }
+      ]
+    },
+    {
+      "title": "§ 1. Раціональні вирази · 5. Множення і ділення раціональних дробів. Піднесення раціонального дробу до степеня",
+      "tasks": [
+        {
+          "number": "135",
+          "slug": "135",
+          "bookPage": 42,
+          "textMarkdown": "$\n\\frac{a^3}{c^8} \\cdot \\frac{c^4}{a^3} = \\frac{1}{c^4}.\n$\n**Відповідь:** 3) $\\frac{1}{c^4}$."
+        },
+        {
+          "number": "136",
+          "slug": "136",
+          "bookPage": 43,
+          "textMarkdown": "1) $\\frac{3a^4}{c^2}$.\n2) $\\frac{2ab}{8ab} = \\frac{1}{4}$.\n3) $\\frac{xy^4}{5xyz} = \\frac{y^3}{5z}$.\n4) $\\frac{24mn^6}{16n^2} = \\frac{3mn^4}{2}$.\n5) $\\frac{14m^9n^2}{7m^3} = 2m^6n^2$.\n6) $\\frac{15a^4b^6}{10a^2b^{12}} = \\frac{3a^2}{2b^6}$.\n7) $\\frac{48 \\cdot 51 ab^2c^5}{17 \\cdot 40 a^4c^4} = \\frac{6 \\cdot 3 b^2c}{5a^3} = \\frac{18b^2c}{5a^3}$.\n8) $\\frac{21 \\cdot 39 c^3p}{13 \\cdot 28 c^2p^2} = \\frac{3 \\cdot 3 c}{4p} = \\frac{9c}{4p}$."
+        },
+        {
+          "number": "137",
+          "slug": "137",
+          "bookPage": 43,
+          "textMarkdown": "1) $\\frac{a^2b^2}{b^6a^2} = \\frac{1}{b^4}$.\n2) $\\frac{4m^3k^5}{12k^5} = \\frac{m^3}{3}$.\n3) $\\frac{a \\cdot 2a}{2b} = \\frac{a^2}{b}$.\n4) $\\frac{15x^{12}y^2}{5x^4} = 3x^8y^2$.\n5) $\\frac{11x^3y^5}{33x^7y^8} = \\frac{1}{3x^4y^3}$.\n6) $\\frac{7 \\cdot 27 k^8m^3}{9 \\cdot 56 mk^6p^3} = \\frac{3k^2m^2}{8p^3}$."
+        },
+        {
+          "number": "138",
+          "slug": "138",
+          "bookPage": 43,
+          "textMarkdown": "1) $\\frac{a - b}{3b} \\cdot \\frac{3}{a - b} = \\frac{1}{b}$.\n2) $\\frac{n(2m + n)}{6m} \\cdot \\frac{2m}{n} = \\frac{2m + n}{3}$.\n3) $\\frac{7(a + b)}{b^6} \\cdot \\frac{b^3}{a + b} = \\frac{7}{b^3}$.\n4) $\\frac{32a}{(a - 3)(a + 3)} \\cdot \\frac{a - 3}{8a} = \\frac{4}{a + 3}$.\n5) $\\frac{c - 1}{c + 6} \\cdot \\frac{c + 6}{(c - 1)^2} = \\frac{1}{c - 1}$.\n6) $\\frac{m - 2}{(m - 7)(m + 7)} \\cdot \\frac{m + 7}{m - 2} = \\frac{1}{m - 7}$.\n7) $(a + 4) \\cdot \\frac{a}{2(a + 4)} = \\frac{a}{2}$.\n8) $\\frac{x - 9}{4(x + 2)} \\cdot \\frac{x(x + 2)}{x - 9} = \\frac{x}{4}$.\n9) $\\frac{(2a - 1)^2}{3(a + 1)} \\cdot \\frac{a + 1}{2a - 1} = \\frac{2a - 1}{3}$.\n10) $\\frac{(a - 5)(a + 5)}{4a} \\cdot \\frac{4a^2}{a(a - 5)} = a + 5$."
+        },
+        {
+          "number": "139",
+          "slug": "139",
+          "bookPage": 43,
+          "textMarkdown": "1) $\\frac{3a + b}{4c} \\cdot \\frac{c}{3a + b} = \\frac{1}{4}$.\n2) $\\frac{b(a - b)}{8} \\cdot \\frac{4a}{b^4} = \\frac{a(a - b)}{2b^3}$.\n3) $\\frac{5(x - y)}{x^6} \\cdot \\frac{x^3}{x - y} = \\frac{5}{x^3}$.\n4) $\\frac{18b}{(b - 4)(b + 4)} \\cdot \\frac{b + 4}{3b} = \\frac{6}{b - 4}$.\n5) $\\frac{6}{(m - 3n)(m + 3n)} \\cdot (m - 3n) = \\frac{6}{m + 3n}$.\n6) $\\frac{3(c - 3)}{(3c + 1)^2} \\cdot \\frac{3c + 1}{c - 3} = \\frac{3}{3c + 1}$."
+        },
+        {
+          "number": "140",
+          "slug": "140",
+          "bookPage": 43,
+          "textMarkdown": "$\\frac{3}{c^3} : \\frac{12}{c^9} = \\frac{3}{c^3} \\cdot \\frac{c^9}{12} = \\frac{c^6}{4}$.\n**Відповідь:** 2) $\\frac{c^6}{4}$."
+        }
+      ]
+    },
+    {
+      "title": "§ 1. Раціональні вирази · 6. Тотожні перетворення раціональних виразів",
+      "tasks": [
+        {
+          "number": "165",
+          "slug": "165",
+          "bookPage": 52,
+          "textMarkdown": "1) $\\frac{4a + 3a}{12} \\cdot \\frac{6}{a^2} = \\frac{7a}{12} \\cdot \\frac{6}{a^2} = \\frac{7}{2a}$.\n2) $\\frac{a^2b}{a - b} \\cdot \\frac{a - b}{ab} = a$.\n3) $\\frac{b + a}{b} : \\frac{b - a}{b} = \\frac{a + b}{b - a}$.\n4) $\\frac{a^2 - 2ab + b^2}{b^2} \\cdot \\frac{b}{a - b} = \\frac{(a - b)^2}{b^2} \\cdot \\frac{b}{a - b} = \\frac{a - b}{b}$.\n5) $\\frac{a(a - b)}{(b - 1)(b + 1)} \\cdot \\frac{b + 1}{a} - \\frac{a}{b - 1} = \\frac{a - b - a}{b - 1} = -\\frac{b}{b - 1} = \\frac{b}{1 - b}$.\n6) $\\frac{5(m + n) - 4(m - n)}{(m - n)(m + n)} \\cdot \\frac{m + n}{m + 9n} = \\frac{m + 9n}{m - n} \\cdot \\frac{1}{m + 9n} = \\frac{1}{m - n}$.\n7) $\\frac{x - 2}{x + 2} \\cdot \\frac{x^2 - 2x - x^2}{x - 2} = \\frac{-2x}{x + 2} = -\\frac{2x}{x + 2}$.\n8) $\\frac{x(x + 1)}{4} \\cdot \\frac{4}{x^2} + \\frac{x - 1}{x} = \\frac{x + 1 + x - 1}{x} = \\frac{2x}{x} = 2$.\n9) $\\frac{6c^2}{(c - 1)(c + 1)} : \\frac{c}{c - 1} = \\frac{6c^2}{(c - 1)(c + 1)} \\cdot \\frac{c - 1}{c} = \\frac{6c}{c + 1}$.\n10) $\\frac{x(x - y) + y(x + y)}{(x + y)(x - y)} \\cdot \\frac{x(x + y)}{x^2 + y^2} = \\frac{x^2 + y^2}{(x + y)(x - y)} \\cdot \\frac{x(x + y)}{x^2 + y^2} = \\frac{x}{x - y}$."
+        },
+        {
+          "number": "166",
+          "slug": "166",
+          "bookPage": 52,
+          "textMarkdown": "1) $\\frac{xy + x}{y} : \\frac{xy - x}{y} = \\frac{x(y + 1)}{y} \\cdot \\frac{y}{x(y - 1)} = \\frac{y + 1}{y - 1}$.\n2) $\\frac{a(a - b) + b(a + b)}{b(a - b)} \\cdot \\frac{ab^2}{a^2 + b^2} = \\frac{a^2 + b^2}{b(a - b)} \\cdot \\frac{ab^2}{a^2 + b^2} = \\frac{ab}{a - b}$.\n3) $\\frac{m - m + 1}{m - 1} \\cdot \\frac{n(m - 1)}{m} = \\frac{n}{m}$.\n4) $\\frac{a^2 - b^2}{ab} \\cdot \\frac{4ab}{a - b} = 4(a + b)$.\n5) $\\frac{a}{b} - \\frac{(a - b)(a + b)}{b^2} \\cdot \\frac{b}{a + b} = \\frac{a}{b} - \\frac{a - b}{b} = \\frac{b}{b} = 1$.\n6) $\\frac{7x}{x + 2} - \\frac{x - 8}{3(x + 2)} \\cdot \\frac{84}{x(x - 8)} = \\frac{7x}{x + 2} - \\frac{28}{x(x + 2)} = \\frac{7(x^2 - 4)}{x(x + 2)} = \\frac{7(x - 2)}{x}$.\n7) $\\frac{a^2 + 3a - 9a + 9}{a + 3} \\cdot \\frac{a + 3}{a(a - 3)} = \\frac{(a - 3)^2}{a(a - 3)} = \\frac{a - 3}{a}$.\n8) $\\frac{a(a + 8) - 8(a + 2)}{(a + 2)(a + 8)} \\cdot \\frac{a(a + 8)}{a - 4} = \\frac{a^2 - 16}{a + 2} \\cdot \\frac{a}{a - 4} = \\frac{a(a + 4)}{a + 2}$."
+        },
+        {
+          "number": "167",
+          "slug": "167",
+          "bookPage": 53,
+          "textMarkdown": "1) $\\frac{a + 2}{(a - 1)^2} \\cdot \\frac{3(a - 1)}{(a - 2)(a + 2)} - \\frac{3}{a - 2} = \\frac{3}{(a - 1)(a - 2)} - \\frac{3(a - 1)}{(a - 1)(a - 2)} = \\frac{6 - 3a}{(a - 1)(a - 2)} = \\frac{3(2 - a)}{(a - 1)(a - 2)} = \\frac{3}{1 - a}$.\n2) $\\frac{b(b + 3)}{b(b^2 + 9)} \\cdot \\frac{(b - 3)^2 + (b + 3)^2}{(b + 3)(b - 3)} = \\frac{2(b^2 + 9)}{(b^2 + 9)(b - 3)} = \\frac{2}{b - 3}$.\n3) $\\frac{(3c + 1)^2 - (3c - 1)^2}{(3c - 1)(3c + 1)} \\cdot \\frac{2(3c + 1)}{2c} = \\frac{12c}{(3c - 1)c} = \\frac{12}{3c - 1}$.\n4) $\\left(\\frac{1}{(a - 2b)^2} + \\frac{1}{(a - 2b)(a + 2b)}\\right) \\cdot \\frac{(a - 2b)(a + 2b)}{2a} = \\frac{a + 2b + a - 2b}{(a - 2b)^2(a + 2b)} \\cdot \\frac{(a - 2b)(a + 2b)}{2a} = \\frac{1}{a - 2b}$.\n5) $\\left(\\frac{a - 8}{(a - 5)^2} - \\frac{a}{(a - 5)(a + 5)}\\right) \\cdot \\frac{(a - 5)^2}{a - 20} = \\frac{(a - 8)(a + 5) - a(a - 5)}{(a - 5)^2(a + 5)} \\cdot \\frac{(a - 5)^2}{a - 20} = \\frac{2a - 40}{(a + 5)(a - 20)} = \\frac{2}{a + 5}$.\n6) $\\left(\\frac{2x + 1}{(x + 3)^2} - \\frac{x - 2}{x(x + 3)}\\right) \\cdot \\frac{x(x - 3)(x + 3)}{x^2 + 6} = \\frac{x(2x + 1) - (x - 2)(x + 3)}{x(x + 3)^2} \\cdot \\frac{x(x - 3)(x + 3)}{x^2 + 6} = \\frac{x^2 + 6}{x + 3} \\cdot \\frac{x - 3}{x^2 + 6} = \\frac{x - 3}{x + 3}$."
+        },
+        {
+          "number": "168",
+          "slug": "168",
+          "bookPage": 53,
+          "textMarkdown": "1) $\\frac{b + 4}{(b - 3)^2} \\cdot \\frac{2(b - 3)}{(b - 4)(b + 4)} - \\frac{2}{b - 4} = \\frac{2}{(b - 3)(b - 4)} - \\frac{2(b - 3)}{(b - 3)(b - 4)} = \\frac{2(4 - b)}{(b - 3)(b - 4)} = \\frac{2}{3 - b}$.\n2) $\\frac{(m - 1)^2 - (m + 1)^2}{m^2 - 1} \\cdot \\frac{m^2 - 1}{4m} = \\frac{-4m}{4m} = -1$.\n3) $\\frac{2x}{(x - y)(x + y)} : \\left(\\frac{1}{(x + y)^2} + \\frac{1}{(x - y)(x + y)}\\right) = \\frac{2x}{(x - y)(x + y)} : \\frac{2x}{(x + y)^2(x - y)} = x + y$.\n4) $\\left(\\frac{2a - 3}{(a - 2)^2} - \\frac{a - 1}{a(a - 2)}\\right) \\cdot \\frac{a(a - 2)(a + 2)}{a^2 - 2} = \\frac{a(2a - 3) - (a - 1)(a - 2)}{a(a - 2)^2} \\cdot \\frac{a(a - 2)(a + 2)}{a^2 - 2} = \\frac{a^2 - 2}{a - 2} \\cdot \\frac{a + 2}{a^2 - 2} = \\frac{a + 2}{a - 2}$."
+        },
+        {
+          "number": "169",
+          "slug": "169",
+          "bookPage": 53,
+          "textMarkdown": "1) $\\frac{15 - (x + 7)(x - 7)}{x - 7} \\cdot \\frac{-(x - 7)}{(x - 8)^2} = \\frac{-(64 - x^2)}{(x - 8)^2} = \\frac{(x - 8)(x + 8)}{(x - 8)^2} = \\frac{x + 8}{x - 8}$.\n2) $\\frac{a^2 - 8a + 16}{a - 3} : \\frac{2a(a - 4)}{a - 3} = \\frac{(a - 4)^2}{2a(a - 4)} = \\frac{a - 4}{2a}$.\n3) $\\frac{b^2 + 2ab + a^2}{ab^2} \\cdot \\frac{ab}{(a - b)(a + b)} - \\frac{2}{a - b} = \\frac{a + b}{b(a - b)} - \\frac{2b}{b(a - b)} = \\frac{a - b}{b(a - b)} = \\frac{1}{b}$.\n4) $\\frac{a(a + 1) - a(a - 1) + a^2 + 1}{a^2 - 1} \\cdot \\frac{(a - 1)^2}{a(a + 1)} = \\frac{(a + 1)^2}{a + 1} \\cdot \\frac{a - 1}{a(a + 1)} = \\frac{a - 1}{a}$.\n5) $\\frac{(x + 2y)^2 - (x - 2y)^2 - 16y^2}{x^2 - 4y^2} \\cdot \\frac{x + 2y}{4y} = \\frac{8xy - 16y^2}{(x - 2y)(x + 2y)} \\cdot \\frac{x + 2y}{4y} = \\frac{8y(x - 2y)}{4y(x - 2y)} = 2$.\n6) $\\frac{(3a - 8)(a + 2) + (a^2 - 2a + 4) - (4a - 28)}{(a + 2)(a^2 - 2a + 4)} \\cdot \\frac{(a - 2)(a + 2)}{4} = \\frac{4a^2 - 8a + 16}{(a + 2)(a^2 - 2a + 4)} \\cdot \\frac{(a - 2)(a + 2)}{4} = \\frac{4(a^2 - 2a + 4)}{a^2 - 2a + 4} \\cdot \\frac{a - 2}{4} = a - 2$."
+        }
+      ]
+    },
+    {
+      "title": "§ 1. Раціональні вирази · 7. Рівносильні рівняння. Раціональні рівняння",
+      "tasks": [
+        {
+          "number": "192",
+          "slug": "192",
+          "bookPage": 67,
+          "textMarkdown": "1) $x + 2 = 10 \\Rightarrow x = 8$ і $3x = 24 \\Rightarrow x = 8$ — **рівносильні**.\n2) $-2x = -6 \\Rightarrow x = 3$ і $\\frac{1}{3}x = 1 \\Rightarrow x = 3$ — **рівносильні**.\n3) $x - 5 = 0 \\Rightarrow x = 5$, а $x(x - 5) = 0 \\Rightarrow x = 0$ або $x = 5$ — **не рівносильні**.\n4) $(3x - 12)(x + 2) = 0 \\Rightarrow x = 4$ або $x = -2$; $(0{,}4 - 0{,}1x)(7x + 14) = 0 \\Rightarrow x = 4$ або $x = -2$ — **рівносильні**.\n5) $\\frac{6}{x} = 0$ не має коренів і $x^2 = -4$ не має коренів — **рівносильні**.\n6) $x + 1 = 1 + x$ (корінь — будь-яке число) і $\\frac{x^2 + 1}{x^2 + 1} = 1$ (оскільки $x^2 + 1 \\ne 0$, корінь — будь-яке число) — **рівносильні**."
+        },
+        {
+          "number": "194",
+          "slug": "194",
+          "bookPage": 68,
+          "textMarkdown": "1) $\\frac{x + 5}{x - 3} = 0 \\Leftrightarrow \\begin{cases} x + 5 = 0, \\\\ x - 3 \\ne 0 \\end{cases}$ — система 1) не рівносильна.\n2) **Рівносильні** (правильна умова: чисельник дорівнює 0, знаменник не дорівнює 0).\n3) **Рівносильні** ($x^2 - x = 0$ і $x + 1 \\ne 0$).\n4) **Не рівносильні**."
+        },
+        {
+          "number": "195",
+          "slug": "195",
+          "bookPage": 68,
+          "textMarkdown": "1) $\\begin{cases} x - 8 = 0, \\\\ x - 9 \\ne 0. \\end{cases}$\n2) $\\begin{cases} x + 4 = 0, \\\\ x^2 - 16 \\ne 0. \\end{cases}$\n3) $\\begin{cases} x^2 + 10x + 25 = 0, \\\\ x - 7 \\ne 0. \\end{cases}$"
+        },
+        {
+          "number": "196",
+          "slug": "196",
+          "bookPage": 68,
+          "textMarkdown": "1) $x - 6 = 0, x \\ne 4 \\Rightarrow x = 6$.\n2) $x - 2 = 0, x^2 - 4 \\ne 0 \\Rightarrow x = 2$ не підходить $\\Rightarrow$ **коренів немає**.\n3) $x^2 - 4 = 0, x \\ne 2 \\Rightarrow x = -2$.\n4) $x - 2 \\ne 0 \\Rightarrow x$ — **будь-яке число, крім $2$**.\n5) $\\frac{2(x^2 + 9)}{x^2 + 9} = 2 \\Rightarrow x$ — **будь-яке число**.\n6) $\\frac{3x - 9}{x - 5} = 0 \\Rightarrow 3x = 9 \\Rightarrow x = 3$.\n7) $\\frac{4x - 2}{x + 1} = 0 \\Rightarrow x = 0{,}5$.\n8) $\\frac{5x + 15}{x + 3} = 0 \\Rightarrow x = -3$, але $x + 3 \\ne 0 \\Rightarrow$ **коренів немає**.\n9) $\\frac{2(x + 1) + (x - 1)}{x^2 - 1} = 0 \\Rightarrow 3x + 1 = 0 \\Rightarrow x = -\\frac{1}{3}$.\n10) $3(x + 3) = 4(x - 2) \\Rightarrow 3x + 9 = 4x - 8 \\Rightarrow x = 17$.\n11) $x = 2(x - 6) \\Rightarrow x = 12$.\n12) $(x - 4)(2x - 1) = (2x + 1)(x - 3) \\Rightarrow 2x^2 - 9x + 4 = 2x^2 - 5x - 3 \\Rightarrow 4x = 7 \\Rightarrow x = \\frac{7}{4} = 1{,}75$.\n13) $(x + 8)(x - 2) - 6x = 0 \\Rightarrow x^2 + 6x - 16 - 6x = 0 \\Rightarrow x^2 = 16 \\Rightarrow x = -4; 4$.\n14) $\\frac{2x(x + 5) - (x^2 + 15x)}{x^2 - 25} = 0 \\Rightarrow x^2 - 5x = 0 \\Rightarrow x(x - 5) = 0, x \\ne \\pm 5 \\Rightarrow x = 0$."
+        },
+        {
+          "number": "197",
+          "slug": "197",
+          "bookPage": 68,
+          "textMarkdown": "1) $x^2 - 1 = 0, (x - 1)^2 \\ne 0 \\Rightarrow x = -1$.\n2) $(x - 1)^2 = 0, x^2 - 1 \\ne 0 \\Rightarrow$ **коренів немає**.\n3) $\\frac{-x + 10}{x - 7} = 0 \\Rightarrow x = 10$.\n4) $\\frac{2x + 16}{x + 8} = 0 \\Rightarrow x = -8$, але $x + 8 \\ne 0 \\Rightarrow$ **коренів немає**.\n5) $\\frac{2x - 4 - 3x - 1 + x + 5}{x} = \\frac{0}{x} = 0 \\Rightarrow x$ — **будь-яке число, крім $0$**.\n6) $\\frac{x^2 - 36}{x(x + 6)} = 0 \\Rightarrow x = 6$ ($x \\ne 0, -6$).\n7) $\\frac{2x^2 + 3x + 1 - (x + 1)(2x + 1)}{2x + 1} = 0 \\Rightarrow \\frac{0}{2x + 1} = 0 \\Rightarrow x$ — **будь-яке число, крім $-0{,}5$**.\n8) $\\frac{4(x + 1) - 4(x - 1)}{x^2 - 1} = 1 \\Rightarrow 8 = x^2 - 1 \\Rightarrow x^2 = 9 \\Rightarrow x = -3; 3$."
+        }
+      ]
+    },
+    {
+      "title": "§ 1. Раціональні вирази · 8. Степінь із цілим від’ємним показником",
+      "tasks": [
+        {
+          "number": "220",
+          "slug": "220",
+          "bookPage": 75,
+          "textMarkdown": "$a^{-6} = \\frac{1}{a^6}$.\n**Відповідь:** 3) $\\frac{1}{a^6}$."
+        },
+        {
+          "number": "221",
+          "slug": "221",
+          "bookPage": 75,
+          "textMarkdown": "1) $\\frac{1}{3^8}$; 2) $\\frac{1}{5^6}$; 3) $\\frac{1}{a^9}$; 4) $\\frac{1}{d^3}$; 5) $\\frac{1}{12}$; 6) $\\frac{1}{m}$; 7) $\\frac{1}{(a - b)^2}$; 8) $\\frac{1}{(2x - 3y)^4}$."
+        },
+        {
+          "number": "222",
+          "slug": "222",
+          "bookPage": 75,
+          "textMarkdown": "1) $\\frac{1}{14^4}$; 2) $\\frac{1}{p^{20}}$; 3) $\\frac{1}{m + n}$; 4) $\\frac{1}{(4c - 5d)^{10}}$."
+        },
+        {
+          "number": "223",
+          "slug": "223",
+          "bookPage": 75,
+          "textMarkdown": "1) $7^{-2}$; 2) $x^{-5}$; 3) $c^{-1}$; 4) $m n^{-3}$; 5) $a b^{-1}$; 6) $x^6 y^{-7}$; 7) $(a + b)^5 (c - d)^{-8}$; 8) $(x - y)^2 (x + y)^{-1}$."
+        },
+        {
+          "number": "224",
+          "slug": "224",
+          "bookPage": 76,
+          "textMarkdown": "1) $11^{-11}$; 2) $k^{-4}$; 3) $x^2 y^{-1}$; 4) $m^6 n^{-6}$; 5) $(2x - y)^3 (x - 2y)^{-9}$."
+        },
+        {
+          "number": "227",
+          "slug": "227",
+          "bookPage": 76,
+          "textMarkdown": "1) $0{,}1 = 10^{-1}$; 2) $0{,}01 = 10^{-2}$; 3) $0{,}0001 = 10^{-4}$; 4) $0{,}000001 = 10^{-6}$."
+        },
+        {
+          "number": "229",
+          "slug": "229",
+          "bookPage": 76,
+          "textMarkdown": "1) $\\frac{1}{25}$; 2) $\\frac{1}{16}$; 3) $\\frac{1}{81}$; 4) $\\left(\\frac{1}{5}\\right)^{-3} = 125$; 5) $1$; 6) $1$; 7) $-1$; 8) $1$; 9) $\\left(\\frac{3}{2}\\right)^3 = \\frac{27}{8} = 3\\frac{3}{8}$; 10) $\\left(-\\frac{7}{6}\\right)^{-2} = \\frac{36}{49}$."
+        },
+        {
+          "number": "230",
+          "slug": "230",
+          "bookPage": 76,
+          "textMarkdown": "1) $\\frac{1}{400}$; 2) $\\frac{10}{3} = 3\\frac{1}{3}$; 3) $-\\frac{1}{216}$; 4) $\\frac{49}{16} = 3\\frac{1}{16}$; 5) $-216$; 6) $\\left(\\frac{10}{3}\\right)^{-2} = \\frac{9}{100} = 0{,}09$."
+        },
+        {
+          "number": "231",
+          "slug": "231",
+          "bookPage": 76,
+          "textMarkdown": "1) $\\frac{1}{3} - \\frac{1}{4} = \\frac{1}{12}$.\n2) $\\frac{1}{8} + \\frac{1}{36} = \\frac{9 + 2}{72} = \\frac{11}{72}$.\n3) $\\frac{7}{2} + 1 - \\frac{1}{25} = 4{,}5 - 0{,}04 = 4{,}46$.\n4) $9 \\cdot 10 = 90$.\n5) $4 \\cdot \\frac{1}{4} = 1$.\n6) $\\left(\\frac{1}{2} - \\frac{1}{8} \\cdot 16\\right)^{-1} = \\left(\\frac{1}{2} - 2\\right)^{-1} = \\left(-\\frac{3}{2}\\right)^{-1} = -\\frac{2}{3}$."
+        },
+        {
+          "number": "233",
+          "slug": "233",
+          "bookPage": 76,
+          "textMarkdown": "Стандартний вигляд числа: $a \\cdot 10^n$, де $1 \\le a < 10$.\nТому в стандартному вигляді записано лише число **2) $1{,}2 \\cdot 10^4$**."
+        }
+      ]
+    },
+    {
+      "title": "§ 1. Раціональні вирази · 9. Властивості степеня із цілим показником",
+      "tasks": [
+        {
+          "number": "265",
+          "slug": "265",
+          "bookPage": 85,
+          "textMarkdown": "1) $a^3$; 2) $a^{-3}$; 3) $a^{-7}$; 4) $a^{-8}$; 5) $a^{10}$; 6) $a^{12}$; 7) $a^{12 - 20 + 9} = a$; 8) $a^{-20}$; 9) $a^{48}$; 10) $a^{-8 + 6 + 24} = a^{22}$; 11) $a^{-40}b^{20}c^{-30}$; 12) $a^{-20}b^{14}c^{12}d^{-28}$."
+        },
+        {
+          "number": "267",
+          "slug": "267",
+          "bookPage": 86,
+          "textMarkdown": "1) $9^{-2} = \\frac{1}{81}$.\n2) $10^4 = 10\\,000$.\n3) $3^3 = 27$.\n4) $2^{-9 - 12 + 22} = 2^1 = 2$.\n5) $17^{-48 + 48} = 17^0 = 1$.\n6) $\\frac{6^{-5 - 12}}{6^{-14 - 3}} = \\frac{6^{-17}}{6^{-17}} = 1$.\n7) $\\frac{1}{27} \\cdot \\frac{27}{8} = \\frac{1}{8}$.\n8) $\\left(\\frac{14}{7}\\right)^{-5} = 2^{-5} = \\frac{1}{32}$."
+        },
+        {
+          "number": "268",
+          "slug": "268",
+          "bookPage": 86,
+          "textMarkdown": "1) $6^{-3} = \\frac{1}{216}$.\n2) $7^2 = 49$.\n3) $5^{-7 + 6 + 3} = 5^2 = 25$.\n4) $\\frac{4^{-7 - 15}}{4^{-21}} = 4^{-1} = \\frac{1}{4}$.\n5) $\\left(\\frac{4}{5} \\cdot \\frac{5}{4}\\right)^{-4} = 1^{-4} = 1$.\n6) $\\left(\\frac{1}{2}\\right)^{-2} = 4$."
+        },
+        {
+          "number": "269",
+          "slug": "269",
+          "bookPage": 86,
+          "textMarkdown": "1) $12a^{-7}$.\n2) $\\frac{2}{3}b$.\n3) $16c^{-24}$.\n4) $m^{-1}n^{-1}$.\n5) $a^2$.\n6) $k^{-3}p^{-10}$.\n7) $c^{42}d^{-14}$.\n8) $\\frac{2}{7}a^4b^{-2}$.\n9) $0{,}3c^{-5}$."
+        },
+        {
+          "number": "270",
+          "slug": "270",
+          "bookPage": 86,
+          "textMarkdown": "1) $6a^{-7}b^{-3}$.\n2) $4m^{-2}n^6$.\n3) $4a^{-1}b^4$.\n4) $4a^4$."
+        },
+        {
+          "number": "271",
+          "slug": "271",
+          "bookPage": 86,
+          "textMarkdown": "1) $2^{-9} \\cdot 2^7 = 2^{-2} = \\frac{1}{4}$.\n2) $3^{-6} : 3^{-8} = 3^2 = 9$.\n3) $10^{-4} : 10^{-15} \\cdot 10^{-12} = 10^{-1} = 0{,}1$.\n4) $\\left(\\frac{9}{4}\\right)^{-4} \\cdot \\left(\\frac{2}{3}\\right)^{-9} = \\left(\\frac{3}{2}\\right)^{-8} \\cdot \\left(\\frac{3}{2}\\right)^9 = \\frac{3}{2} = 1{,}5$.\n5) $5^{-8} : (5^3)^{-2} = 5^{-8 + 6} = 5^{-2} = \\frac{1}{25}$.\n6) $\\frac{-6^{-6} \\cdot 6^8}{6^{-15} \\cdot 6^{18}} = \\frac{-6^2}{6^3} = -\\frac{1}{6}$.\n7) $\\frac{2^{-10} \\cdot 3^{-10}}{3^{-8} \\cdot 2^{-12}} = 2^2 \\cdot 3^{-2} = \\frac{4}{9}$.\n8) $\\frac{2^5 \\cdot 7^5 \\cdot 2^{-7}}{2^{-4} \\cdot 7^{-2} \\cdot 7^8} = \\frac{2^{-2} \\cdot 7^5}{2^{-4} \\cdot 7^6} = \\frac{2^2}{7} = \\frac{4}{7}$."
+        },
+        {
+          "number": "272",
+          "slug": "272",
+          "bookPage": 86,
+          "textMarkdown": "1) $3^{-8} \\cdot 3^6 = 3^{-2} = \\frac{1}{9}$.\n2) $2^{-25} : 2^{-24} = 2^{-1} = \\frac{1}{2}$.\n3) $\\left(\\frac{25}{9}\\right)^{-7} \\cdot \\left(\\frac{3}{5}\\right)^{-15} = \\left(\\frac{5}{3}\\right)^{-14} \\cdot \\left(\\frac{5}{3}\\right)^{15} = \\frac{5}{3} = 1\\frac{2}{3}$."
+        }
+      ]
+    },
+    {
+      "title": "§ 1. Раціональні вирази · 10. Функція y = k/x та її графік",
+      "tasks": [
+        {
+          "number": "305",
+          "slug": "305",
+          "bookPage": 96,
+          "textMarkdown": "Час і швидкість обернено пропорційні:\n1) $10 : 2 = 5$ (год);\n2) $10 \\cdot 1{,}2 = 12$ (год).\n**Відповідь:** 1) $5$ год; 2) $12$ год."
+        },
+        {
+          "number": "306",
+          "slug": "306",
+          "bookPage": 96,
+          "textMarkdown": "1) $30 : 1{,}5 = 20$ (см);\n2) $30 \\cdot 3{,}2 = 96$ (см).\n**Відповідь:** 1) $20$ см; 2) $96$ см."
+        },
+        {
+          "number": "307",
+          "slug": "307",
+          "bookPage": 96,
+          "textMarkdown": "1) $40 \\cdot 2{,}6 = 104$ (м);\n2) $40 : 1{,}6 = 25$ (м).\n**Відповідь:** 1) $104$ м; 2) $25$ м."
+        },
+        {
+          "number": "308",
+          "slug": "308",
+          "bookPage": 96,
+          "textMarkdown": "Формула: $t = \\frac{12}{v}$.\n- При $v = 5$: $t = \\frac{12}{5} = 2{,}4$ год.\n- При $t = 3$: $v = \\frac{12}{3} = 4$ км/год.\n- При $v = 2{,}4$: $t = \\frac{12}{2{,}4} = 5$ год.\n- При $t = 3\\frac{1}{3} = \\frac{10}{3}$: $v = 12 : \\frac{10}{3} = 3{,}6$ км/год."
+        },
+        {
+          "number": "309",
+          "slug": "309",
+          "bookPage": 97,
+          "textMarkdown": "Формула: $h = \\frac{48}{S}$.\n- При $S = 16$: $h = 3$ см.\n- При $h = 8$: $S = 6$ см$^2$.\n- При $S = 240$: $h = 0{,}2$ см.\n- При $h = 4{,}8$: $S = 10$ см$^2$."
+        },
+        {
+          "number": "310",
+          "slug": "310",
+          "bookPage": 97,
+          "textMarkdown": "Загальний обсяг роботи: $7 \\cdot 12 = 84$ людино-дні. Щоб виконати за $4$ дні: $84 : 4 = 21$ (робітник).\n**Відповідь:** $21$ робітник."
+        },
+        {
+          "number": "311",
+          "slug": "311",
+          "bookPage": 97,
+          "textMarkdown": "$24 \\cdot 18 : 36 = 12$ (днів).\n**Відповідь:** $12$ днів."
+        },
+        {
+          "number": "312",
+          "slug": "312",
+          "bookPage": 97,
+          "textMarkdown": "Оберненою пропорційністю є функція вигляду $y = \\frac{k}{x}$ ($k \\ne 0$):\n**3)** $y = \\frac{2}{x}$; **4)** $y = -\\frac{1}{x}$; **5)** $y = -\\frac{0{,}8}{x}$; **7)** $y = \\frac{1/2}{x}$; **8)** $y = \\frac{2/3}{x}$."
+        },
+        {
+          "number": "313",
+          "slug": "313",
+          "bookPage": 97,
+          "textMarkdown": "1) При $x = -3$: $y = -8$; при $x = 6$: $y = 4$; при $x = 0{,}2$: $y = 120$.\n2) При $y = 12$: $x = 2$; при $y = -6$: $x = -4$; при $y = 100$: $x = 0{,}24$."
+        },
+        {
+          "number": "314",
+          "slug": "314",
+          "bookPage": 97,
+          "textMarkdown": "1) При $x = -4$: $y = 9$; при $x = 0{,}9$: $y = -40$; при $x = 18$: $y = -2$.\n2) При $y = 6$: $x = -6$; при $y = -0{,}3$: $x = 120$; при $y = 8$: $x = -4{,}5$."
+        },
+        {
+          "number": "315",
+          "slug": "315",
+          "bookPage": 97,
+          "textMarkdown": "Графіком функції $y = -\\frac{8}{x}$ є гіпербола, розташована у II та IV чвертях (контрольні точки: $(-8; 1), (-4; 2), (-2; 4), (-1; 8), (1; -8), (2; -4), (4; -2), (8; -1)$).\n1) При $x = 4$: $y = -2$; при $x = -1$: $y = 8$.\n2) При $y = 2$: $x = -4$; при $y = -8$: $x = 1$.\n3) $y > 0$ при $x < 0$."
+        }
+      ]
+    },
+    {
+      "title": "§ 2. Квадратні корені. Дійсні числа · 11. Функція y = x^2 та її графік",
+      "tasks": [
+        {
+          "number": "343",
+          "slug": "343",
+          "bookPage": 111,
+          "textMarkdown": "1) При $x = -6$: $y = 36$; при $x = 0{,}8$: $y = 0{,}64$; при $x = -1{,}2$: $y = 1{,}44$; при $x = 150$: $y = 22\\,500$.\n2) $x^2 = 49 \\Rightarrow x = \\pm 7$; $x^2 = 0 \\Rightarrow x = 0$; $x^2 = 2500 \\Rightarrow x = \\pm 50$; $x^2 = 0{,}04 \\Rightarrow x = \\pm 0{,}2$."
+        },
+        {
+          "number": "344",
+          "slug": "344",
+          "bookPage": 111,
+          "textMarkdown": "1) $A(-8; 64)$: $(-8)^2 = 64$ — **проходить**.\n2) $B(-9; -81)$: $(-9)^2 = 81 \\ne -81$ — **не проходить**.\n3) $C(0{,}5; 2{,}5)$: $0{,}5^2 = 0{,}25 \\ne 2{,}5$ — **не проходить**.\n4) $D(0{,}1; 0{,}01)$: $0{,}1^2 = 0{,}01$ — **проходить**."
+        },
+        {
+          "number": "345",
+          "slug": "345",
+          "bookPage": 111,
+          "textMarkdown": "$x^2 = 4x - 4 \\Rightarrow x^2 - 4x + 4 = 0 \\Rightarrow (x - 2)^2 = 0 \\Rightarrow x = 2$, $y = 2^2 = 4$.\n**Відповідь:** $(2; 4)$."
+        },
+        {
+          "number": "346",
+          "slug": "346",
+          "bookPage": 111,
+          "textMarkdown": "1) $x^2 = x - 1$: парабола $y = x^2$ і пряма $y = x - 1$ не перетинаються $\\Rightarrow$ **коренів немає**.\n2) $x^2 = 2x + 3$: точки перетину $(-1; 1)$ і $(3; 9)$ $\\Rightarrow$ $x = -1$ або $x = 3$.\n3) $x^2 = \\frac{8}{x}$: парабола $y = x^2$ і гіпербола $y = \\frac{8}{x}$ перетинаються в точці $(2; 4)$ $\\Rightarrow$ $x = 2$."
+        },
+        {
+          "number": "347",
+          "slug": "347",
+          "bookPage": 111,
+          "textMarkdown": "1) $x^2 = -4x - 3$: перетин $y = x^2$ і $y = -4x - 3$ у точках $(-3; 9)$ та $(-1; 1)$ $\\Rightarrow$ $x = -3$ або $x = -1$.\n2) $x^2 = 3x - 5$: парабола $y = x^2$ і пряма $y = 3x - 5$ не перетинаються $\\Rightarrow$ **коренів немає**.\n3) $x^2 = -\\frac{1}{x}$: перетин $y = x^2$ і $y = -\\frac{1}{x}$ у точці $(-1; 1)$ $\\Rightarrow$ $x = -1$."
+        },
+        {
+          "number": "348",
+          "slug": "348",
+          "bookPage": 111,
+          "textMarkdown": "1) $y = x^2$ і $y = 2$: **2 розв’язки**.\n2) $y = x^2$ і $y = -2$: **розв’язків немає** (0).\n3) $y = x^2$ і $y = x + 6$: **2 розв’язки** ($x = -2$ і $x = 3$).\n4) $y = x^2$ і $y = 2 - 0{,}4x$: **2 розв’язки**."
+        }
+      ]
+    },
+    {
+      "title": "§ 2. Квадратні корені. Дійсні числа · 12. Квадратні корені. Арифметичний квадратний корінь",
+      "tasks": [
+        {
+          "number": "370",
+          "slug": "370",
+          "bookPage": 119,
+          "textMarkdown": "Квадратний корінь із $16$: $4$ і $-4$; арифметичний: $4$.\nІз $1$: $1$ і $-1$; арифметичний: $1$.\nІз $0$: $0$; арифметичний: $0$."
+        },
+        {
+          "number": "371",
+          "slug": "371",
+          "bookPage": 119,
+          "textMarkdown": "1) $\\sqrt{25} = 5$ — **правильно** ($5 \\ge 0, 5^2 = 25$).\n2) $\\sqrt{0} = 0$ — **правильно**.\n3) $\\sqrt{36} = -6$ — **неправильно** (арифметичний корінь невід’ємний).\n4) $\\sqrt{0{,}4} = 0{,}2$ — **неправильно** ($0{,}2^2 = 0{,}04 \\ne 0{,}4$).\n5) $\\sqrt{0{,}81} = 0{,}9$ — **правильно** ($0{,}9^2 = 0{,}81$).\n6) $\\sqrt{10} = 100$ — **неправильно** ($100^2 = 10\\,000 \\ne 10$)."
+        },
+        {
+          "number": "372",
+          "slug": "372",
+          "bookPage": 119,
+          "textMarkdown": "1) $3$; 2) $7$; 3) $10$; 4) $15$; 5) $0{,}5$; 6) $0{,}1$; 7) $1{,}1$; 8) $1{,}4$; 9) $20$; 10) $60$; 11) $\\frac{1}{8}$; 12) $\\frac{2}{3}$; 13) $\\sqrt{\\frac{25}{16}} = \\frac{5}{4} = 1{,}25$; 14) $\\sqrt{\\frac{81}{25}} = \\frac{9}{5} = 1{,}8$; 15) $0{,}02$; 16) $0{,}005$."
+        },
+        {
+          "number": "373",
+          "slug": "373",
+          "bookPage": 120,
+          "textMarkdown": "1) $6$; 2) $8$; 3) $12$; 4) $0{,}2$; 5) $0{,}7$; 6) $1{,}3$; 7) $50$; 8) $100$; 9) $\\frac{4}{11}$; 10) $\\sqrt{\\frac{49}{9}} = \\frac{7}{3} = 2\\frac{1}{3}$; 11) $0{,}03$; 12) $0{,}14$."
+        },
+        {
+          "number": "374",
+          "slug": "374",
+          "bookPage": 120,
+          "textMarkdown": "1) $\\sqrt{2}$ — має зміст.\n2) $-\\sqrt{2}$ — має зміст.\n3) $\\sqrt{-2}$ — **не має змісту** (підкореневий вираз від’ємний).\n4) $\\sqrt{(-2)^2} = \\sqrt{4} = 2$ — має зміст.\n5) $(\\sqrt{-2})^2$ — **не має змісту** (підкореневий вираз $-2 < 0$)."
+        },
+        {
+          "number": "375",
+          "slug": "375",
+          "bookPage": 120,
+          "textMarkdown": "1) $4^2 = 16$; 2) $0^2 = 0$; 3) $0{,}8^2 = 0{,}64$; 4) $\\left(\\frac{9}{4}\\right)^2 = \\frac{81}{16} = 5\\frac{1}{16}$; 5) $1{,}6^2 = 2{,}56$; 6) такого числа не існує (арифметичний корінь не може бути від’ємним)."
+        },
+        {
+          "number": "376",
+          "slug": "376",
+          "bookPage": 120,
+          "textMarkdown": "1) $22$; 2) $27$; 3) $34$; 4) $77$; 5) $2{,}4$; 6) $3{,}8$; 7) $8{,}3$; 8) $260$; 9) $620$."
+        },
+        {
+          "number": "377",
+          "slug": "377",
+          "bookPage": 120,
+          "textMarkdown": "1) $29$; 2) $36$; 3) $3{,}1$; 4) $3{,}2$; 5) $8{,}5$; 6) $820$."
+        },
+        {
+          "number": "378",
+          "slug": "378",
+          "bookPage": 120,
+          "textMarkdown": "1) $7$; 2) $4{,}2$; 3) $11$; 4) $-10$; 5) $4 \\cdot 3 = 12$; 6) $\\frac{1}{2} = 0{,}5$."
+        }
+      ]
+    },
+    {
+      "title": "§ 2. Квадратні корені. Дійсні числа · 13. Множина та її елементи. Підмножина",
+      "tasks": [
+        {
+          "number": "416",
+          "slug": "416",
+          "bookPage": 131,
+          "textMarkdown": "**Бісектриса кута.**"
+        },
+        {
+          "number": "417",
+          "slug": "417",
+          "bookPage": 131,
+          "textMarkdown": "**Зграя вовків.**"
+        },
+        {
+          "number": "420",
+          "slug": "420",
+          "bookPage": 131,
+          "textMarkdown": "Для $f(x) = x^2$: область визначення $D(f) = \\mathbb{R}$, область значень $E(f) = [0; +\\infty)$.\n1) $3 \\in D(f)$; 2) $0 \\in D(f)$; 3) $0 \\in E(f)$; 4) $-\\frac{1}{2} \\notin E(f)$."
+        },
+        {
+          "number": "421",
+          "slug": "421",
+          "bookPage": 131,
+          "textMarkdown": "1) $1 \\in \\{1, 2, 3\\}$ — **правильно**.\n2) $1 \\notin \\{1\\}$ — **неправильно**.\n3) $\\{1\\} \\in \\{1, 2\\}$ — **неправильно** (це підмножина: $\\{1\\} \\subset \\{1, 2\\}$).\n4) $\\{1\\} \\in \\{\\{1\\}\\}$ — **правильно**.\n5) $\\varnothing \\notin \\{1, 2\\}$ — **правильно**.\n6) $\\varnothing \\in \\{\\varnothing\\}$ — **правильно**."
+        },
+        {
+          "number": "422",
+          "slug": "422",
+          "bookPage": 131,
+          "textMarkdown": "1) $\\{0, 1\\}$.\n2) $\\{-2, 2\\}$.\n3) $\\{2\\}$.\n4) $\\varnothing$ (дійсних коренів немає)."
+        }
+      ]
+    },
+    {
+      "title": "§ 2. Квадратні корені. Дійсні числа · 14. Числові множини",
+      "tasks": [
+        {
+          "number": "441",
+          "slug": "441",
+          "bookPage": 139,
+          "textMarkdown": "Хибним є твердження **4) $-3$ — натуральне число**."
+        },
+        {
+          "number": "442",
+          "slug": "442",
+          "bookPage": 139,
+          "textMarkdown": "1) Так; 2) так; 3) так; 4) так; 5) ні ($-2{,}3 \\notin \\mathbb{N}$); 6) так; 7) ні ($\\sqrt{7} \\in \\mathbb{R}$); 8) ні ($\\sqrt{121} = 11 \\in \\mathbb{R}$); 9) так."
+        },
+        {
+          "number": "443",
+          "slug": "443",
+          "bookPage": 139,
+          "textMarkdown": "1) Ні ($0 \\notin \\mathbb{N}$); 2) ні ($0 \\in \\mathbb{Z}$); 3) так; 4) так; 5) ні ($-\\frac{3}{7} \\in \\mathbb{R}$); 6) так ($\\sqrt{9} = 3 \\in \\mathbb{Q}$); 7) так; 8) так."
+        },
+        {
+          "number": "444",
+          "slug": "444",
+          "bookPage": 139,
+          "textMarkdown": "Правильні твердження: **1), 2), 3), 6), 7), 8)**.\nТвердження 4) і 5) хибні (наприклад, $\\frac{1}{2}$ — раціональне, але не ціле; $\\sqrt{2}$ — дійсне, але не раціональне)."
+        },
+        {
+          "number": "445",
+          "slug": "445",
+          "bookPage": 139,
+          "textMarkdown": "1) $0,(3)$ — **раціональне** (періодичний дріб).\n2) $0,4(32)$ — **раціональне** (періодичний дріб).\n3) $0,20200200020\\dots$ — **ірраціональне** (нескінченний неперіодичний дріб)."
+        }
+      ]
+    },
+    {
+      "title": "§ 2. Квадратні корені. Дійсні числа · 15. Властивості арифметичного квадратного кореня",
+      "tasks": [
+        {
+          "number": "469",
+          "slug": "469",
+          "bookPage": 148,
+          "textMarkdown": "Використовуємо $\\sqrt{a^2} = |a|$:\n1) $0{,}4$; 2) $1{,}8$; 3) $2 \\cdot 15 = 30$; 4) $3 \\cdot 1{,}2 = 3{,}6$; 5) $6^2 = 36$; 6) $2^5 = 32$; 7) $5 \\cdot 10^2 = 500$; 8) $-4 \\cdot 1 = -4$; 9) $-10 \\cdot 3^3 = -270$."
+        },
+        {
+          "number": "470",
+          "slug": "470",
+          "bookPage": 149,
+          "textMarkdown": "1) $\\sqrt{a^2} = |a|$: при $a = 4{,}6$ маємо $4{,}6$; при $a = -18{,}6$ маємо $18{,}6$.\n2) $\\sqrt{b^4} = b^2$: при $b = -3$ маємо $9$; при $b = 1{,}2$ маємо $1{,}44$.\n3) $0{,}1\\sqrt{c^6} = 0{,}1|c|^3$: при $c = -2$ маємо $0{,}1 \\cdot 8 = 0{,}8$; при $c = 5$ маємо $0{,}1 \\cdot 125 = 12{,}5$."
+        },
+        {
+          "number": "471",
+          "slug": "471",
+          "bookPage": 149,
+          "textMarkdown": "1) $3 \\cdot 5 = 15$; 2) $4 \\cdot 50 = 200$; 3) $0{,}8 \\cdot 6 = 4{,}8$; 4) $20 \\cdot 1{,}2 = 24$; 5) $0{,}3 \\cdot 0{,}2 = 0{,}06$; 6) $2{,}5 \\cdot 0{,}4 = 1$; 7) $6 \\cdot 9 = 54$; 8) $7 \\cdot 16 = 112$; 9) $5 \\cdot 8 \\cdot 0{,}6 = 24$; 10) $0{,}1 \\cdot 0{,}9 \\cdot 50 = 4{,}5$; 11) $\\frac{9}{10} = 0{,}9$; 12) $\\frac{7}{16}$; 13) $\\sqrt{\\frac{121}{36}} = \\frac{11}{6} = 1\\frac{5}{6}$; 14) $\\sqrt{\\frac{49}{16} \\cdot \\frac{64}{25}} = \\frac{7}{4} \\cdot \\frac{8}{5} = \\frac{14}{5} = 2{,}8$; 15) $\\frac{13}{6 \\cdot 9} = \\frac{13}{54}$."
+        },
+        {
+          "number": "472",
+          "slug": "472",
+          "bookPage": 149,
+          "textMarkdown": "1) $6 \\cdot 9 = 54$; 2) $30 \\cdot 7 = 210$; 3) $4 \\cdot 0{,}5 = 2$; 4) $3 \\cdot 1{,}3 = 3{,}9$; 5) $0{,}6 \\cdot 1{,}1 = 0{,}66$; 6) $5 \\cdot 27 = 135$; 7) $16 \\cdot 3 = 48$; 8) $8 \\cdot 5 = 40$; 9) $1{,}5 \\cdot 0{,}2 \\cdot 40 = 12$; 10) $\\sqrt{\\frac{121}{9}} = \\frac{11}{3} = 3\\frac{2}{3}$; 11) $\\sqrt{\\frac{16}{9} \\cdot \\frac{4}{25}} = \\frac{4}{3} \\cdot \\frac{2}{5} = \\frac{8}{15}$; 12) $\\frac{1}{4} \\cdot \\frac{3}{5} = \\frac{3}{20} = 0{,}15$."
+        },
+        {
+          "number": "473",
+          "slug": "473",
+          "bookPage": 149,
+          "textMarkdown": "1) $\\sqrt{36} = 6$; 2) $\\sqrt{64} = 8$; 3) $\\sqrt{900} = 30$; 4) $\\sqrt{9} = 3$; 5) $\\sqrt{36} = 6$; 6) $\\sqrt{13 \\cdot 2 \\cdot 26} = \\sqrt{26^2} = 26$; 7) $\\sqrt{\\frac{12}{5} \\cdot \\frac{5}{3}} = \\sqrt{4} = 2$; 8) $\\sqrt{\\frac{16}{121}} = \\frac{4}{11}$; 9) $\\sqrt{2^8 \\cdot 3^4} = 2^4 \\cdot 3^2 = 16 \\cdot 9 = 144$."
+        }
+      ]
+    },
+    {
+      "title": "§ 2. Квадратні корені. Дійсні числа · 16. Тотожні перетворення виразів, які містять квадратні корені",
+      "tasks": [
+        {
+          "number": "499",
+          "slug": "499",
+          "bookPage": 157,
+          "textMarkdown": "1) $2\\sqrt{2}$; 2) $2\\sqrt{3}$; 3) $4\\sqrt{2}$; 4) $3\\sqrt{6}$; 5) $7\\sqrt{10}$; 6) $10\\sqrt{5}$; 7) $5\\sqrt{11}$; 8) $6\\sqrt{3}$; 9) $0{,}6\\sqrt{2}$; 10) $0{,}4\\sqrt{3}$; 11) $15\\sqrt{2}$; 12) $60\\sqrt{10}$."
+        },
+        {
+          "number": "500",
+          "slug": "500",
+          "bookPage": 157,
+          "textMarkdown": "1) $\\frac{2}{3} \\cdot 3\\sqrt{5} = 2\\sqrt{5}$; 2) $\\frac{1}{2} \\cdot 8\\sqrt{2} = 4\\sqrt{2}$; 3) $\\frac{1}{10} \\cdot 10\\sqrt{2} = \\sqrt{2}$; 4) $-0{,}05 \\cdot 20\\sqrt{11} = -\\sqrt{11}$."
+        },
+        {
+          "number": "501",
+          "slug": "501",
+          "bookPage": 158,
+          "textMarkdown": "1) $3\\sqrt{3}$; 2) $2\\sqrt{6}$; 3) $2\\sqrt{5}$; 4) $5\\sqrt{5}$; 5) $\\frac{1}{8} \\cdot 4\\sqrt{6} = \\frac{\\sqrt{6}}{2}$; 6) $0{,}4 \\cdot 5\\sqrt{10} = 2\\sqrt{10}$; 7) $-2 \\cdot 0{,}3\\sqrt{2} = -0{,}6\\sqrt{2}$; 8) $\\frac{4}{9} \\cdot 3\\sqrt{7} = \\frac{4\\sqrt{7}}{3}$; 9) $0{,}8 \\cdot 25\\sqrt{2} = 20\\sqrt{2}$; 10) $\\frac{3}{7} \\cdot 7\\sqrt{2} = 3\\sqrt{2}$; 11) $10 \\cdot 0{,}1\\sqrt{3} = \\sqrt{3}$; 12) $0{,}7 \\cdot 10\\sqrt{10} = 7\\sqrt{10}$."
+        },
+        {
+          "number": "502",
+          "slug": "502",
+          "bookPage": 158,
+          "textMarkdown": "1) $\\sqrt{98}$; 2) $\\sqrt{117}$; 3) $-\\sqrt{68}$; 4) $-\\sqrt{1400}$; 5) $\\sqrt{200}$; 6) $\\sqrt{36a}$; 7) $\\sqrt{2}$; 8) $-\\sqrt{24}$; 9) $\\sqrt{2a}$; 10) $-\\sqrt{0{,}9b}$; 11) $\\sqrt{3}$; 12) $\\sqrt{\\frac{4}{81} \\cdot \\frac{27}{28}} = \\sqrt{\\frac{1}{21}}$."
+        },
+        {
+          "number": "504",
+          "slug": "504",
+          "bookPage": 158,
+          "textMarkdown": "1) $2\\sqrt{a}$; 2) $0$; 3) $4\\sqrt{c} + 6\\sqrt{d}$; 4) $4\\sqrt{5}$."
+        },
+        {
+          "number": "505",
+          "slug": "505",
+          "bookPage": 158,
+          "textMarkdown": "1) $\\sqrt{a}$; 2) $-3\\sqrt{c}$; 3) $6\\sqrt{6} + 6\\sqrt{3}$."
+        },
+        {
+          "number": "506",
+          "slug": "506",
+          "bookPage": 158,
+          "textMarkdown": "1) $3\\sqrt{a} + 5\\sqrt{a} - 7\\sqrt{a} = \\sqrt{a}$.\n2) $8\\sqrt{b} - \\sqrt{b} = 7\\sqrt{b}$.\n3) $0{,}4\\sqrt{c} - 1{,}2\\sqrt{c} + 0{,}3\\sqrt{c} = -0{,}5\\sqrt{c}$.\n4) $4\\sqrt{m} + 10\\sqrt{m} - 1{,}8\\sqrt{m} = 12{,}2\\sqrt{m}$."
+        },
+        {
+          "number": "507",
+          "slug": "507",
+          "bookPage": 158,
+          "textMarkdown": "1) $4\\sqrt{x} + 24\\sqrt{x} - 25\\sqrt{x} = 3\\sqrt{x}$.\n2) $0{,}9\\sqrt{y} - 7{,}2\\sqrt{y} + 3\\sqrt{y} = -3{,}3\\sqrt{y}$."
+        },
+        {
+          "number": "508",
+          "slug": "508",
+          "bookPage": 159,
+          "textMarkdown": "1) $8\\sqrt{2} - 4\\sqrt{2} = 4\\sqrt{2}$.\n2) $6\\sqrt{3} - 3\\sqrt{3} = 3\\sqrt{3}$.\n3) $4\\sqrt{6} - 3\\sqrt{6} = \\sqrt{6}$.\n4) $20\\sqrt{5} - 8\\sqrt{5} = 12\\sqrt{5}$.\n5) $5\\sqrt{7} - 10\\sqrt{7} - \\sqrt{7} = -6\\sqrt{7}$.\n6) $4\\sqrt{5} - \\sqrt{5} - 3\\sqrt{5} = 0$."
+        },
+        {
+          "number": "510",
+          "slug": "510",
+          "bookPage": 159,
+          "textMarkdown": "1) $40\\sqrt{7} - 27\\sqrt{7} = 13\\sqrt{7}$.\n2) $5\\sqrt{3} - 6\\sqrt{3} = -\\sqrt{3}$.\n3) $10\\sqrt{2} - 8\\sqrt{2} = 2\\sqrt{2}$.\n4) $10\\sqrt{3} - 7\\sqrt{3} = 3\\sqrt{3}$.\n5) $18\\sqrt{2} - 4\\sqrt{2} + 14\\sqrt{2} = 28\\sqrt{2}$.\n6) $2\\sqrt{3} + 11\\sqrt{3} - 2\\sqrt{3} = 11\\sqrt{3}$."
+        },
+        {
+          "number": "511",
+          "slug": "511",
+          "bookPage": 159,
+          "textMarkdown": "1) $\\sqrt{100} + \\sqrt{16} = 10 + 4 = 14$.\n2) $3 - 6 = -3$.\n3) $15 - 4\\sqrt{15}$.\n4) $2\\sqrt{2} \\cdot 9\\sqrt{2} - 1 + 2\\sqrt{2} \\cdot 4\\sqrt{2} = 36 - 1 + 16 = 51$."
+        },
+        {
+          "number": "512",
+          "slug": "512",
+          "bookPage": 159,
+          "textMarkdown": "1) $7 - 14 = -7$.\n2) $6 + 12 = 18$.\n3) $36 - 45 + 12\\sqrt{3} = 12\\sqrt{3} - 9$.\n4) $60 + 6 - 12 = 54$."
+        },
+        {
+          "number": "513",
+          "slug": "513",
+          "bookPage": 159,
+          "textMarkdown": "1) $2\\sqrt{3} + 2 - 3 - \\sqrt{3} = \\sqrt{3} - 1$.\n2) $4 - \\sqrt{10} + 2\\sqrt{10} - 5 = \\sqrt{10} - 1$.\n3) $a^2 - b$.\n4) $b - c$.\n5) $16 - 3 = 13$.\n6) $y^2 - 7$.\n7) $(4\\sqrt{2})^2 - (2\\sqrt{3})^2 = 32 - 12 = 20$.\n8) $m^2 + 2m\\sqrt{n} + n$.\n9) $a - 2\\sqrt{ab} + b$.\n10) $4 - 12\\sqrt{3} + 27 = 31 - 12\\sqrt{3}$."
+        },
+        {
+          "number": "514",
+          "slug": "514",
+          "bookPage": 159,
+          "textMarkdown": "1) $21 - \\sqrt{7} + 9\\sqrt{7} - 3 = 18 + 8\\sqrt{7}$.\n2) $16 + 20\\sqrt{6} - 2\\sqrt{6} - 15 = 1 + 18\\sqrt{6}$.\n3) $p - q^2$.\n4) $36 - 13 = 23$.\n5) $5 - x^2$.\n6) $19 - 17 = 2$.\n7) $6 + 2\\sqrt{12} + 2 = 8 + 4\\sqrt{3}$.\n8) $9 - 12\\sqrt{15} + 60 = 69 - 12\\sqrt{15}$."
+        }
+      ]
+    },
+    {
+      "title": "§ 2. Квадратні корені. Дійсні числа · 17. Функція y = √x та її графік",
+      "tasks": [
+        {
+          "number": "557",
+          "slug": "557",
+          "bookPage": 170,
+          "textMarkdown": "Для $y = \\sqrt{x}$:\n- $x = 0{,}01 \\Rightarrow y = 0{,}1$;\n- $x = 4 \\Rightarrow y = 2$;\n- $y = 9 \\Rightarrow x = 81$;\n- $y = 11 \\Rightarrow x = 121$;\n- $y = 30 \\Rightarrow x = 900$;\n- $x = 1600 \\Rightarrow y = 40$."
+        },
+        {
+          "number": "558",
+          "slug": "558",
+          "bookPage": 170,
+          "textMarkdown": "1) $0{,}4$; $8$; $1{,}2$; $60$.\n2) При $y = 0{,}2$: $x = 0{,}04$; при $y = 5$: $x = 25$; при $y = 120$: $x = 14\\,400$; при $y = -4$: такого $x$ не існує."
+        },
+        {
+          "number": "559",
+          "slug": "559",
+          "bookPage": 170,
+          "textMarkdown": "Графік $y = \\sqrt{x}$ проходить через точки: **$A(36; 6)$**, **$C(0{,}81; 0{,}9)$**, **$E(4900; 70)$**.\nНе проходить через $B(4; -2)$ (бо $y \\ge 0$) і $D(-1; 1)$ (бо $x \\ge 0$)."
+        },
+        {
+          "number": "560",
+          "slug": "560",
+          "bookPage": 171,
+          "textMarkdown": "Графік $y = \\sqrt{x}$ проходить лише через точку **1) $A(16; 4)$**."
+        },
+        {
+          "number": "561",
+          "slug": "561",
+          "bookPage": 171,
+          "textMarkdown": "1) $\\sqrt{86} > \\sqrt{78}$; 2) $\\sqrt{1{,}4} < \\sqrt{1{,}6}$; 3) $5 = \\sqrt{25} < \\sqrt{26}$; 4) $\\sqrt{\\frac{6}{7}} < 1$; 5) $-7 = -\\sqrt{49} < -\\sqrt{48}$; 6) $3\\sqrt{2} = \\sqrt{18} > \\sqrt{12} = 2\\sqrt{3}$; 7) $\\sqrt{41} > \\sqrt{40} = 2\\sqrt{10}$; 8) $0{,}6\\sqrt{3\\frac{1}{3}} = \\sqrt{0{,}36 \\cdot \\frac{10}{3}} = \\sqrt{1{,}2} > \\sqrt{1{,}1}$; 9) $\\sqrt{75} > \\sqrt{48} = 4\\sqrt{3}$."
+        },
+        {
+          "number": "562",
+          "slug": "562",
+          "bookPage": 171,
+          "textMarkdown": "1) $\\sqrt{\\frac{1}{3}} > \\sqrt{\\frac{1}{5}}$; 2) $9 = \\sqrt{81} < \\sqrt{82}$; 3) $\\sqrt{33} < 6 = \\sqrt{36}$; 4) $3\\sqrt{5} = \\sqrt{45} > \\sqrt{42}$; 5) $\\sqrt{30} > \\sqrt{28} = 2\\sqrt{7}$; 6) $7\\sqrt{\\frac{1}{7}} = \\sqrt{7} > \\sqrt{5} = \\frac{1}{2}\\sqrt{20}$."
+        },
+        {
+          "number": "563",
+          "slug": "563",
+          "bookPage": 171,
+          "textMarkdown": "1) $(1; 1)$; 2) $(0{,}64; 0{,}8)$; 3) точок перетину немає; 4) $(250\\,000; 500)$."
+        },
+        {
+          "number": "564",
+          "slug": "564",
+          "bookPage": 171,
+          "textMarkdown": "Піднесемо до квадрата: $8^2 = 64$, $(\\sqrt{62})^2 = 62$, $7{,}9^2 = 62{,}41$, $(\\sqrt{65})^2 = 65$, $8{,}2^2 = 67{,}24$.\nУ порядку спадання: **$8{,}2$; $\\sqrt{65}$; $8$; $7{,}9$; $\\sqrt{62}$**."
+        },
+        {
+          "number": "566",
+          "slug": "566",
+          "bookPage": 171,
+          "textMarkdown": "$8 < x < 9 \\Leftrightarrow 64 < x^2 < 81$.\nПеревіримо: $(5\\sqrt{3})^2 = 75$; $(7\\sqrt{2})^2 = 98$; $(\\sqrt{83})^2 = 83$; $(2\\sqrt{21})^2 = 84$.\n**Відповідь:** 1) $5\\sqrt{3}$."
+        }
+      ]
+    },
+    {
+      "title": "§ 3. Квадратні рівняння · 18. Квадратні рівняння. Розв’язування неповних квадратних рівнянь",
+      "tasks": [
+        {
+          "number": "596",
+          "slug": "596",
+          "bookPage": 183,
+          "textMarkdown": "Квадратні рівняння ($ax^2 + bx + c = 0$, $a \\ne 0$):\n- **2)** $x^2 = 0$: $a = 1, b = 0, c = 0$.\n- **3)** $x^2 + x = 0$: $a = 1, b = 1, c = 0$.\n- **4)** $x^2 + 1 = 0$: $a = 1, b = 0, c = 1$.\n- **5)** $x^2 - 4x + 2 = 0$: $a = 1, b = -4, c = 2$.\n- **7)** $-2x^2 + 7x - 8 = 0$: $a = -2, b = 7, c = -8$.\n- **9)** $6 - x^2 + 4x = 0$: $a = -1, b = 4, c = 6$.\n- **10)** $-x^2 - 2x + 3 = 0$: $a = -1, b = -2, c = 3$."
+        },
+        {
+          "number": "597",
+          "slug": "597",
+          "bookPage": 183,
+          "textMarkdown": "- $7x^2 - 2x - 19 = 0$: $a = 7, b = -2, c = -19$.\n- $6x - 0{,}3x^2 = 0$: $a = -0{,}3, b = 6, c = 0$.\n- $\\frac{1}{6}x^2 - 2 = 0$: $a = \\frac{1}{6}, b = 0, c = -2$.\n- $x - 8 + x^2 = 0$: $a = 1, b = 1, c = -8$.\n- $-x^2 - x = 0$: $a = -1, b = -1, c = 0$.\n- $2{,}8x^2 = 0$: $a = 2{,}8, b = 0, c = 0$."
+        },
+        {
+          "number": "598",
+          "slug": "598",
+          "bookPage": 183,
+          "textMarkdown": "1) $6x^2 + 7x + 2 = 0$.\n2) $x^2 - 8x - \\frac{1}{3} = 0$.\n3) $-0{,}5x^2 + 2\\frac{3}{7} = 0$.\n4) $7{,}2x^2 - 2x = 0$."
+        },
+        {
+          "number": "599",
+          "slug": "599",
+          "bookPage": 184,
+          "textMarkdown": "1) $-x^2 - 2x + 1{,}6 = 0$.\n2) $2x^2 + 2 = 0$."
+        },
+        {
+          "number": "600",
+          "slug": "600",
+          "bookPage": 184,
+          "textMarkdown": "1) $18x - 6x^2 = 7 - 2x^2 \\Rightarrow -4x^2 + 18x - 7 = 0$: $a = -4, b = 18, c = -7$.\n2) $x^2 + x = 7x^2 - 19x - 6 \\Rightarrow 6x^2 - 20x - 6 = 0$: $a = 6, b = -20, c = -6$.\n3) $25x^2 - 10x + 1 = x^2 + 2x - 8 \\Rightarrow 24x^2 - 12x + 9 = 0$: $a = 24, b = -12, c = 9$.\n4) $4x^2 + 32x - x^2 + 36 = 0 \\Rightarrow 3x^2 + 32x + 36 = 0$: $a = 3, b = 32, c = 36$."
+        },
+        {
+          "number": "602",
+          "slug": "602",
+          "bookPage": 184,
+          "textMarkdown": "Зведені ($a = 1$): **1)** $x^2 - 5x + 34 = 0$ і **4)** $x^2 - 6x + 16 = 0$.\nПеретворення незведених:\n- **2)** $x^2 + 3x + 4 = 0$;\n- **3)** $x^2 + 3x - 15 = 0$;\n- **5)** $x^2 - 8x + 7 = 0$;\n- **6)** $x^2 - 4x - 5 = 0$."
+        },
+        {
+          "number": "604",
+          "slug": "604",
+          "bookPage": 184,
+          "textMarkdown": "Підставимо в $x^2 + 9x - 10 = 0$:\n- $1$: $1 + 9 - 10 = 0$ — **корінь**;\n- $-10$: $100 - 90 - 10 = 0$ — **корінь**.\n**Відповідь:** $1$; $-10$."
+        },
+        {
+          "number": "607",
+          "slug": "607",
+          "bookPage": 184,
+          "textMarkdown": "1) $x^2 = 9 \\Rightarrow x = \\pm 3$.\n2) $x(x + 8) = 0 \\Rightarrow x = 0$ або $x = -8$.\n3) $x^2 = 5 \\Rightarrow x = \\pm\\sqrt{5}$.\n4) $2x(x - 5) = 0 \\Rightarrow x = 0$ або $x = 5$.\n5) $x^2 = \\frac{9}{64} \\Rightarrow x = \\pm\\frac{3}{8}$.\n6) $x^2 = -16$ — **коренів немає**."
+        }
+      ]
+    },
+    {
+      "title": "§ 3. Квадратні рівняння · 19. Формула коренів квадратного рівняння",
+      "tasks": [
+        {
+          "number": "638",
+          "slug": "638",
+          "bookPage": 193,
+          "textMarkdown": "1) $D = 4 + 16 = 20 > 0$ — **2 корені**.\n2) $D = 9 - 20 = -11 < 0$ — **коренів немає**.\n3) $D = 36 + 28 = 64 > 0$ — **2 корені**.\n4) $D = 4 - 4 = 0$ — **1 корінь**."
+        },
+        {
+          "number": "639",
+          "slug": "639",
+          "bookPage": 193,
+          "textMarkdown": "1) $D = 16 - 32 = -16 < 0$ (0).\n2) $D = 16 + 12 = 28 > 0$ (**2 корені**).\n3) $D = 144 - 144 = 0$ (1).\n4) $D = 81 - 120 = -39 < 0$ (0).\n**Відповідь:** 2) $3x^2 - 4x - 1 = 0$."
+        },
+        {
+          "number": "640",
+          "slug": "640",
+          "bookPage": 193,
+          "textMarkdown": "1) $D = 36 - 16 = 20 > 0$.\n2) $D = 100 - 120 = -20 < 0$ (**коренів немає**).\n3) $D = 16 + 24 = 40 > 0$.\n4) $D = 0{,}16 - 0{,}16 = 0$.\n**Відповідь:** 2) $5x^2 - 10x + 6 = 0$."
+        },
+        {
+          "number": "641",
+          "slug": "641",
+          "bookPage": 194,
+          "textMarkdown": "1) $x = 1; 3$. 2) $x = -3; 1$. 3) $x = -4; 1$. 4) $x = -3; 7$.\n5) $x = -8; 7$. 6) $x = -1; 7$. 7) $x = -5; 11$. 8) $x = -0{,}5; 2$.\n9) $D = 16 + 240 = 256$, $x = \\frac{4 \\pm 16}{6} \\Rightarrow x = -2; \\frac{10}{3}$.\n10) $D = 49 + 120 = 169$, $x = -0{,}3; 1$.\n11) $5x^2 - 7x + 2 = 0 \\Rightarrow D = 9$, $x = 0{,}4; 1$.\n12) $6x^2 + 7x + 1 = 0 \\Rightarrow D = 25$, $x = -1; -\\frac{1}{6}$.\n13) $3x^2 - 7x - 6 = 0 \\Rightarrow D = 121$, $x = -\\frac{2}{3}; 3$.\n14) $D = 12$, $x = 2 \\pm \\sqrt{3}$.\n15) $D = 33$, $x = \\frac{1 \\pm \\sqrt{33}}{4}$.\n16) $D = 64 - 80 = -16 < 0 \\Rightarrow$ **коренів немає**."
+        },
+        {
+          "number": "642",
+          "slug": "642",
+          "bookPage": 194,
+          "textMarkdown": "1) $1; 2$. 2) $-13; 1$. 3) $2; 5$. 4) $-8; 9$. 5) $-0{,}5; 4$.\n6) $2x^2 - x - 15 = 0 \\Rightarrow -2{,}5; 3$. 7) $-\\frac{5}{3}; 0{,}5$. 8) $-\\frac{1}{3}; \\frac{5}{6}$.\n9) $D = 36 - 44 = -8 < 0 \\Rightarrow$ **коренів немає**.\n10) $x^2 + 8x - 12 = 0 \\Rightarrow D = 112$, $x = -4 \\pm 2\\sqrt{7}$."
+        },
+        {
+          "number": "645",
+          "slug": "645",
+          "bookPage": 194,
+          "textMarkdown": "1) $2x^2 - x - 10 = 18 \\Rightarrow 2x^2 - x - 28 = 0 \\Rightarrow D = 225$, $x = -3{,}5; 4$.\n2) $16x^2 - 24x + 9 + 9x^2 - 1 = 9 \\Rightarrow 25x^2 - 24x - 1 = 0 \\Rightarrow D = 676$, $x = -0{,}04; 1$.\n3) $x^2 + 6x + 9 - (4x^2 - 4x + 1) = 16 \\Rightarrow -3x^2 + 10x - 8 = 0 \\Rightarrow 3x^2 - 10x + 8 = 0 \\Rightarrow D = 4$, $x = \\frac{4}{3}; 2$.\n4) $x^2 - 12x + 36 - 2x^2 - 6x = 30 - 12x \\Rightarrow -x^2 - 6x + 6 = 0 \\Rightarrow x^2 + 6x - 6 = 0 \\Rightarrow D = 60$, $x = -3 \\pm \\sqrt{15}$."
+        },
+        {
+          "number": "647",
+          "slug": "647",
+          "bookPage": 194,
+          "textMarkdown": "$x^2 = x + 42 \\Rightarrow x^2 - x - 42 = 0 \\Rightarrow x = 7$ або $x = -6$.\nНатуральне число: **$7$**."
+        },
+        {
+          "number": "648",
+          "slug": "648",
+          "bookPage": 194,
+          "textMarkdown": "Нехай менша сторона $x$ см, більша $(x + 9)$ см. $x(x + 9) = 70 \\Rightarrow x^2 + 9x - 70 = 0 \\Rightarrow x = 5$ (бо $x > 0$).\nСторони: $5$ см і $14$ см. Периметр: $2(5 + 14) = 38$ см.\n**Відповідь:** $38$ см."
+        },
+        {
+          "number": "649",
+          "slug": "649",
+          "bookPage": 194,
+          "textMarkdown": "$x(x - 8) = 84 \\Rightarrow x^2 - 8x - 84 = 0 \\Rightarrow x = 14$ або $x = -6$.\nПари чисел: **$14$ і $6$** або **$-6$ і $-14$**."
+        }
+      ]
+    },
+    {
+      "title": "§ 3. Квадратні рівняння · 20. Теорема Вієта",
+      "tasks": [
+        {
+          "number": "689",
+          "slug": "689",
+          "bookPage": 203,
+          "textMarkdown": "За теоремою Вієта $x_1 + x_2 = -5$.\n**Відповідь:** 2) $-5$."
+        },
+        {
+          "number": "690",
+          "slug": "690",
+          "bookPage": 203,
+          "textMarkdown": "За теоремою Вієта $x_1 x_2 = 12$.\n**Відповідь:** 3) $12$."
+        },
+        {
+          "number": "691",
+          "slug": "691",
+          "bookPage": 203,
+          "textMarkdown": "1) $x_1 + x_2 = -6$, $x_1 x_2 = -32$.\n2) $x_1 + x_2 = 10$, $x_1 x_2 = 4$.\n3) $x_1 + x_2 = 3$, $x_1 x_2 = 1{,}5$.\n4) $D = 42^2 - 4 \\cdot 10 \\cdot 25 = 1764 - 1000 = 764 > 0$, $x_1 + x_2 = -4{,}2$, $x_1 x_2 = 2{,}5$."
+        },
+        {
+          "number": "693",
+          "slug": "693",
+          "bookPage": 203,
+          "textMarkdown": "1) $2 + 6 = 8$, $2 \\cdot 6 = 12$ — **так**.\n2) $-7 + 8 = 1 \\ne -1$ — **ні**.\n3) $5 + 8 = 13$, $5 \\cdot 8 = 40 \\ne 42$ — **ні**.\n4) $9 + 11 = 20$, $9 \\cdot 11 = 99 \\ne -99$ — **ні**."
+        },
+        {
+          "number": "695",
+          "slug": "695",
+          "bookPage": 203,
+          "textMarkdown": "1) $b = -(-8 + 6) = 2$, $c = -8 \\cdot 6 = -48$.\n2) $b = -(4 + 5) = -9$, $c = 4 \\cdot 5 = 20$."
+        },
+        {
+          "number": "697",
+          "slug": "697",
+          "bookPage": 203,
+          "textMarkdown": "1) $x^2 - 7x + 10 = 0$.\n2) $x^2 - \\frac{5}{3}x - \\frac{2}{3} = 0 \\Rightarrow 3x^2 - 5x - 2 = 0$.\n3) $x^2 + 10{,}2x + 2 = 0 \\Rightarrow 5x^2 + 51x + 10 = 0$.\n4) $x^2 - 4x + 1 = 0$.\n5) $x^2 - 6x = 0$.\n6) $x^2 - 7 = 0$."
+        },
+        {
+          "number": "699",
+          "slug": "699",
+          "bookPage": 204,
+          "textMarkdown": "$x_1 + x_2 = 8 \\Rightarrow -2 + x_2 = 8 \\Rightarrow x_2 = 10$.\n$q = x_1 x_2 = -2 \\cdot 10 = -20$.\n**Відповідь:** $q = -20$, $x_2 = 10$."
+        },
+        {
+          "number": "700",
+          "slug": "700",
+          "bookPage": 204,
+          "textMarkdown": "$x_1 x_2 = -42 \\Rightarrow 7x_2 = -42 \\Rightarrow x_2 = -6$.\n$p = -(x_1 + x_2) = -(7 - 6) = -1$.\n**Відповідь:** $p = -1$, $x_2 = -6$."
+        },
+        {
+          "number": "703",
+          "slug": "703",
+          "bookPage": 204,
+          "textMarkdown": "$x_1 + x_2 = 3{,}5$, $x_1 x_2 = -6{,}5$.\n$x_1 x_2 - 4(x_1 + x_2) = -6{,}5 - 4 \\cdot 3{,}5 = -6{,}5 - 14 = -20{,}5$."
+        },
+        {
+          "number": "706",
+          "slug": "706",
+          "bookPage": 204,
+          "textMarkdown": "1) $1; 4$. 2) $-4; -1$. 3) $-1; 5$. 4) $-5; 1$. 5) $4; 5$. 6) $-1; 2$. 7) $-4; 2$. 8) $-3; 6$."
+        }
+      ]
+    },
+    {
+      "title": "§ 3. Квадратні рівняння · 21. Квадратний тричлен",
+      "tasks": [
+        {
+          "number": "736",
+          "slug": "736",
+          "bookPage": 213,
+          "textMarkdown": "1) $x^2 - x - 12 = 0 \\Rightarrow x = -3; 4$.\n2) $3x^2 - 16x + 5 = 0 \\Rightarrow D = 256 - 60 = 196$, $x = \\frac{1}{3}; 5$.\n3) $4x^2 + 28x + 49 = (2x + 7)^2 = 0 \\Rightarrow x = -3{,}5$."
+        },
+        {
+          "number": "737",
+          "slug": "737",
+          "bookPage": 213,
+          "textMarkdown": "1) $D = 144 - 24 = 120 > 0$ — **можна**.\n2) $D = 64 - 72 = -8 < 0$ — **не можна**.\n3) $D = 64 - 64 = 0$ — **можна** ($2(a - 2)^2$).\n4) $D = 1 + 288 = 289 > 0$ — **можна**."
+        },
+        {
+          "number": "738",
+          "slug": "738",
+          "bookPage": 213,
+          "textMarkdown": "1) $(x - 3)(x - 4)$.\n2) $(x + 3)(x + 5)$.\n3) $(x - 5)(x + 2)$.\n4) $-(x + 2)(x + 3)$.\n5) $-(x - 2)(x + 1)$.\n6) $6(x - 1)\\left(x + \\frac{1}{6}\\right) = (x - 1)(6x + 1)$.\n7) $4(x - 2)\\left(x + \\frac{11}{4}\\right) = (x - 2)(4x + 11)$.\n8) $-3(a - 3)\\left(a + \\frac{1}{3}\\right) = -(a - 3)(3a + 1)$.\n9) $\\frac{1}{6}(b - 2)(b - 3)$."
+        },
+        {
+          "number": "739",
+          "slug": "739",
+          "bookPage": 213,
+          "textMarkdown": "1) $(x - 6)(x + 3)$.\n2) $(x + 7)(x - 2)$.\n3) $-(x - 4)(x + 1)$.\n4) $(5x - 2)(x + 2)$.\n5) $(2a - 1)(a - 1)$.\n6) $(4b + 1)(b - 3)$."
+        },
+        {
+          "number": "740",
+          "slug": "740",
+          "bookPage": 213,
+          "textMarkdown": "1) $\\frac{(x + 3)(x - 2)}{x + 3} = x - 2$.\n2) $\\frac{3(x - 5)}{(x - 5)(x + 4)} = \\frac{3}{x + 4}$.\n3) $\\frac{x(x + 4)}{(x + 4)(x - 2)} = \\frac{x}{x - 2}$."
+        },
+        {
+          "number": "741",
+          "slug": "741",
+          "bookPage": 213,
+          "textMarkdown": "1) $\\frac{(x - 5)(x - 1)}{x - 5} = x - 1$.\n2) $\\frac{2(x + 6)}{(x + 6)(x - 3)} = \\frac{2}{x - 3}$.\n3) $\\frac{(x + 7)(x + 2)}{x(x + 7)} = \\frac{x + 2}{x}$."
+        },
+        {
+          "number": "742",
+          "slug": "742",
+          "bookPage": 213,
+          "textMarkdown": "1) $\\frac{(2a - 3)(2a + 3)}{(2a + 3)(a - 6)} = \\frac{2a - 3}{a - 6}$.\n2) $\\frac{(2b - 1)(b - 3)}{(2b - 1)^2} = \\frac{b - 3}{2b - 1}$.\n3) $\\frac{(c - 6)(c + 1)}{(c - 6)(c - 2)} = \\frac{c + 1}{c - 2}$.\n4) $\\frac{(m - 1)(m^2 + m + 1)}{(m - 1)(m + 10)} = \\frac{m^2 + m + 1}{m + 10}$.\n5) $\\frac{(x - 4)(x + 4)}{-(x - 4)(x + 8)} = -\\frac{x + 4}{x + 8}$.\n6) $\\frac{(4n - 1)(n - 2)}{-(5n + 1)(n - 2)} = -\\frac{4n - 1}{5n + 1}$."
+        }
+      ]
+    },
+    {
+      "title": "§ 3. Квадратні рівняння · 22. Розв’язування рівнянь, які зводяться до квадратних рівнянь",
+      "tasks": [
+        {
+          "number": "761",
+          "slug": "761",
+          "bookPage": 219,
+          "textMarkdown": "Заміна $t = x^2 \\ge 0$:\n1) $t = 1; 4 \\Rightarrow x = \\pm 1; \\pm 2$.\n2) $t = 2; 3 \\Rightarrow x = \\pm\\sqrt{2}; \\pm\\sqrt{3}$.\n3) $t = 9$ ($t = -1 < 0$) $\\Rightarrow x = \\pm 3$.\n4) $t = 2$ ($t = -16 < 0$) $\\Rightarrow x = \\pm\\sqrt{2}$.\n5) $t = 2; \\frac{1}{4} \\Rightarrow x = \\pm\\sqrt{2}; \\pm 0{,}5$.\n6) $t = \\frac{1}{3}$ ($t = -3 < 0$) $\\Rightarrow x = \\pm\\frac{1}{\\sqrt{3}} = \\pm\\frac{\\sqrt{3}}{3}$."
+        },
+        {
+          "number": "762",
+          "slug": "762",
+          "bookPage": 219,
+          "textMarkdown": "1) $x = \\pm 2; \\pm 5$.\n2) $x = \\pm 2; \\pm\\sqrt{5}$.\n3) $x = \\pm\\sqrt{6}$.\n4) $x = \\pm\\sqrt{7}$.\n5) $x = \\pm 1; \\pm\\frac{1}{3}$.\n6) $x = \\pm\\sqrt{2}; \\pm\\frac{\\sqrt{2}}{2}$."
+        },
+        {
+          "number": "763",
+          "slug": "763",
+          "bookPage": 219,
+          "textMarkdown": "1) $x^2 + 3x - 4 = 0, x \\ne -1 \\Rightarrow x = -4; 1$.\n2) $(x - 7)(x + 1) = 0, x \\ne 7 \\Rightarrow x = -1$.\n3) $3x^2 - x - 2 = 0, x \\ne 1 \\Rightarrow x = -\\frac{2}{3}$.\n4) $x^2 - 8x - 20 = 0, x \\ne -10 \\Rightarrow x = 10$ ($x = -2$? Перевіримо: $x^2 - 8x - 20 = (x - 10)(x + 2) = 0$, $x \\ne -10$, тому $x = -2; 10$).\n5) $x^2 - 5x - 14 = 0, x \\ne -2 \\Rightarrow x = 7$.\n6) $x^2 - 2x - 48 = 0, x \\ne 8 \\Rightarrow x = -6$.\n7) $x^2 - 5x - 50 = 0, x \\ne 5 \\Rightarrow x = -5; 10$.\n8) $x^2 - 8x + 15 = 0, x \\ne 3 \\Rightarrow x = 5$."
+        },
+        {
+          "number": "764",
+          "slug": "764",
+          "bookPage": 219,
+          "textMarkdown": "1) $(x - 6)(x + 1) = 0, x \\ne 6 \\Rightarrow x = -1$.\n2) $(4x + 1)(x - 2) = 0, x \\ne 2 \\Rightarrow x = -0{,}25$.\n3) $x^2 - x - 56 = 0, x \\ne -7 \\Rightarrow x = 8$.\n4) $x^2 + 7x + 12 = 0, x \\ne -4 \\Rightarrow x = -3$."
+        },
+        {
+          "number": "765",
+          "slug": "765",
+          "bookPage": 219,
+          "textMarkdown": "1) $(x + 3)^2 = 4 \\Rightarrow x + 3 = \\pm 2 \\Rightarrow x = -5; -1$.\n2) $(2x + 1)^2 = 1$ або $9 \\Rightarrow 2x + 1 = \\pm 1; \\pm 3 \\Rightarrow x = -2; -1; 0; 1$.\n3) $t^2 + 4t + 3 = 0 \\Rightarrow t < 0 \\Rightarrow$ **коренів немає**.\n4) $(x - 4)^2 = 2 \\Rightarrow x = 4 \\pm \\sqrt{2}$."
+        },
+        {
+          "number": "767",
+          "slug": "767",
+          "bookPage": 220,
+          "textMarkdown": "Заміна $t = \\sqrt{x} \\ge 0$:\n1) $t = 1; 2 \\Rightarrow x = 1; 4$.\n2) $t = 4 \\Rightarrow x = 16$.\n3) $t = 3; \\frac{1}{3} \\Rightarrow x = 9; \\frac{1}{9}$.\n4) $t^2 + 8t + 7 = 0 \\Rightarrow t < 0 \\Rightarrow$ **коренів немає**.\n5) $t^2 + 6t - 27 = 0 \\Rightarrow t = 3 \\Rightarrow x = 9$.\n6) $8t^2 - 10t + 3 = 0 \\Rightarrow t = \\frac{1}{2}; \\frac{3}{4} \\Rightarrow x = \\frac{1}{4}; \\frac{9}{16}$."
+        },
+        {
+          "number": "769",
+          "slug": "769",
+          "bookPage": 220,
+          "textMarkdown": "1) $(x - 6)(x - 3) = 0, x \\ne \\pm 3 \\Rightarrow x = 6$.\n2) $(3x + 1)(x - 5) = 0, x \\ne 0; -\\frac{1}{3} \\Rightarrow x = 5$.\n3) $(x - 5)(x - 7) = 0, x \\ne 5 \\Rightarrow x = 7$.\n4) $(x - 1)(x - 6) = 0, x \\ne 1; -3 \\Rightarrow x = 6$."
+        },
+        {
+          "number": "771",
+          "slug": "771",
+          "bookPage": 220,
+          "textMarkdown": "1) $2y^2 = 3y^2 - 6y - 9 \\Rightarrow y^2 - 6y - 9 = 0 \\Rightarrow y = 3 \\pm 3\\sqrt{2}$.\n2) $(3x + 4)(x + 1) = (2x - 9)(x - 3) \\Rightarrow x^2 + 22x - 23 = 0 \\Rightarrow x = -23; 1$.\n3) $(5x + 2)(x + 7) = (4x + 13)(x - 1) \\Rightarrow x^2 + 28x + 27 = 0 \\Rightarrow x = -27; -1$.\n4) $\\frac{(2x - 1)(x - 1)}{x - 1} = 3x - 4 \\Rightarrow 2x - 1 = 3x - 4 \\Rightarrow x = 3$ ($x \\ne 1$)."
+        }
+      ]
+    },
+    {
+      "title": "§ 3. Квадратні рівняння · 23. Раціональні рівняння як математичні моделі реальних ситуацій",
+      "tasks": [
+        {
+          "number": "788",
+          "slug": "788",
+          "bookPage": 230,
+          "textMarkdown": "Нехай швидкість Марини $x$ км/год, тоді Антона $(x + 10)$ км/год. $18$ хв $= 0{,}3$ год.\n$\\frac{90}{x} - \\frac{90}{x + 10} = 0{,}3 \\Rightarrow x^2 + 10x - 3000 = 0 \\Rightarrow x = 50$ ($x > 0$).\n**Відповідь:** $50$ км/год і $60$ км/год."
+        },
+        {
+          "number": "789",
+          "slug": "789",
+          "bookPage": 231,
+          "textMarkdown": "Нехай початкова швидкість $x$ км/год.\n$\\frac{150}{x} + \\frac{240}{x + 5} = 5 \\Rightarrow 5x^2 - 365x - 750 = 0 \\Rightarrow x^2 - 73x - 150 = 0 \\Rightarrow x = 75$ ($x > 0$).\n**Відповідь:** $75$ км/год."
+        },
+        {
+          "number": "790",
+          "slug": "790",
+          "bookPage": 231,
+          "textMarkdown": "Нехай швидкість автобуса $x$ км/год, автомобіля $(x + 20)$ км/год.\n$\\frac{240}{x} - \\frac{240}{x + 20} = 1 \\Rightarrow x^2 + 20x - 4800 = 0 \\Rightarrow x = 60$ ($x > 0$).\n**Відповідь:** $80$ км/год (автомобіль) і $60$ км/год (автобус)."
+        },
+        {
+          "number": "791",
+          "slug": "791",
+          "bookPage": 231,
+          "textMarkdown": "Нехай вона планувала набирати $x$ стор./год, а набирала $(x + 3)$ стор./год.\n$\\frac{180}{x} - \\frac{180}{x + 3} = 5 \\Rightarrow x^2 + 3x - 108 = 0 \\Rightarrow x = 9$ ($x > 0$).\nВона набирала $9 + 3 = 12$ сторінок щогодини.\n**Відповідь:** $12$ сторінок."
+        },
+        {
+          "number": "792",
+          "slug": "792",
+          "bookPage": 231,
+          "textMarkdown": "Нехай другий насос перекачує $x$ м$^3$/год, перший $(x + 5)$ м$^3$/год.\n$\\frac{100}{x} - \\frac{90}{x + 5} = 1 \\Rightarrow x^2 - 5x - 500 = 0 \\Rightarrow x = 25$ ($x > 0$).\n**Відповідь:** $30$ м$^3$/год (перший) і $25$ м$^3$/год (другий)."
+        },
+        {
+          "number": "793",
+          "slug": "793",
+          "bookPage": 231,
+          "textMarkdown": "Нехай робітник мав виготовляти $x$ деталей щодня.\n$\\frac{72}{x} - \\frac{72}{x + 4} = 3 \\Rightarrow x^2 + 4x - 96 = 0 \\Rightarrow x = 8$ ($x > 0$).\nВін виготовляв $8 + 4 = 12$ деталей щодня, отже виконав роботу за $72 : 12 = 6$ днів.\n**Відповідь:** $6$ днів."
+        },
+        {
+          "number": "794",
+          "slug": "794",
+          "bookPage": 231,
+          "textMarkdown": "Нехай власна швидкість катера $x$ км/год ($x > 1$). $1$ год $30$ хв $= 1{,}5$ год.\n$\\frac{16}{x + 1} + \\frac{30}{x - 1} = 1{,}5 \\Rightarrow 1{,}5(x^2 - 1) = 16(x - 1) + 30(x + 1) \\Rightarrow 3x^2 - 92x - 31 = 0 \\Rightarrow x = 31$ ($x > 1$).\n**Відповідь:** $31$ км/год."
+        }
+      ]
+    }
+  ]
+}
