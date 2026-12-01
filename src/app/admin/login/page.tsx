@@ -45,7 +45,7 @@ export default function AdminLoginPage() {
           </div>
           <div>
             <h1 className="text-lg font-bold text-[var(--text)]">Вхід в адмін-панель</h1>
-            <p className="text-xs text-[var(--text-muted)]">RMHA · Керування каталогом</p>
+            <p className="text-xs text-[var(--text-muted)]">Параграф (Paragraf) · Керування каталогом</p>
           </div>
         </div>
 

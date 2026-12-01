@@ -4,7 +4,7 @@ import { Breadcrumbs } from "@/components/public/breadcrumbs";
 
 export const metadata: Metadata = {
   title: "Про сайт",
-  description: "RMHA — швидкий каталог шкільних підручників, робочих зошитів і ГДЗ для 1–11 класів.",
+  description: "Параграф (Paragraf) — швидкий каталог шкільних підручників, робочих зошитів і ГДЗ для 1–11 класів.",
 };
 
 const AVAILABLE_GRADES = [5, 6, 7, 8, 9];
@@ -15,9 +15,9 @@ export default function AboutPage() {
       <Breadcrumbs items={[{ label: "Головна", href: "/" }, { label: "Про сайт" }]} />
 
       <article className="rounded-[28px] border border-[var(--border)] bg-[var(--surface)] p-6 sm:p-8 space-y-4">
-        <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">Про проєкт RMHA</h1>
+        <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">Про проєкт Параграф (Paragraf)</h1>
         <p className="text-sm sm:text-base leading-relaxed text-[var(--text-muted)]">
-          <strong className="text-[var(--text)]">RMHA (Готові домашні завдання)</strong> — це
+          <strong className="text-[var(--text)]">Параграф (Paragraf)</strong> — це
           структурований онлайн-каталог українських шкільних підручників, робочих зошитів і
           готових домашніх завдань (ГДЗ) для 1–11 класів.
         </p>

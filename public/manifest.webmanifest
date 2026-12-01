@@ -1,6 +1,6 @@
 {
-  "name": "RMHA — Підручники та ГДЗ",
-  "short_name": "RMHA",
+  "name": "Параграф (Paragraf) — Підручники та ГДЗ",
+  "short_name": "Параграф",
   "description": "Шкільні підручники, робочі зошити та готові домашні завдання для 1–11 класів",
   "start_url": "/",
   "display": "standalone",

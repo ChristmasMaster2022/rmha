@@ -34,10 +34,10 @@ export default function OpenGraphImage() {
               fontWeight: 700,
             }}
           >
-            R
+            §
           </div>
           <div style={{ fontSize: "28px", fontWeight: 700, letterSpacing: "-0.02em" }}>
-            RMHA
+            Параграф · Paragraf
           </div>
         </div>
 

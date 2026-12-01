@@ -4,7 +4,7 @@ import { Breadcrumbs } from "@/components/public/breadcrumbs";
 
 export const metadata: Metadata = {
   title: "Умови використання (ToS)",
-  description: "Правила користування освітньою платформою RMHA.",
+  description: "Правила користування освітньою платформою Параграф (Paragraf).",
 };
 
 export default function TermsPage() {
@@ -15,7 +15,7 @@ export default function TermsPage() {
       <article className="rounded-[28px] border border-[var(--border)] bg-[var(--surface)] p-6 sm:p-8 space-y-4">
         <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">Умови використання (ToS)</h1>
         <p className="text-sm leading-relaxed text-[var(--text-muted)]">
-          Платформа <strong className="text-[var(--text)]">RMHA (Готові домашні завдання)</strong>{" "}
+          Платформа <strong className="text-[var(--text)]">Параграф (Paragraf)</strong>{" "}
           створена виключно з навчальною та ознайомчою метою для українських школярів 1–11 класів.
         </p>
         <ul className="list-disc pl-5 space-y-2 text-sm text-[var(--text-muted)]">

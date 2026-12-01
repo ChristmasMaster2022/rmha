@@ -4,7 +4,7 @@ import { Breadcrumbs } from "@/components/public/breadcrumbs";
 
 export const metadata: Metadata = {
   title: "Політика конфіденційності",
-  description: "Як RMHA обробляє cookie, локальне сховище та анонімну телеметрію.",
+  description: "Як Параграф (Paragraf) обробляє cookie, локальне сховище та анонімну телеметрію.",
 };
 
 export default function PrivacyPage() {
@@ -15,7 +15,7 @@ export default function PrivacyPage() {
       <article className="rounded-[28px] border border-[var(--border)] bg-[var(--surface)] p-6 sm:p-8 space-y-4">
         <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">Політика конфіденційності</h1>
         <p className="text-sm leading-relaxed text-[var(--text-muted)]">
-          RMHA збирає лише мінімально необхідні дані для роботи бібліотеки:
+          Параграф (Paragraf) збирає лише мінімально необхідні дані для роботи бібліотеки:
         </p>
         <ul className="list-disc pl-5 space-y-2 text-sm text-[var(--text-muted)]">
           <li>

@@ -46,9 +46,9 @@ export function AdminShell({
           <div className="flex items-center gap-3">
             <Link href="/admin" className="flex items-center gap-2 font-bold">
               <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[var(--accent)] text-xs text-white">
-                R
+                §
               </span>
-              <span className="text-sm sm:text-base">RMHA Адмін</span>
+              <span className="text-sm sm:text-base">Параграф Адмін</span>
             </Link>
             <Link
               href="/"

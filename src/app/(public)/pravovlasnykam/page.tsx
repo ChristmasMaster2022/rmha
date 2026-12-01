@@ -4,7 +4,7 @@ import { DmcaForm } from "@/components/public/dmca-form";
 
 export const metadata: Metadata = {
   title: "Правовласникам",
-  description: "Форма звернення для авторів і видавництв щодо матеріалів на сайті RMHA.",
+  description: "Форма звернення для авторів і видавництв щодо матеріалів на сайті Параграф (Paragraf).",
 };
 
 export default function RightsHoldersPage() {

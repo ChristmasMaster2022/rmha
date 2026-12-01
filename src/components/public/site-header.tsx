@@ -12,10 +12,10 @@ export function SiteHeader() {
           <BrandLogo />
           <div>
             <span className="block text-base font-extrabold leading-none tracking-tight text-[var(--text)]">
-              RMHA
+              Параграф
             </span>
             <span className="hidden sm:block text-[11px] font-medium text-[var(--text-muted)]">
-              Готові домашні завдання
+              Paragraf · Підручники та ГДЗ
             </span>
           </div>
         </Link>

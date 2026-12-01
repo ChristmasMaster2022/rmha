@@ -44,7 +44,7 @@ export async function POST(request: NextRequest) {
     const resetUrl = `${siteUrl}/account/reset-password?token=${rawToken}`;
 
     const apiKey = process.env.RESEND_API_KEY;
-    const from = process.env.REPORT_FROM_EMAIL || "RMHA <onboarding@resend.dev>";
+    const from = process.env.REPORT_FROM_EMAIL || "Параграф <onboarding@resend.dev>";
     if (apiKey) {
       await fetch("https://api.resend.com/emails", {
         method: "POST",
@@ -55,7 +55,7 @@ export async function POST(request: NextRequest) {
         body: JSON.stringify({
           from,
           to: [email],
-          subject: "Відновлення пароля на RMHA",
+          subject: "Відновлення пароля на Параграф (Paragraf)",
           text: `Привіт, ${user.name}!\n\nДля встановлення нового пароля перейдіть за посиланням (діє 1 годину):\n${resetUrl}\n\nЯкщо це були не ви, просто ігноруйте цей лист.`,
         }),
       }).catch(() => undefined);

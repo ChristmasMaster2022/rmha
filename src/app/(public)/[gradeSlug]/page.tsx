@@ -31,7 +31,7 @@ export async function generateMetadata({
 
   return {
     title: `${grade.name} — підручники, робочі зошити та ГДЗ`,
-    description: `Усі предмети та шкільні підручники для ${grade.number} класу на сайті RMHA.`,
+    description: `Усі предмети та шкільні підручники для ${grade.number} класу на сайті Параграф.`,
     alternates: { canonical: `/${grade.slug}` },
   };
 }

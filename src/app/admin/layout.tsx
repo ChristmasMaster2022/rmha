@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: {
-    default: "Адмін-панель | RMHA",
-    template: "%s | Адмін RMHA",
+    default: "Адмін-панель | Параграф",
+    template: "%s | Адмін Параграф",
   },
   robots: {
     index: false,

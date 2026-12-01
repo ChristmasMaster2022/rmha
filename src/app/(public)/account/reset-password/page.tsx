@@ -58,7 +58,7 @@ function ResetPasswordForm() {
           </div>
           <div>
             <h1 className="text-lg font-extrabold tracking-tight">Новий пароль</h1>
-            <p className="text-xs text-[var(--text-muted)]">Встановіть новий пароль для вашого акаунту RMHA</p>
+            <p className="text-xs text-[var(--text-muted)]">Встановіть новий пароль для вашого акаунту Параграф</p>
           </div>
         </div>
 
