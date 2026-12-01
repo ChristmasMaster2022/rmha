@@ -58,7 +58,7 @@ export default async function SearchPage({
       <form
         method="GET"
         action="/poshuk"
-        className="flex flex-wrap items-center gap-2.5 rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-3.5"
+        className="flex flex-wrap items-center gap-2.5 rounded-[28px] border border-[var(--border)] bg-[var(--m3-surface-container-low)] p-3.5"
       >
         {q && <input type="hidden" name="q" value={q} />}
 
@@ -66,7 +66,7 @@ export default async function SearchPage({
           name="grade"
           defaultValue={grade ? String(grade) : ""}
           aria-label="Фільтр за класом"
-          className="h-11 rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 text-xs sm:text-sm font-medium"
+          className="h-10 rounded-full border border-[var(--border)] bg-[var(--surface)] px-4 text-xs sm:text-sm font-semibold"
         >
           <option value="">Усі класи</option>
           {Array.from({ length: 11 }, (_, idx) => idx + 1).map((n) => (
@@ -80,7 +80,7 @@ export default async function SearchPage({
           name="subject"
           defaultValue={subject ?? ""}
           aria-label="Фільтр за предметом"
-          className="h-11 max-w-[230px] rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 text-xs sm:text-sm font-medium"
+          className="h-10 max-w-[230px] rounded-full border border-[var(--border)] bg-[var(--surface)] px-4 text-xs sm:text-sm font-semibold"
         >
           <option value="">Усі предмети</option>
           {subjects8.map((s) => (
@@ -94,14 +94,14 @@ export default async function SearchPage({
           name="type"
           defaultValue={type ?? ""}
           aria-label="Фільтр за типом"
-          className="h-11 rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 text-xs sm:text-sm font-medium"
+          className="h-10 rounded-full border border-[var(--border)] bg-[var(--surface)] px-4 text-xs sm:text-sm font-semibold"
         >
           <option value="">Підручники і зошити</option>
           <option value="TEXTBOOK">Лише підручники</option>
           <option value="WORKBOOK">Лише робочі зошити</option>
         </select>
 
-        <label className="tap-target inline-flex cursor-pointer items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 text-xs sm:text-sm font-medium">
+        <label className="inline-flex h-10 cursor-pointer items-center gap-2 rounded-full border border-[var(--border)] bg-[var(--surface)] px-4 text-xs sm:text-sm font-semibold">
           <input
             type="checkbox"
             name="hasGdz"
@@ -114,7 +114,7 @@ export default async function SearchPage({
 
         <button
           type="submit"
-          className="tap-target inline-flex items-center rounded-xl bg-[var(--accent)] px-4 text-xs sm:text-sm font-semibold text-white hover:bg-[var(--accent-hover)]"
+          className="m3-pill-btn inline-flex h-10 items-center bg-[var(--accent)] px-5 text-xs sm:text-sm font-bold text-white hover:bg-[var(--accent-hover)]"
         >
           Застосувати
         </button>
@@ -122,7 +122,7 @@ export default async function SearchPage({
         {(q || grade || subject || type || hasGdz) && (
           <Link
             href="/poshuk"
-            className="tap-target inline-flex items-center rounded-xl px-3 text-xs font-semibold text-[var(--accent)] hover:bg-[var(--accent-soft)]"
+            className="m3-pill-btn inline-flex h-10 items-center bg-[var(--m3-primary-container)] px-4 text-xs font-bold text-[var(--m3-on-primary-container)]"
           >
             Скинути
           </Link>

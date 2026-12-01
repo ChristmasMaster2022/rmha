@@ -12,11 +12,13 @@ export function RecentBooksSection() {
   return (
     <section>
       <div className="mb-3 flex items-center justify-between gap-2">
-        <h2 className="inline-flex items-center gap-2 text-lg font-bold tracking-tight">
+        <h2 className="inline-flex items-center gap-2 text-lg font-extrabold tracking-tight">
           <Clock className="h-4 w-4 text-[var(--accent)]" aria-hidden="true" />
           Нещодавно переглянуті
         </h2>
-        <span className="text-xs text-[var(--text-muted)]">{recent.length}</span>
+        <span className="rounded-full bg-[var(--m3-surface-container)] px-2.5 py-0.5 font-mono text-xs font-bold text-[var(--text-muted)]">
+          {recent.length}
+        </span>
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
@@ -24,11 +26,12 @@ export function RecentBooksSection() {
           <Link
             key={book.slug}
             href={`/${book.gradeNumber}-klas/${book.subjectSlug}/${book.urlSlug}`}
-            className="flex items-center gap-3 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-3 transition-colors hover:border-[var(--accent)]"
+            className="m3-card flex items-center gap-3 rounded-[24px] border border-[var(--border)] bg-[var(--surface)] p-3 hover:border-[var(--accent)]"
           >
             <BookCover
               title={book.title}
               subjectName={book.subjectName}
+              subjectSlug={book.subjectSlug}
               subjectColor={book.subjectColor}
               authorNames={book.authorNames}
               gradeNumber={book.gradeNumber}
@@ -38,7 +41,7 @@ export function RecentBooksSection() {
               size="sm"
             />
             <div className="min-w-0 flex-1">
-              <p className="truncate text-sm font-semibold text-[var(--text)]">
+              <p className="truncate text-sm font-bold text-[var(--text)]">
                 {book.title}
               </p>
               <p className="truncate text-xs text-[var(--text-muted)]">

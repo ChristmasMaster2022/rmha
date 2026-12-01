@@ -1,5 +1,6 @@
 "use client";
 
+import { ChevronDown } from "lucide-react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 
 interface CatalogFiltersProps {
@@ -10,6 +11,37 @@ interface CatalogFiltersProps {
   currentAuthor?: string;
   currentHasGdz?: boolean;
   currentSort?: string;
+}
+
+function FilterSelect({
+  ariaLabel,
+  value,
+  onChange,
+  className = "",
+  children,
+}: {
+  ariaLabel: string;
+  value: string;
+  onChange: (value: string) => void;
+  className?: string;
+  children: React.ReactNode;
+}) {
+  return (
+    <div className={`relative inline-flex items-center ${className}`}>
+      <select
+        aria-label={ariaLabel}
+        value={value}
+        onChange={(e) => onChange(e.target.value)}
+        className="h-10 cursor-pointer appearance-none rounded-full border border-[var(--border)] bg-[var(--surface)] pl-4 pr-9 text-xs sm:text-sm font-semibold text-[var(--text)] transition-colors hover:border-[var(--accent)]"
+      >
+        {children}
+      </select>
+      <ChevronDown
+        className="pointer-events-none absolute right-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[var(--text-muted)]"
+        aria-hidden="true"
+      />
+    </div>
+  );
 }
 
 export function CatalogFilters({
@@ -45,23 +77,21 @@ export function CatalogFilters({
   return (
     <div className="rounded-[28px] border border-[var(--border)] bg-[var(--m3-surface-container-low)]/95 p-3.5 sm:p-4 backdrop-blur-xs">
       <div className="flex flex-wrap items-center gap-2.5">
-        <select
-          aria-label="Тип книги"
+        <FilterSelect
+          ariaLabel="Тип книги"
           value={currentType}
-          onChange={(e) => updateParam("type", e.target.value)}
-          className="h-11 rounded-full border border-[var(--border)] bg-[var(--surface)] px-4 text-xs sm:text-sm font-semibold text-[var(--text)]"
+          onChange={(v) => updateParam("type", v)}
         >
           <option value="">Усі типи</option>
           <option value="TEXTBOOK">Підручники</option>
           <option value="WORKBOOK">Робочі зошити</option>
-        </select>
+        </FilterSelect>
 
         {availableYears.length > 0 && (
-          <select
-            aria-label="Рік видання"
+          <FilterSelect
+            ariaLabel="Рік видання"
             value={currentYear}
-            onChange={(e) => updateParam("year", e.target.value)}
-            className="h-11 rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 text-xs sm:text-sm font-medium text-[var(--text)]"
+            onChange={(v) => updateParam("year", v)}
           >
             <option value="">Усі роки</option>
             {availableYears.map((y) => (
@@ -69,15 +99,14 @@ export function CatalogFilters({
                 {y} рік
               </option>
             ))}
-          </select>
+          </FilterSelect>
         )}
 
         {availableAuthors.length > 1 && (
-          <select
-            aria-label="Автор"
+          <FilterSelect
+            ariaLabel="Автор"
             value={currentAuthor}
-            onChange={(e) => updateParam("author", e.target.value)}
-            className="h-11 rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 text-xs sm:text-sm font-medium text-[var(--text)]"
+            onChange={(v) => updateParam("author", v)}
           >
             <option value="">Усі автори</option>
             {availableAuthors.map((author) => (
@@ -85,10 +114,10 @@ export function CatalogFilters({
                 {author}
               </option>
             ))}
-          </select>
+          </FilterSelect>
         )}
 
-        <label className="tap-target inline-flex cursor-pointer items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 text-xs sm:text-sm font-medium text-[var(--text)]">
+        <label className="inline-flex h-10 cursor-pointer items-center gap-2 rounded-full border border-[var(--border)] bg-[var(--surface)] px-4 text-xs sm:text-sm font-semibold text-[var(--text)] transition-colors hover:border-[var(--accent)]">
           <input
             type="checkbox"
             checked={currentHasGdz}
@@ -98,22 +127,22 @@ export function CatalogFilters({
           <span>Тільки з ГДЗ</span>
         </label>
 
-        <select
-          aria-label="Сортування"
+        <FilterSelect
+          ariaLabel="Сортування"
           value={currentSort}
-          onChange={(e) => updateParam("sort", e.target.value)}
-          className="h-11 rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 text-xs sm:text-sm font-medium text-[var(--text)] sm:ml-auto"
+          onChange={(v) => updateParam("sort", v)}
+          className="sm:ml-auto"
         >
           <option value="newest">Спочатку новіші</option>
           <option value="title">За назвою</option>
           <option value="popular">За переглядами</option>
-        </select>
+        </FilterSelect>
 
         {hasAnyFilter && (
           <button
             type="button"
             onClick={resetAll}
-            className="tap-target inline-flex items-center rounded-xl px-3 text-xs font-semibold text-[var(--accent)] hover:bg-[var(--accent-soft)]"
+            className="m3-pill-btn inline-flex h-10 items-center bg-[var(--m3-primary-container)] px-4 text-xs font-bold text-[var(--m3-on-primary-container)] hover:bg-[var(--accent)] hover:text-white"
           >
             Скинути
           </button>
