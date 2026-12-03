@@ -6,7 +6,7 @@ import { REAL_GDZ_BOOKS } from "@/lib/gdz-data";
 describe("Real GDZ data integration (8th grade 2025)", () => {
   it("links every GDZ module to an existing book slug in REAL_BOOKS_8", () => {
     const validSlugs = new Set(REAL_BOOKS_8.map((b) => b.slug));
-    expect(REAL_GDZ_BOOKS.length).toBe(71);
+    expect(REAL_GDZ_BOOKS.length).toBe(74);
 
     for (const entry of REAL_GDZ_BOOKS) {
       expect(validSlugs.has(entry.bookSlug)).toBe(true);
@@ -61,8 +61,8 @@ describe("Real GDZ data integration (8th grade 2025)", () => {
 
   it("filters books with real GDZ via searchCatalog({ hasGdz: true })", async () => {
     const res = await searchCatalog({ hasGdz: true, limit: 100 });
-    expect(res.total).toBe(71);
-    expect(res.books.length).toBe(71);
+    expect(res.total).toBe(74);
+    expect(res.books.length).toBe(74);
     expect(res.books.every((b) => b.gdzCount > 0)).toBe(true);
   });
 });

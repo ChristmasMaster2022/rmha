@@ -36,6 +36,7 @@ import { KHIMIIA_LASHEVSKA_2025_GDZ } from "./khimiia-8-klas-lashevska-2025";
 import { KHIMIIA_POPEL_2025_GDZ } from "./khimiia-8-klas-popel-2025";
 import { KHIMIIA_YAROSHENKO_2025_GDZ } from "./khimiia-8-klas-yaroshenko-2025";
 import { LIT_UKR_ZAR_YATSENKO_2025_CH1_GDZ } from "./literatura-ukrainska-ta-zarubizhna-8-klas-yatsenko-2025-ch-1";
+import { LIT_UKR_ZAR_YATSENKO_2025_CH2_GDZ } from "./literatura-ukrainska-ta-zarubizhna-8-klas-yatsenko-2025-ch-2";
 import { MYSTETSTVO_HAIDAMAKA_2025_GDZ } from "./mystetstvo-8-klas-haidamaka-2025";
 import { MYSTETSTVO_KIZILOVA_2025_GDZ } from "./mystetstvo-8-klas-kizilova-2025";
 import { MYSTETSTVO_KOMAROVSKA_2025_GDZ } from "./mystetstvo-8-klas-komarovska-2025";
@@ -56,6 +57,8 @@ import { UKR_MOVA_AVRAMENKO_2025_GDZ } from "./ukrainska-mova-8-klas-avramenko-2
 import { UKR_MOVA_HOLUB_2025_GDZ } from "./ukrainska-mova-8-klas-holub-2025";
 import { UKR_MOVA_ONATII_2025_GDZ } from "./ukrainska-mova-8-klas-onatii-2025";
 import { UKR_MOVA_ZABOLOTNYI_2025_GDZ } from "./ukrainska-mova-8-klas-zabolotnyi-2025";
+import { UKR_MOVA_LIT_STARAHINA_2025_CH1_GDZ } from "./ukrainska-mova-ta-literatury-8-klas-starahina-2025-ch-1";
+import { UKR_MOVA_LIT_STARAHINA_2025_CH2_GDZ } from "./ukrainska-mova-ta-literatury-8-klas-starahina-2025-ch-2";
 import { VSESVITNIA_ISTORIIA_HISEM_2025_GDZ } from "./vsesvitnia-istoriia-8-klas-hisem-2025";
 import { VSESVITNIA_ISTORIIA_LADYCHENKO_2025_GDZ } from "./vsesvitnia-istoriia-8-klas-ladychenko-2025";
 import { VSESVITNIA_ISTORIIA_POMETUN_2025_GDZ } from "./vsesvitnia-istoriia-8-klas-pometun-2025";
@@ -110,6 +113,7 @@ export const REAL_GDZ_BOOKS: RealGdzBookData[] = [
   KHIMIIA_POPEL_2025_GDZ,
   KHIMIIA_YAROSHENKO_2025_GDZ,
   LIT_UKR_ZAR_YATSENKO_2025_CH1_GDZ,
+  LIT_UKR_ZAR_YATSENKO_2025_CH2_GDZ,
   MYSTETSTVO_HAIDAMAKA_2025_GDZ,
   MYSTETSTVO_KIZILOVA_2025_GDZ,
   MYSTETSTVO_KOMAROVSKA_2025_GDZ,
@@ -130,6 +134,8 @@ export const REAL_GDZ_BOOKS: RealGdzBookData[] = [
   UKR_MOVA_HOLUB_2025_GDZ,
   UKR_MOVA_ONATII_2025_GDZ,
   UKR_MOVA_ZABOLOTNYI_2025_GDZ,
+  UKR_MOVA_LIT_STARAHINA_2025_CH1_GDZ,
+  UKR_MOVA_LIT_STARAHINA_2025_CH2_GDZ,
   VSESVITNIA_ISTORIIA_HISEM_2025_GDZ,
   VSESVITNIA_ISTORIIA_LADYCHENKO_2025_GDZ,
   VSESVITNIA_ISTORIIA_POMETUN_2025_GDZ,
