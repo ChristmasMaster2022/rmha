@@ -50,6 +50,7 @@ import { TEKHNOLOHII_8_KLAS_TERESHCHUK_2025_GDZ } from "./tekhnolohii-8-klas-ter
 import { UKR_LIT_ARKHYPOVA_2025_GDZ } from "./ukrainska-literatura-8-klas-arkhypova-2025";
 import { UKR_LIT_AVRAMENKO_2025_GDZ } from "./ukrainska-literatura-8-klas-avramenko-2025";
 import { UKR_LIT_KALYNYCH_2025_GDZ } from "./ukrainska-literatura-8-klas-kalynych-2025";
+import { UKR_LIT_YATSENKO_2025_GDZ } from "./ukrainska-literatura-8-klas-yatsenko-2025";
 import { UKR_LIT_ZABOLOTNYI_2025_GDZ } from "./ukrainska-literatura-8-klas-zabolotnyi-2025";
 import { UKR_MOVA_AVRAMENKO_2025_GDZ } from "./ukrainska-mova-8-klas-avramenko-2025";
 import { UKR_MOVA_HOLUB_2025_GDZ } from "./ukrainska-mova-8-klas-holub-2025";
@@ -123,6 +124,7 @@ export const REAL_GDZ_BOOKS: RealGdzBookData[] = [
   UKR_LIT_ARKHYPOVA_2025_GDZ,
   UKR_LIT_AVRAMENKO_2025_GDZ,
   UKR_LIT_KALYNYCH_2025_GDZ,
+  UKR_LIT_YATSENKO_2025_GDZ,
   UKR_LIT_ZABOLOTNYI_2025_GDZ,
   UKR_MOVA_AVRAMENKO_2025_GDZ,
   UKR_MOVA_HOLUB_2025_GDZ,
