@@ -2,11 +2,15 @@ import crypto from "node:crypto";
 import { NextRequest, NextResponse } from "next/server";
 import sharp from "sharp";
 import { requireAdmin } from "@/lib/auth/guard";
+import { verifySameOrigin } from "@/lib/auth/rate-limit";
 import { getStorage } from "@/lib/storage";
 
 export const runtime = "nodejs";
 
 export async function POST(request: NextRequest) {
+  if (!verifySameOrigin(request)) {
+    return NextResponse.json({ error: "Некоректне джерело запиту" }, { status: 403 });
+  }
   const auth = await requireAdmin();
   if (!auth.ok) {
     return NextResponse.json({ error: "Не авторизовано" }, { status: auth.status });

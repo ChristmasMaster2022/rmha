@@ -1,7 +1,7 @@
 import { ArrowLeft } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { Breadcrumbs } from "@/components/public/breadcrumbs";
 import { GdzGrid } from "@/components/public/gdz-grid";
 import { SubjectPageBackdrop } from "@/components/public/subject-page-backdrop";
@@ -21,6 +21,7 @@ export async function generateMetadata({
   return {
     title: `ГДЗ ${book.title}`,
     description: `Готові домашні завдання до підручника ${book.title}: швидкий перехід до потрібної вправи.`,
+    alternates: { canonical: `/${gradeSlug}/${subjectSlug}/${book.urlSlug}/gdz` },
   };
 }
 
@@ -32,6 +33,9 @@ export default async function BookGdzIndexPage({
   const { gradeSlug, subjectSlug, bookSlug } = await params;
   const book = await getBookDetail(gradeSlug, subjectSlug, bookSlug);
   if (!book) notFound();
+  if (bookSlug !== book.urlSlug) {
+    permanentRedirect(`/${gradeSlug}/${subjectSlug}/${book.urlSlug}/gdz`);
+  }
 
   const primaryGrade = book.gradeNumbers[0] ?? 8;
   const bookPath = `/${gradeSlug}/${subjectSlug}/${book.urlSlug}`;

@@ -23,6 +23,12 @@ interface BookVisitTrackerProps {
 export function BookVisitTracker({ book }: BookVisitTrackerProps) {
   useEffect(() => {
     recordRecentBook(book);
+    try {
+      const consent = localStorage.getItem("rmha-consent-v1");
+      if (!consent || consent === "rejected") return;
+    } catch {
+      return;
+    }
     fetch(`/api/books/${encodeURIComponent(book.slug)}/view`, {
       method: "POST",
     }).catch(() => undefined);

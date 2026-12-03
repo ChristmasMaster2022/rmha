@@ -2,6 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { NextRequest, NextResponse } from "next/server";
 import { requireAdmin } from "@/lib/auth/guard";
+import { verifySameOrigin } from "@/lib/auth/rate-limit";
 import { prisma } from "@/lib/db";
 
 export const runtime = "nodejs";
@@ -13,6 +14,9 @@ function getChunkDir(sessionId: string): string {
 }
 
 export async function POST(request: NextRequest) {
+  if (!verifySameOrigin(request)) {
+    return NextResponse.json({ error: "Некоректне джерело запиту" }, { status: 403 });
+  }
   const auth = await requireAdmin();
   if (!auth.ok) {
     return NextResponse.json({ error: "Не авторизовано" }, { status: auth.status });

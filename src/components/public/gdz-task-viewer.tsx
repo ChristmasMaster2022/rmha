@@ -63,6 +63,12 @@ export function GdzTaskViewer({
 
   useEffect(() => {
     if (task.id.startsWith("static-task-")) return;
+    try {
+      const consent = localStorage.getItem("rmha-consent-v1");
+      if (!consent || consent === "rejected") return;
+    } catch {
+      return;
+    }
     fetch(`/api/gdz/${encodeURIComponent(task.id)}/view`, {
       method: "POST",
     }).catch(() => undefined);
@@ -101,7 +107,7 @@ export function GdzTaskViewer({
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           name: "Помилка в ГДЗ",
-          email: reportEmail.trim() || "student@rmha.local",
+          email: reportEmail.trim() || "student@parahraf.local",
           bookUrl: `${window.location.origin}${basePath}/gdz/${task.slug}`,
           message: `Завдання №${task.number} (${book.title}): ${reportText.trim()}`,
         }),

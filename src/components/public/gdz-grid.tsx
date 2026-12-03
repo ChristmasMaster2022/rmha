@@ -45,7 +45,11 @@ export function GdzGrid({ basePath, sections, unsectionedTasks }: GdzGridProps) 
   }
 
   function toggleSection(id: string) {
-    setExpandAll(false);
+    if (expandAll) {
+      setExpandAll(false);
+      setOpenIds(new Set(sections.map((s) => s.id).filter((sid) => sid !== id)));
+      return;
+    }
     setOpenIds((prev) => {
       const next = new Set(prev);
       if (next.has(id)) next.delete(id);

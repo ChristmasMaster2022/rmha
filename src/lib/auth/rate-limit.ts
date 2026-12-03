@@ -176,6 +176,11 @@ export function verifySameOrigin(request: Request): boolean {
       return false;
     }
   }
+
+  const method = (request.method || "GET").toUpperCase();
+  if (method === "POST" || method === "PUT" || method === "PATCH" || method === "DELETE") {
+    return false;
+  }
   return true;
 }
 
@@ -188,7 +193,7 @@ export async function checkDistributedRateLimit(
   if (isDatabaseConfigured()) {
     try {
       const existing = await prisma.loginAttempt.findUnique({ where: { key } });
-      if (!existing || existing.updatedAt.getTime() + windowMs <= now) {
+      if (!existing || !existing.blockedUntil || existing.blockedUntil.getTime() <= now) {
         await prisma.loginAttempt.upsert({
           where: { key },
           create: { key, count: 1, blockedUntil: new Date(now + windowMs) },

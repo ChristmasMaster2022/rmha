@@ -85,26 +85,29 @@ export function SearchBar({
     }
   }
 
+  const navItems: { href: string }[] = [
+    ...subjects.map((s) => ({ href: `/8-klas/${s.slug}` })),
+    ...books.map((b) => ({ href: `/${b.gradeNumbers[0] ?? 8}-klas/${b.subjectSlug}/${b.urlSlug}` })),
+  ];
+
   function handleKeyDown(e: React.KeyboardEvent<HTMLInputElement>) {
-    if (!showDropdown || books.length === 0) {
+    if (!showDropdown || navItems.length === 0) {
       if (e.key === "Escape") setOpen(false);
       return;
     }
     if (e.key === "ArrowDown") {
       e.preventDefault();
-      setActiveIndex((prev) => (prev + 1) % books.length);
+      setActiveIndex((prev) => (prev + 1) % navItems.length);
     } else if (e.key === "ArrowUp") {
       e.preventDefault();
-      setActiveIndex((prev) => (prev <= 0 ? books.length - 1 : prev - 1));
+      setActiveIndex((prev) => (prev <= 0 ? navItems.length - 1 : prev - 1));
     } else if (e.key === "Escape") {
       setOpen(false);
       setActiveIndex(-1);
-    } else if (e.key === "Enter" && activeIndex >= 0 && books[activeIndex]) {
+    } else if (e.key === "Enter" && activeIndex >= 0 && navItems[activeIndex]) {
       e.preventDefault();
-      const b = books[activeIndex];
-      const grade = b.gradeNumbers[0] ?? 8;
       setOpen(false);
-      router.push(`/${grade}-klas/${b.subjectSlug}/${b.urlSlug}`);
+      router.push(navItems[activeIndex].href);
     }
   }
 
@@ -177,12 +180,16 @@ export function SearchBar({
                 Предмети (8 клас)
               </p>
               <div className="flex flex-wrap gap-1.5">
-                {subjects.map((subject) => (
+                {subjects.map((subject, idx) => (
                   <Link
                     key={subject.slug}
                     href={`/8-klas/${subject.slug}`}
                     onClick={() => setOpen(false)}
-                    className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface-muted)] px-2.5 py-1.5 text-xs font-medium text-[var(--text)] hover:border-[var(--accent)]"
+                    className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium text-[var(--text)] ${
+                      activeIndex === idx
+                        ? "border-[var(--accent)] bg-[var(--m3-primary-container)]"
+                        : "border-[var(--border)] bg-[var(--surface-muted)] hover:border-[var(--accent)]"
+                    }`}
                   >
                     <span
                       className="h-2 w-2 rounded-full"
@@ -199,7 +206,7 @@ export function SearchBar({
             <ul className="divide-y divide-[var(--border)]">
               {books.map((book, idx) => {
                 const grade = book.gradeNumbers[0] ?? 8;
-                const isHighlighted = idx === activeIndex;
+                const isHighlighted = subjects.length + idx === activeIndex;
                 return (
                   <li key={book.slug}>
                     <Link

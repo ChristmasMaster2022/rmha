@@ -1,7 +1,7 @@
 import { BookOpen, CheckSquare } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { BookCover } from "@/components/public/book-cover";
 import { BookVisitTracker } from "@/components/public/book-visit-tracker";
 import { Breadcrumbs } from "@/components/public/breadcrumbs";
@@ -57,6 +57,9 @@ export default async function BookDetailPage({
   const book = await getBookDetail(gradeSlug, subjectSlug, bookSlug);
   if (!book) {
     notFound();
+  }
+  if (bookSlug !== book.urlSlug) {
+    permanentRedirect(`/${gradeSlug}/${subjectSlug}/${book.urlSlug}`);
   }
 
   const primaryGrade = book.gradeNumbers[0] ?? 8;
@@ -265,34 +268,33 @@ export default async function BookDetailPage({
               Відкрити пошук по номерах →
             </Link>
           </div>
-          <div className="space-y-5">
-            {book.sections.map((section) => (
-              <div key={section.id}>
-                <h3 className="text-sm font-bold text-[var(--text)] mb-2">
-                  {section.title}
-                </h3>
-                <div className="flex flex-wrap gap-2">
-                  {section.tasks.slice(0, 24).map((task) => (
-                    <Link
-                      key={task.id}
-                      href={`${basePath}/gdz/${task.slug}`}
-                      className="tap-target m3-spring inline-flex min-w-[52px] items-center justify-center rounded-2xl border border-[var(--border)] bg-[var(--bg)] px-3 font-mono text-sm font-semibold hover:border-[var(--accent)] hover:bg-[var(--m3-primary-container)] hover:text-[var(--m3-on-primary-container)]"
-                    >
-                      {task.number}
-                    </Link>
-                  ))}
-                  {section.tasks.length > 24 && (
-                    <Link
-                      href={`${basePath}/gdz`}
-                      className="tap-target m3-pill-btn inline-flex items-center justify-center bg-[var(--m3-surface-container)] px-4 text-xs font-bold text-[var(--accent)] hover:bg-[var(--m3-primary-container)] hover:text-[var(--m3-on-primary-container)]"
-                    >
-                      Усі {section.tasks.length} →
-                    </Link>
-                  )}
-                </div>
-              </div>
-            ))}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            {book.sections.slice(0, 8).map((section) => {
+              const firstTask = section.tasks[0];
+              return (
+                <Link
+                  key={section.id}
+                  href={firstTask ? `${basePath}/gdz/${firstTask.slug}` : `${basePath}/gdz`}
+                  className="flex items-center justify-between gap-3 rounded-2xl border border-[var(--border)] bg-[var(--bg)] px-4 py-3 text-sm transition-colors hover:border-[var(--accent)] hover:bg-[var(--m3-surface-container)]"
+                >
+                  <span className="truncate font-semibold text-[var(--text)]">{section.title}</span>
+                  <span className="shrink-0 rounded-full bg-[var(--m3-surface-container)] px-2.5 py-0.5 font-mono text-xs font-bold text-[var(--text-muted)]">
+                    {section.tasks.length} завд.
+                  </span>
+                </Link>
+              );
+            })}
           </div>
+          {book.sections.length > 8 && (
+            <div className="mt-4 flex justify-center">
+              <Link
+                href={`${basePath}/gdz`}
+                className="tap-target m3-pill-btn inline-flex items-center justify-center bg-[var(--m3-primary-container)] px-6 text-xs font-bold text-[var(--m3-on-primary-container)] hover:opacity-90"
+              >
+                Усі {book.sections.length} розділів ({totalTasks} завдань) →
+              </Link>
+            </div>
+          )}
         </section>
       ) : (
         <section className="rounded-[28px] border border-[var(--border)] bg-[var(--surface)]/95 p-5 sm:p-6 backdrop-blur-xs">

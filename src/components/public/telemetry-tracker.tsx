@@ -5,12 +5,17 @@ import { useEffect } from "react";
 
 const CONSENT_KEY = "rmha-consent-v1";
 
-function sendPageView(pathname: string) {
+function hasAnalyticsConsent(): boolean {
   try {
-    if (!localStorage.getItem(CONSENT_KEY)) return;
+    const val = localStorage.getItem(CONSENT_KEY);
+    return Boolean(val && val !== "rejected");
   } catch {
-    return;
+    return false;
   }
+}
+
+function sendPageView(pathname: string) {
+  if (!hasAnalyticsConsent()) return;
 
   const payload = JSON.stringify({ event: "page_view", path: pathname });
   if (typeof navigator !== "undefined" && typeof navigator.sendBeacon === "function") {

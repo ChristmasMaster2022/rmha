@@ -23,7 +23,12 @@ export async function GET(request: NextRequest) {
   const session = await getUserSession();
 
   if (!session) {
-    return NextResponse.json({ user: null, bookSlugs: [], books: [], dbConfigured });
+    return NextResponse.json({
+      user: null,
+      bookSlugs: [],
+      books: [],
+      ...(process.env.NODE_ENV !== "production" ? { dbConfigured } : {}),
+    });
   }
 
   let bookSlugs: string[] = [];
@@ -131,6 +136,23 @@ export async function DELETE(request: NextRequest) {
   }
   if (!isDatabaseConfigured()) {
     return NextResponse.json({ error: "База даних не підключена" }, { status: 503 });
+  }
+
+  const body = (await request.json().catch(() => null)) as { password?: unknown } | null;
+  const password = typeof body?.password === "string" ? body.password : "";
+  if (!password) {
+    return NextResponse.json(
+      { error: "Введіть поточний пароль для підтвердження видалення" },
+      { status: 400 }
+    );
+  }
+
+  const existing = await prisma.user.findUnique({
+    where: { id: session.sub },
+    select: { passwordHash: true },
+  });
+  if (!existing || !(await verifyPassword(password, existing.passwordHash))) {
+    return NextResponse.json({ error: "Невірний пароль" }, { status: 403 });
   }
 
   await prisma.user.delete({ where: { id: session.sub } });

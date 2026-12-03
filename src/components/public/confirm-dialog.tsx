@@ -9,6 +9,8 @@ interface ConfirmDialogProps {
   confirmLabel?: string;
   cancelLabel?: string;
   danger?: boolean;
+  confirmDisabled?: boolean;
+  children?: React.ReactNode;
   onConfirm: () => void;
   onCancel: () => void;
 }
@@ -20,6 +22,8 @@ export function ConfirmDialog({
   confirmLabel = "Підтвердити",
   cancelLabel = "Скасувати",
   danger = false,
+  confirmDisabled = false,
+  children,
   onConfirm,
   onCancel,
 }: ConfirmDialogProps) {
@@ -48,6 +52,7 @@ export function ConfirmDialog({
           </button>
         </div>
         <p className="mt-2 text-sm leading-relaxed text-[var(--text-muted)]">{description}</p>
+        {children}
         <div className="mt-6 flex items-center justify-end gap-2">
           <button
             type="button"
@@ -58,8 +63,9 @@ export function ConfirmDialog({
           </button>
           <button
             type="button"
+            disabled={confirmDisabled}
             onClick={onConfirm}
-            className={`tap-target m3-pill-btn px-5 text-xs font-bold text-white ${
+            className={`tap-target m3-pill-btn px-5 text-xs font-bold text-white disabled:opacity-50 ${
               danger
                 ? "bg-red-600 hover:bg-red-700"
                 : "bg-[var(--accent)] hover:bg-[var(--accent-hover)]"

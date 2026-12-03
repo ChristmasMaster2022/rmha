@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
 import { requireAdmin } from "@/lib/auth/guard";
-import { checkDistributedRateLimit, getClientIp } from "@/lib/auth/rate-limit";
+import { checkDistributedRateLimit, getClientIp, verifySameOrigin } from "@/lib/auth/rate-limit";
 import { isDatabaseConfigured, prisma, withDbTimeout } from "@/lib/db";
 
 const eventSchema = z.object({
@@ -10,6 +10,9 @@ const eventSchema = z.object({
 });
 
 export async function POST(request: NextRequest) {
+  if (!verifySameOrigin(request)) {
+    return NextResponse.json({ ok: false }, { status: 403 });
+  }
   const rate = await checkDistributedRateLimit(`telemetry:${getClientIp(request)}`, 60, 60 * 1000);
   if (!rate.allowed) {
     return NextResponse.json({ ok: false }, { status: 429 });

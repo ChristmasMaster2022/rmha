@@ -8,6 +8,7 @@ import { getSubjectsByGrade, searchCatalog } from "@/lib/catalog";
 export const metadata: Metadata = {
   title: "Пошук підручників і ГДЗ",
   description: "Швидкий пошук шкільних підручників, робочих зошитів і ГДЗ за предметом, класом або автором.",
+  alternates: { canonical: "/poshuk" },
 };
 
 export const dynamic = "force-dynamic";

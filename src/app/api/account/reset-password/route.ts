@@ -2,7 +2,7 @@ import crypto from "node:crypto";
 import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
 import { hashPassword } from "@/lib/auth/password";
-import { verifySameOrigin } from "@/lib/auth/rate-limit";
+import { checkDistributedRateLimit, getClientIp, verifySameOrigin } from "@/lib/auth/rate-limit";
 import { isDatabaseConfigured, prisma } from "@/lib/db";
 
 const resetSchema = z.object({
@@ -13,6 +13,13 @@ const resetSchema = z.object({
 export async function POST(request: NextRequest) {
   if (!verifySameOrigin(request)) {
     return NextResponse.json({ error: "Forbidden" }, { status: 403 });
+  }
+  const rate = await checkDistributedRateLimit(`reset:${getClientIp(request)}`, 10, 15 * 60 * 1000);
+  if (!rate.allowed) {
+    return NextResponse.json(
+      { error: "Забагато спроб. Спробуйте пізніше." },
+      { status: 429, headers: { "Retry-After": String(rate.retryAfterSeconds) } }
+    );
   }
   if (!isDatabaseConfigured()) {
     return NextResponse.json({ error: "База даних не підключена" }, { status: 503 });

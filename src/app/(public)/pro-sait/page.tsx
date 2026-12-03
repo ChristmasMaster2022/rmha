@@ -5,6 +5,7 @@ import { Breadcrumbs } from "@/components/public/breadcrumbs";
 export const metadata: Metadata = {
   title: "Про сайт",
   description: "Параграф (Paragraf) — швидкий каталог шкільних підручників, робочих зошитів і ГДЗ для 1–11 класів.",
+  alternates: { canonical: "/pro-sait" },
 };
 
 const AVAILABLE_GRADES = [5, 6, 7, 8, 9];

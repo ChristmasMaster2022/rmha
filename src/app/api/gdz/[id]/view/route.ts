@@ -1,11 +1,14 @@
 import { NextRequest, NextResponse } from "next/server";
-import { checkDistributedRateLimit, getClientIp } from "@/lib/auth/rate-limit";
+import { checkDistributedRateLimit, getClientIp, verifySameOrigin } from "@/lib/auth/rate-limit";
 import { incrementGdzTaskView } from "@/lib/catalog";
 
 export async function POST(
   request: NextRequest,
   context: { params: Promise<{ id: string }> }
 ) {
+  if (!verifySameOrigin(request)) {
+    return NextResponse.json({ ok: false }, { status: 403 });
+  }
   const { id } = await context.params;
   if (!id || id.startsWith("static-task-")) {
     return NextResponse.json({ ok: true });

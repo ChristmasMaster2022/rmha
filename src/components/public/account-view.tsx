@@ -47,6 +47,8 @@ export function AccountView({
   const [newPassword, setNewPassword] = useState("");
   const [profileNotice, setProfileNotice] = useState<string | null>(null);
   const [confirmDeleteOpen, setConfirmDeleteOpen] = useState(false);
+  const [deletePassword, setDeletePassword] = useState("");
+  const [deleteError, setDeleteError] = useState<string | null>(null);
   const [deleting, setDeleting] = useState(false);
 
   // Автоматична синхронізація локального Обраного з акаунтом (#37)
@@ -537,18 +539,50 @@ export function AccountView({
         description="Акаунт і список обраних підручників у хмарі будуть видалені безповоротно."
         confirmLabel={deleting ? "Видалення..." : "Видалити назавжди"}
         danger
-        onCancel={() => setConfirmDeleteOpen(false)}
-        onConfirm={async () => {
-          setDeleting(true);
-          const res = await fetch("/api/account/me", { method: "DELETE" });
-          setDeleting(false);
+        confirmDisabled={deleting || deletePassword.length === 0}
+        onCancel={() => {
           setConfirmDeleteOpen(false);
+          setDeletePassword("");
+          setDeleteError(null);
+        }}
+        onConfirm={async () => {
+          setDeleteError(null);
+          setDeleting(true);
+          const res = await fetch("/api/account/me", {
+            method: "DELETE",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ password: deletePassword }),
+          });
+          setDeleting(false);
           if (res.ok) {
+            setConfirmDeleteOpen(false);
+            setDeletePassword("");
             setUser(null);
             router.refresh();
+          } else {
+            const err = (await res.json().catch(() => ({}))) as { error?: string };
+            setDeleteError(err.error ?? "Не вдалося видалити акаунт");
           }
         }}
-      />
+      >
+        <div className="mt-4 space-y-2">
+          <label className="block text-xs font-semibold text-[var(--text)]">
+            Підтвердіть поточним паролем
+          </label>
+          <input
+            type="password"
+            value={deletePassword}
+            onChange={(e) => setDeletePassword(e.target.value)}
+            placeholder="Ваш пароль"
+            className="h-10 w-full rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 text-sm"
+          />
+          {deleteError && (
+            <p role="alert" className="text-xs font-semibold text-red-600 dark:text-red-400">
+              {deleteError}
+            </p>
+          )}
+        </div>
+      </ConfirmDialog>
 
       <section className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5 space-y-4">
         <div>

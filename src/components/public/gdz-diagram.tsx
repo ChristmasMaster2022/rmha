@@ -11,12 +11,22 @@ type DiagramKind =
   | "hyperbola"
   | "physics-force";
 
-function detectDiagramKind(subjectSlug: string, text: string, sectionTitle?: string | null): DiagramKind | null {
+export function detectDiagramKind(
+  subjectSlug: string,
+  text: string,
+  sectionTitle?: string | null
+): DiagramKind | null {
   const hay = `${sectionTitle ?? ""} ${text}`.toLowerCase();
   if (subjectSlug === "heometriia" || subjectSlug === "matematyka") {
     if (hay.includes("суміжн") || hay.includes("вертикальн")) return "supplementary-angles";
     if (hay.includes("січна") || hay.includes("\\parallel")) return "parallel-lines";
-    if (hay.includes("піфагор") || hay.includes("прямокутн") || hay.includes("гіпотенуз")) return "right-triangle";
+    if (
+      hay.includes("піфагор") ||
+      hay.includes("гіпотенуз") ||
+      /прямокутн(?:ий|ого|ому|им|і|их)\s+трикутн/.test(hay)
+    ) {
+      return "right-triangle";
+    }
     if (hay.includes("паралелограм") || hay.includes("ромб")) return "parallelogram";
     if (hay.includes("трапец")) return "trapezoid";
     if (hay.includes("коло") || hay.includes("вписан") || hay.includes("описан")) return "circle";
@@ -26,7 +36,12 @@ function detectDiagramKind(subjectSlug: string, text: string, sectionTitle?: str
     if (hay.includes("гіпербола") || hay.includes("\\frac{k}{x}") || hay.includes("k/x")) return "hyperbola";
   }
   if (subjectSlug === "fizyka") {
-    if (hay.includes("сил") || hay.includes("швидкіст") || hay.includes("ньютон") || hay.includes("м/с")) {
+    const isElectricity =
+      /сил[аиу]\s+струм|напруг|опір|ампер|вольт|ом\b|електрич|резистор|конденсатор/.test(hay);
+    if (
+      !isElectricity &&
+      (/\bсил[аиу]?\b/.test(hay) || hay.includes("швидкіст") || hay.includes("ньютон") || hay.includes("м/с"))
+    ) {
       return "physics-force";
     }
   }

@@ -24,8 +24,17 @@ export function ConsentBanner() {
 
   function accept() {
     try {
-      localStorage.setItem(CONSENT_KEY, new Date().toISOString());
+      localStorage.setItem(CONSENT_KEY, "accepted");
       window.dispatchEvent(new Event("rmha-consent-accepted"));
+    } catch {
+      // ignore
+    }
+    setVisible(false);
+  }
+
+  function reject() {
+    try {
+      localStorage.setItem(CONSENT_KEY, "rejected");
     } catch {
       // ignore
     }
@@ -58,7 +67,7 @@ export function ConsentBanner() {
             </Link>
             .
           </p>
-          <div className="mt-3 flex items-center gap-2">
+          <div className="mt-3 flex flex-wrap items-center gap-2">
             <button
               type="button"
               onClick={accept}
@@ -66,6 +75,13 @@ export function ConsentBanner() {
             >
               <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
               Прийняти
+            </button>
+            <button
+              type="button"
+              onClick={reject}
+              className="tap-target inline-flex items-center rounded-full border border-[var(--border)] bg-[var(--m3-surface-container)] px-4 py-2 text-xs font-bold text-[var(--text)] transition-colors hover:border-[var(--accent)]"
+            >
+              Тільки необхідні
             </button>
           </div>
         </div>

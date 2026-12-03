@@ -11,6 +11,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/poshuk`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
     { url: `${siteUrl}/pro-sait`, lastModified: now, changeFrequency: "monthly", priority: 0.4 },
     { url: `${siteUrl}/pravovlasnykam`, lastModified: now, changeFrequency: "monthly", priority: 0.3 },
+    { url: `${siteUrl}/privacy`, lastModified: now, changeFrequency: "monthly", priority: 0.2 },
+    { url: `${siteUrl}/terms`, lastModified: now, changeFrequency: "monthly", priority: 0.2 },
   ];
 
   for (const grade of REAL_GRADES) {

@@ -73,16 +73,19 @@ export function BookReader({
   const [searchOpen, setSearchOpen] = useState(false);
   const [searchTerm, setSearchTerm] = useState("");
   const [searchingPdf, setSearchingPdf] = useState(false);
+  const [searchHasRun, setSearchHasRun] = useState(false);
   const [searchMatches, setSearchMatches] = useState<{ page: number; snippet: string }[]>([]);
 
   // Офлайн збереження (#41)
   const [offlineState, setOfflineState] = useState<"idle" | "saving" | "saved">("idle");
+  const [offlineProgress, setOfflineProgress] = useState<string | null>(null);
 
   const wrapperRef = useRef<HTMLDivElement>(null);
   const viewportRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const secondCanvasRef = useRef<HTMLCanvasElement>(null);
   const pdfDocRef = useRef<PDFDocumentProxy | null>(null);
+  const searchCancelRef = useRef(false);
   const touchStartRef = useRef<{ x: number; y: number } | null>(null);
   const pinchStartRef = useRef<{ dist: number; zoom: number } | null>(null);
 
@@ -334,6 +337,8 @@ export function BookReader({
     e.preventDefault();
     const q = searchTerm.trim().toLowerCase();
     if (q.length < 2) return;
+    searchCancelRef.current = false;
+    setSearchHasRun(true);
     setSearchingPdf(true);
     setSearchMatches([]);
     try {
@@ -348,6 +353,7 @@ export function BookReader({
       const results: { page: number; snippet: string }[] = [];
       const limit = Math.min(doc.numPages, 320);
       for (let p = 1; p <= limit; p += 1) {
+        if (searchCancelRef.current) break;
         const page = await doc.getPage(p);
         const content = await page.getTextContent();
         const text = content.items
@@ -373,17 +379,25 @@ export function BookReader({
   async function handleSaveOffline() {
     if (typeof caches === "undefined" || offlineState === "saving") return;
     setOfflineState("saving");
+    setOfflineProgress(isImageMode ? `0/${pages.length}` : "PDF...");
     try {
       const cache = await caches.open(OFFLINE_CACHE_NAME);
       if (isImageMode) {
-        await Promise.all(pages.slice(0, 60).map((p) => cache.add(p.imageUrl).catch(() => undefined)));
+        const batchSize = 15;
+        for (let i = 0; i < pages.length; i += batchSize) {
+          const chunk = pages.slice(i, i + batchSize);
+          await Promise.all(chunk.map((p) => cache.add(p.imageUrl).catch(() => undefined)));
+          setOfflineProgress(`${Math.min(i + batchSize, pages.length)}/${pages.length}`);
+        }
       }
       if (hasPdfSource) {
-        await cache.add(pdfApiUrl);
+        await cache.add(pdfApiUrl).catch(() => undefined);
       }
       setOfflineState("saved");
     } catch {
       setOfflineState("idle");
+    } finally {
+      setOfflineProgress(null);
     }
   }
 
@@ -568,12 +582,12 @@ export function BookReader({
           </button>
 
           {/* Зберегти офлайн (#41) */}
-          {hasPdfSource && (
+          {(hasPdfSource || isImageMode) && (
             <button
               type="button"
               onClick={handleSaveOffline}
               aria-label="Зберегти для читання офлайн"
-              className={`tap-target m3-pill-btn hidden sm:inline-flex items-center gap-1.5 border px-3 text-xs font-bold ${
+              className={`tap-target m3-pill-btn inline-flex items-center gap-1.5 border px-3 text-xs font-bold ${
                 offlineState === "saved"
                   ? "border-emerald-500 bg-emerald-50 text-emerald-700 dark:bg-emerald-950/40 dark:text-emerald-300"
                   : "border-[var(--border)] bg-[var(--surface)] text-[var(--text-muted)] hover:border-[var(--accent)]"
@@ -586,8 +600,12 @@ export function BookReader({
               ) : (
                 <HardDriveDownload className="h-4 w-4" aria-hidden="true" />
               )}
-              <span className="hidden xl:inline">
-                {offlineState === "saved" ? "Офлайн" : "Офлайн"}
+              <span className="hidden sm:inline">
+                {offlineState === "saving"
+                  ? offlineProgress ?? "Збереження..."
+                  : offlineState === "saved"
+                    ? "Збережено"
+                    : "Офлайн"}
               </span>
             </button>
           )}
@@ -641,16 +659,30 @@ export function BookReader({
             >
               {searchingPdf ? <Loader2 className="h-4 w-4 animate-spin" /> : "Знайти"}
             </button>
+            {searchingPdf && (
+              <button
+                type="button"
+                onClick={() => {
+                  searchCancelRef.current = true;
+                }}
+                className="m3-pill-btn inline-flex h-10 items-center border border-[var(--border)] px-3 text-xs font-bold text-[var(--text-muted)] hover:border-red-400 hover:text-red-600"
+              >
+                Зупинити
+              </button>
+            )}
             <button
               type="button"
-              onClick={() => setSearchOpen(false)}
+              onClick={() => {
+                searchCancelRef.current = true;
+                setSearchOpen(false);
+              }}
               aria-label="Закрити пошук"
               className="rounded-full p-2 text-[var(--text-muted)] hover:bg-[var(--m3-surface-container)]"
             >
               <X className="h-4 w-4" />
             </button>
           </form>
-          {searchMatches.length > 0 && (
+          {searchMatches.length > 0 ? (
             <div className="mt-3 flex flex-wrap gap-2">
               {searchMatches.map((m) => (
                 <button
@@ -664,6 +696,11 @@ export function BookReader({
                 </button>
               ))}
             </div>
+          ) : (
+            searchHasRun &&
+            !searchingPdf && (
+              <p className="mt-2.5 text-xs text-[var(--text-muted)]">Збігів не знайдено.</p>
+            )
           )}
         </div>
       )}

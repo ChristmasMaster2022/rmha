@@ -6,6 +6,7 @@ import {
   clearLoginAttempts,
   getClientIp,
   recordFailedLogin,
+  verifySameOrigin,
 } from "@/lib/auth/rate-limit";
 import {
   createSessionToken,
@@ -20,6 +21,9 @@ const loginSchema = z.object({
 });
 
 export async function POST(request: NextRequest) {
+  if (!verifySameOrigin(request)) {
+    return NextResponse.json({ error: "Forbidden" }, { status: 403 });
+  }
   if (!isDatabaseConfigured()) {
     return NextResponse.json(
       { error: "База даних (DATABASE_URL) не налаштована. Підключіть PostgreSQL для входу в адмінку." },

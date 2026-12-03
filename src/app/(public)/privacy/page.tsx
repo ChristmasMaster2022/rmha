@@ -5,6 +5,7 @@ import { Breadcrumbs } from "@/components/public/breadcrumbs";
 export const metadata: Metadata = {
   title: "Політика конфіденційності",
   description: "Як Параграф (Paragraf) обробляє cookie, локальне сховище та анонімну телеметрію.",
+  alternates: { canonical: "/privacy" },
 };
 
 export default function PrivacyPage() {
@@ -35,6 +36,12 @@ export default function PrivacyPage() {
             <strong className="text-[var(--text)]">Акаунт учня:</strong> ім&apos;я, email, клас та
             обрані книжки. Ви можете змінити дані або повністю видалити акаунт у будь-який момент на
             сторінці <Link href="/account" className="text-[var(--accent)] hover:underline">Акаунт</Link>.
+          </li>
+          <li>
+            <strong className="text-[var(--text)]">Контакт для запитів щодо даних:</strong>{" "}
+            <a href="mailto:privacy@parahraf.ua" className="font-semibold text-[var(--accent)] hover:underline">
+              privacy@parahraf.ua
+            </a>
           </li>
         </ul>
       </article>

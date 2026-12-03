@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { BookReader } from "@/components/public/book-reader";
 import { Breadcrumbs } from "@/components/public/breadcrumbs";
 import { SubjectPageBackdrop } from "@/components/public/subject-page-backdrop";
@@ -18,6 +18,7 @@ export async function generateMetadata({
   return {
     title: `Читати ${data.book.title}`,
     description: `Онлайн-читалка підручника ${data.book.title}: посторінковий перегляд, зум та збереження позиції.`,
+    alternates: { canonical: `/${gradeSlug}/${subjectSlug}/${data.book.urlSlug}/chytaty` },
   };
 }
 
@@ -35,6 +36,9 @@ export default async function ReadBookPage({
 
   const data = await getBookReaderData(gradeSlug, subjectSlug, bookSlug);
   if (!data) notFound();
+  if (bookSlug !== data.book.urlSlug) {
+    permanentRedirect(`/${gradeSlug}/${subjectSlug}/${data.book.urlSlug}/chytaty`);
+  }
 
   const { book, pages, pdfApiUrl, hasLocalPdf } = data;
   const primaryGrade = book.gradeNumbers[0] ?? 8;

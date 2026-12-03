@@ -629,6 +629,59 @@ export async function getBookReaderData(
   };
 }
 
+export function deriveHintFromMarkdown(md: string | null): string | null {
+  if (!md) return null;
+  const fullTrimmed = md.trim();
+  if (!fullTrimmed) return null;
+
+  const cleaned = fullTrimmed
+    .split(/\n+/)
+    .map((l) =>
+      l
+        .replace(/\*\*Відповідь\s*:[\s\S]*$/i, "")
+        .replace(/(?:^|\s)Відповідь\s*:[\s\S]*$/i, "")
+        .trim()
+    )
+    .filter((l) => l.length > 0 && !/^\*\*Відповідь\b/i.test(l));
+
+  if (cleaned.length === 0) return null;
+
+  const first = cleaned[0];
+  let candidate = first;
+
+  if (cleaned.length === 1) {
+    const tokens =
+      first.match(
+        /\$\$[\s\S]+?\$\$|\$[^$\n]+\$|\*\*[^*\n]+\*\*|\*[^*\n]+\*|\s+|[^\s$*]+|[$*]/g
+      ) ?? [first];
+    if (first.length > 100) {
+      let acc = "";
+      for (const tok of tokens) {
+        if (acc.length + tok.length > 100 && acc.trim().length > 0) {
+          break;
+        }
+        acc += tok;
+      }
+      candidate = acc.trim();
+      if (candidate.length > 0 && candidate.length < first.length) {
+        candidate = `${candidate}…`;
+      }
+    }
+  }
+
+  const singleDollars = (candidate.replace(/\$\$/g, "").match(/\$/g) ?? []).length;
+  const boldMarkers = (candidate.match(/\*\*/g) ?? []).length;
+  if (singleDollars % 2 !== 0 || boldMarkers % 2 !== 0) {
+    return null;
+  }
+
+  if (candidate.replace(/…$/, "").trim() === fullTrimmed) {
+    return null;
+  }
+
+  return candidate || null;
+}
+
 export async function getBookGdzTask(
   gradeSlug: string,
   subjectSlug: string,
@@ -658,20 +711,6 @@ export async function getBookGdzTask(
   const staticMatch = staticGdz?.sections
     .flatMap((s) => s.tasks.map((t) => ({ ...t, sectionTitle: s.title })))
     .find((t) => t.slug === currentSummary.slug);
-
-function deriveHintFromMarkdown(md: string | null): string | null {
-  if (!md) return null;
-  const cleaned = md
-    .split(/\n+/)
-    .map((l) => l.trim())
-    .filter((l) => l && !/^\*\*Відповідь:?\*\*/i.test(l));
-  if (cleaned.length === 0) return null;
-  const first = cleaned[0];
-  if (cleaned.length === 1 && first.length > 90) {
-    return `${first.slice(0, 90).trim()}…`;
-  }
-  return first;
-}
 
   let detailTask: CatalogGdzTaskDetail = {
     id: currentSummary.id,

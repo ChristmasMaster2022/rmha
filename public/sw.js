@@ -20,22 +20,66 @@ self.addEventListener("activate", (event) => {
   self.clients.claim();
 });
 
+async function matchWithRange(cache, req) {
+  const cached = (await cache.match(req)) || (await cache.match(req.url));
+  if (!cached) return null;
+
+  const rangeHeader = req.headers.get("range");
+  if (!rangeHeader) return cached;
+
+  const buf = await cached.arrayBuffer();
+  const total = buf.byteLength;
+  const m = /^bytes=(\d+)-(\d*)$/i.exec(rangeHeader.trim());
+  if (!m) return cached;
+
+  const start = Number.parseInt(m[1], 10);
+  const end = m[2] ? Math.min(Number.parseInt(m[2], 10), total - 1) : total - 1;
+  if (Number.isNaN(start) || start >= total || start > end) {
+    return new Response(null, {
+      status: 416,
+      headers: { "Content-Range": `bytes */${total}` },
+    });
+  }
+
+  const sliced = buf.slice(start, end + 1);
+  const headers = new Headers(cached.headers);
+  headers.set("Content-Range", `bytes ${start}-${end}/${total}`);
+  headers.set("Content-Length", String(sliced.byteLength));
+  return new Response(sliced, {
+    status: 206,
+    statusText: "Partial Content",
+    headers,
+  });
+}
+
 self.addEventListener("fetch", (event) => {
   const req = event.request;
   if (req.method !== "GET") return;
   const url = new URL(req.url);
 
-  // Дозволяємо офлайн-кешування для завантажених книг з R2
+  // Дозволяємо офлайн-кешування для завантажених книг з R2 (включно з Range-запитами pdfjs)
   if (url.origin !== self.location.origin) {
     if (url.hostname.endsWith(".r2.dev")) {
       event.respondWith(
         caches.open(OFFLINE_BOOKS_CACHE).then(async (cache) => {
-          const cached = await cache.match(req);
+          const cached = await matchWithRange(cache, req);
           if (cached) return cached;
           return fetch(req);
         })
       );
     }
+    return;
+  }
+
+  // Перехоплюємо /api/books/*/pdf з офлайн-кешу
+  if (url.pathname.startsWith("/api/books/") && url.pathname.endsWith("/pdf")) {
+    event.respondWith(
+      caches.open(OFFLINE_BOOKS_CACHE).then(async (cache) => {
+        const cached = await matchWithRange(cache, req);
+        if (cached) return cached;
+        return fetch(req);
+      })
+    );
     return;
   }
 

@@ -5550,79 +5550,79 @@
       "tasks": [
         {
           "number": "1",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "$y = x^2$, при $x = -3$: $y = (-3)^2 = 9$.\n**Відповідь:** **В** ($9$).",
           "slug": "s31-1"
         },
         {
           "number": "2",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "Підкореневий вираз не може бути від'ємним: $\\sqrt{-4}$ не має змісту.\n**Відповідь:** **Б** ($\\sqrt{-4}$).",
           "slug": "s31-2"
         },
         {
           "number": "3",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "$\\sqrt{25} = 5$, $\\sqrt{\\frac{9}{16}} = \\frac{3}{4}$, $5$ — раціональні; $\\sqrt{5}$ — ірраціональне.\n**Відповідь:** **Г** ($\\sqrt{5}$).",
           "slug": "s31-3"
         },
         {
           "number": "4",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "$$5\\sqrt{0{,}16} - 2\\sqrt{1\\frac{9}{16}} = 5 \\cdot 0{,}4 - 2\\sqrt{\\frac{25}{16}} = 2 - 2 \\cdot \\frac{5}{4} = 2 - 2{,}5 = -0{,}5.$$\n**Відповідь:** **А** ($-0{,}5$).",
           "slug": "s31-4"
         },
         {
           "number": "5",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "$x^2 = 36 \\Leftrightarrow x = -6$ або $x = 6$.\n**Відповідь:** **Б** ($-6;\\; 6$).",
           "slug": "s31-5"
         },
         {
           "number": "6",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "$$\\frac{2\\sqrt{3} + 3}{7\\sqrt{3}} = \\frac{\\sqrt{3}(2 + \\sqrt{3})}{7\\sqrt{3}} = \\frac{2 + \\sqrt{3}}{7}.$$\n**Відповідь:** **В** ($\\frac{2 + \\sqrt{3}}{7}$).",
           "slug": "s31-6"
         },
         {
           "number": "7",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "Перевіримо нерівності внесенням множника під корінь:\n- А: $\\frac{2}{3}\\sqrt{27} = \\sqrt{12} < \\sqrt{13}$ (хибно);\n- Б: $\\frac{1}{2}\\sqrt{48} = \\sqrt{12} > \\sqrt{\\frac{4}{3}} = \\frac{1}{9}\\sqrt{108}$ (хибно);\n- В: $0{,}1\\sqrt{120} = \\sqrt{1{,}2} > \\sqrt{0{,}6} = \\frac{1}{5}\\sqrt{15}$ (хибно);\n- Г: $\\frac{2}{5}\\sqrt{125} = \\sqrt{20} > \\sqrt{12} = 0{,}2\\sqrt{300}$ (правильно).\n**Відповідь:** **Г**.",
           "slug": "s31-7"
         },
         {
           "number": "8",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "$$3\\sqrt{\\frac{x}{4}} - 6 = 0 \\Leftrightarrow \\sqrt{\\frac{x}{4}} = 2 \\Leftrightarrow \\frac{x}{4} = 4 \\Leftrightarrow x = 16.$$\n**Відповідь:** **Б** ($16$).",
           "slug": "s31-8"
         },
         {
           "number": "9",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "$\\sqrt{7a^{10}} = |a^5|\\sqrt{7} = -a^5\\sqrt{7}$ (оскільки $a < 0 \\Rightarrow a^5 < 0$).\n**Відповідь:** **А** ($-a^5\\sqrt{7}$).",
           "slug": "s31-9"
         },
         {
           "number": "10",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "Оскільки $2 < \\sqrt{13} < 12$:\n$$\\sqrt{(\\sqrt{13} - 12)^2} + \\sqrt{(\\sqrt{13} - 2)^2} = |\\sqrt{13} - 12| + |\\sqrt{13} - 2| = (12 - \\sqrt{13}) + (\\sqrt{13} - 2) = 10.$$\n**Відповідь:** **В** ($10$).",
           "slug": "s31-10"
         },
         {
           "number": "11",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "Рівняння $ax^2 = -9$ при $a \\ne 0$ рівносильне $x^2 = -\\frac{9}{a}$. Воно має два різних дійсних корені тоді й лише тоді, коли $-\\frac{9}{a} > 0 \\Leftrightarrow a < 0$.\n**Відповідь:** **В** ($a < 0$).",
           "slug": "s31-11"
         },
         {
           "number": "12",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "$$\\left(\\sqrt{9 - 4\\sqrt{5}} - \\sqrt{9 + 4\\sqrt{5}}\\right)^2 = (9 - 4\\sqrt{5}) - 2\\sqrt{81 - 80} + (9 + 4\\sqrt{5}) = 18 - 2 \\cdot 1 = 16.$$\n**Відповідь:** **Г** ($16$).",
           "slug": "s31-12"
         },
         {
           "number": "13",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $(\\sqrt{17} - \\sqrt{2})(\\sqrt{17} + \\sqrt{2}) = 17 - 2 = 15$ — **Г**.\n2) $(\\sqrt{27} - \\sqrt{3})^2 = (3\\sqrt{3} - \\sqrt{3})^2 = (2\\sqrt{3})^2 = 12$ — **А**.\n3) $(\\sqrt{3} + \\sqrt{10})^2 - 2\\sqrt{30} = 3 + 2\\sqrt{30} + 10 - 2\\sqrt{30} = 13$ — **Б**.\n**Відповідь:** **1—Г, 2—А, 3—Б**.",
           "slug": "s31-13"
         }
@@ -5633,67 +5633,67 @@
       "tasks": [
         {
           "number": "1",
-          "bookPage": 116,
+          "bookPage": 155,
           "textMarkdown": "Для $y = x^2$: при $x = -4 \\Rightarrow y = 16$; при $x = 7 \\Rightarrow y = 49$.",
           "slug": "s32-1"
         },
         {
           "number": "2",
-          "bookPage": 116,
+          "bookPage": 155,
           "textMarkdown": "1) $\\sqrt{9}$ — **має зміст**;\n2) $\\sqrt{-4}$ — **не має змісту**;\n3) $\\sqrt{0}$ — **має зміст**;\n4) $\\sqrt{3{,}7}$ — **має зміст**.",
           "slug": "s32-2"
         },
         {
           "number": "3",
-          "bookPage": 116,
+          "bookPage": 155,
           "textMarkdown": "Дано: $2;\\; 1\\frac{4}{5};\\; -8;\\; \\sqrt{3};\\; 5;\\; 0;\\; -\\sqrt{8};\\; -2\\frac{1}{3}$.\n1) Натуральні: $2;\\; 5$.\n2) Цілі недодатні: $-8;\\; 0$.\n3) Раціональні додатні: $2;\\; 1\\frac{4}{5};\\; 5$.\n4) Ірраціональні: $\\sqrt{3};\\; -\\sqrt{8}$.",
           "slug": "s32-3"
         },
         {
           "number": "4",
-          "bookPage": 116,
+          "bookPage": 155,
           "textMarkdown": "1) $\\sqrt{2\\frac{14}{25}} - 10\\sqrt{0{,}04} = \\sqrt{\\frac{64}{25}} - 10 \\cdot 0{,}2 = \\frac{8}{5} - 2 = 1{,}6 - 2 = -0{,}4$.\n2) $(-3\\sqrt{5})^2 = 9 \\cdot 5 = 45$.\n3) $\\sqrt{0{,}1} \\cdot \\sqrt{1{,}6} = \\sqrt{0{,}16} = 0{,}4$.\n4) $\\frac{\\sqrt{6}}{\\sqrt{1{,}5}} = \\sqrt{\\frac{6}{1{,}5}} = \\sqrt{4} = 2$.",
           "slug": "s32-4"
         },
         {
           "number": "5",
-          "bookPage": 116,
+          "bookPage": 155,
           "textMarkdown": "1) $\\sqrt{x} = \\frac{3}{4} \\Rightarrow x = \\frac{9}{16}$.\n2) $\\sqrt{x} = -1 \\Rightarrow$ коренів немає.\n3) $x^2 = 9 \\Rightarrow x = \\pm 3$.\n4) $x^2 = -4 \\Rightarrow$ коренів немає.",
           "slug": "s32-5"
         },
         {
           "number": "6",
-          "bookPage": 116,
+          "bookPage": 155,
           "textMarkdown": "1) $\\frac{x^2 - 3}{x + \\sqrt{3}} = \\frac{(x - \\sqrt{3})(x + \\sqrt{3})}{x + \\sqrt{3}} = x - \\sqrt{3}$.\n2) $\\frac{4\\sqrt{7} + 7}{5\\sqrt{7}} = \\frac{\\sqrt{7}(4 + \\sqrt{7})}{5\\sqrt{7}} = \\frac{4 + \\sqrt{7}}{5}$.",
           "slug": "s32-6"
         },
         {
           "number": "7",
-          "bookPage": 116,
+          "bookPage": 155,
           "textMarkdown": "1) $\\frac{3}{5}\\sqrt{50} = \\sqrt{\\frac{9}{25} \\cdot 50} = \\sqrt{18}$; $\\frac{2}{5}\\sqrt{75} = \\sqrt{\\frac{4}{25} \\cdot 75} = \\sqrt{12}$. Оскільки $18 > 12$, то $\\frac{3}{5}\\sqrt{50} > \\frac{2}{5}\\sqrt{75}$.\n2) $0{,}2\\sqrt{2\\frac{3}{8}} = \\sqrt{\\frac{1}{25} \\cdot \\frac{19}{8}} = \\sqrt{\\frac{19}{200}}$; $0{,}4\\sqrt{\\frac{19}{32}} = \\sqrt{\\frac{4}{25} \\cdot \\frac{19}{32}} = \\sqrt{\\frac{19}{200}}$. Числа **рівні**.",
           "slug": "s32-7"
         },
         {
           "number": "8",
-          "bookPage": 116,
+          "bookPage": 155,
           "textMarkdown": "1) $\\sqrt{b^7} = \\sqrt{b^6 \\cdot b} = b^3\\sqrt{b}$ ($b \\ge 0$).\n2) $\\sqrt{5m^6} = |m^3|\\sqrt{5} = -m^3\\sqrt{5}$ ($m < 0$).",
           "slug": "s32-8"
         },
         {
           "number": "9",
-          "bookPage": 116,
+          "bookPage": 155,
           "textMarkdown": "$$\\left(\\sqrt{5 - 2\\sqrt{6}} + \\sqrt{5 + 2\\sqrt{6}}\\right)^2 = (5 - 2\\sqrt{6}) + 2\\sqrt{25 - 24} + (5 + 2\\sqrt{6}) = 10 + 2 \\cdot 1 = 12.$$\n**Відповідь:** $12$.",
           "slug": "s32-9"
         },
         {
           "number": "10",
-          "bookPage": 116,
+          "bookPage": 155,
           "textMarkdown": "$y = \\begin{cases} 6 - x, & x < 4, \\\\ \\sqrt{x}, & x \\ge 4. \\end{cases}$\nПри $x < 4$ будуємо промінь прямої $y = 6 - x$ через $(0; 6),\\; (2; 4)$ до $(4; 2)$; при $x \\ge 4$ — частину кривої $y = \\sqrt{x}$ від $(4; 2)$ через $(9; 3)$ праворуч. У точці $(4; 2)$ графік неперервний.",
           "slug": "s32-10"
         },
         {
           "number": "11",
-          "bookPage": 116,
+          "bookPage": 155,
           "textMarkdown": "Оскільки $2 < \\sqrt{7} < 13$:\n$$\\sqrt{(\\sqrt{7} - 13)^2} + \\sqrt{(\\sqrt{7} - 2)^2} = |\\sqrt{7} - 13| + |\\sqrt{7} - 2| = (13 - \\sqrt{7}) + (\\sqrt{7} - 2) = 11.$$\n**Відповідь:** $11$.",
           "slug": "s32-11"
         }
@@ -5704,337 +5704,337 @@
       "tasks": [
         {
           "number": "1",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "Для $y = x^2$: область визначення — усі дійсні числа ($x \\in \\mathbb{R}$); область значень — усі невід'ємні числа ($y \\ge 0$).",
           "slug": "s33-1"
         },
         {
           "number": "2",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "Частина параболи $y = x^2$ на $[-3; 2]$ через точки $(-3; 9),\\; (-2; 4),\\; (-1; 1),\\; (0; 0),\\; (1; 1),\\; (2; 4)$.",
           "slug": "s33-2"
         },
         {
           "number": "3",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "$S = a^2$. Оскільки довжина сторони квадрата додатна, область визначення: $a > 0$. Графік — права гілка параболи $S = a^2$ у I чверті без точки $(0; 0)$, що проходить через $(1; 1),\\; (2; 4),\\; (3; 9)$.",
           "slug": "s33-3"
         },
         {
           "number": "4",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) Якщо сторону збільшити в $3$ рази, площа $S = (3a)^2 = 9a^2$ **збільшиться в $9$ разів**; якщо зменшити в $9$ разів, площа **зменшиться у $81$ раз**.\n2) Щоб площа збільшилася в $4$ рази, сторону треба **збільшити у $2$ рази**; щоб зменшилась у $25$ разів — **зменшити в $5$ разів**.",
           "slug": "s33-4"
         },
         {
           "number": "5",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "Оскільки $A(m; n)$ належить $y = x^2$, маємо $n = m^2 > 0$ (бо $m \\ne 0$).\n1) $B(m; -n)$: $m^2 = n \\ne -n$ — **ні**.\n2) $C(-m; n)$: $(-m)^2 = m^2 = n$ — **так**.\n3) $D(-m; -n)$: $(-m)^2 = n \\ne -n$ — **ні**.",
           "slug": "s33-5"
         },
         {
           "number": "6",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "Перетин $y = x^2$ і $y = x + 6$:\n- при $x = -2$: $y = 4$ і $-2 + 6 = 4$;\n- при $x = 3$: $y = 9$ і $3 + 6 = 9$.\n**Відповідь:** $(-2; 4),\\; (3; 9)$.",
           "slug": "s33-6"
         },
         {
           "number": "7",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) При $x \\le 1$ — частина параболи $y = x^2$ (через $(-2; 4),\\; (-1; 1),\\; (0; 0)$ до $(1; 1)$); при $x > 1$ — промінь прямої $y = 2 - x$ від $(1; 1)$ через $(2; 0),\\; (3; -1)$.\n2) При $x < -2$ — промінь прямої $y = 6 + x$ до $(-2; 4)$; при $-2 \\le x \\le 2$ — дуга параболи $y = x^2$ від $(-2; 4)$ через $(0; 0)$ до $(2; 4)$; при $x > 2$ — частина гіперболи $y = \\frac{8}{x}$ від $(2; 4)$ через $(4; 2),\\; (8; 1)$.",
           "slug": "s33-7"
         },
         {
           "number": "8",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $0{,}7 \\ge 0$ і $0{,}7^2 = 0{,}49 \\Rightarrow \\sqrt{0{,}49} = 0{,}7$.\n2) $50 \\ge 0$ і $50^2 = 2500 \\Rightarrow \\sqrt{2500} = 50$.",
           "slug": "s33-8"
         },
         {
           "number": "9",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $\\sqrt{49} = 7$.\n2) $\\sqrt{2601} = 51$.\n3) $\\sqrt{5{,}76} = 2{,}4$.\n4) $\\sqrt{\\frac{25}{36}} = \\frac{5}{6}$.\n5) $\\sqrt{10{,}89} + \\sqrt{0{,}01} - 3{,}2 = 3{,}3 + 0{,}1 - 3{,}2 = 0{,}2$.\n6) $\\sqrt{6\\frac{1}{4}} - 2\\sqrt{1{,}44} + 0{,}9 = \\sqrt{\\frac{25}{4}} - 2 \\cdot 1{,}2 + 0{,}9 = 2{,}5 - 2{,}4 + 0{,}9 = 1$.",
           "slug": "s33-9"
         },
         {
           "number": "10",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $x = 1{,}6;\\; y = 0{,}4$: $\\sqrt{2 \\cdot 1{,}6 - 8 \\cdot 0{,}4} = \\sqrt{3{,}2 - 3{,}2} = 0$.\n2) $x = 0{,}08;\\; y = -0{,}3$: $\\sqrt{2 \\cdot 0{,}08 - 8 \\cdot (-0{,}3)} = \\sqrt{0{,}16 + 2{,}4} = \\sqrt{2{,}56} = 1{,}6$.",
           "slug": "s33-10"
         },
         {
           "number": "11",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $\\left(\\frac{2}{3}\\sqrt{0{,}09} + 0{,}78\\sqrt{100}\\right)(\\sqrt{2{,}25} + 2\\sqrt{30{,}25}) = \\left(\\frac{2}{3} \\cdot 0{,}3 + 7{,}8\\right)(1{,}5 + 2 \\cdot 5{,}5) = (0{,}2 + 7{,}8)(1{,}5 + 11) = 8 \\cdot 12{,}5 = 100$.\n2) $\\left(-7\\sqrt{\\frac{4}{49}} + 3\\sqrt{5{,}29}\\right) : \\left(\\sqrt{5^2 + 12^2} - \\sqrt{65{,}61}\\right) = \\left(-7 \\cdot \\frac{2}{7} + 3 \\cdot 2{,}3\\right) : (\\sqrt{169} - 8{,}1) = (-2 + 6{,}9) : (13 - 8{,}1) = 4{,}9 : 4{,}9 = 1$.",
           "slug": "s33-11"
         },
         {
           "number": "12",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $\\sqrt{5x} + 3 = 13 \\Leftrightarrow \\sqrt{5x} = 10 \\Leftrightarrow 5x = 100 \\Leftrightarrow x = 20$.\n2) $\\frac{1}{3}\\sqrt{x - 1} = 1{,}2 \\Leftrightarrow \\sqrt{x - 1} = 3{,}6 \\Leftrightarrow x - 1 = 12{,}96 \\Leftrightarrow x = 13{,}96$.",
           "slug": "s33-12"
         },
         {
           "number": "13",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $\\sqrt{x - 2}$: $x - 2 \\ge 0 \\Leftrightarrow x \\ge 2$.\n2) $\\sqrt{(x - 3)^5}$: $(x - 3)^5 \\ge 0 \\Leftrightarrow x \\ge 3$.\n3) $\\frac{\\sqrt{-x}}{x + 1}$: $-x \\ge 0$ і $x + 1 \\ne 0 \\Leftrightarrow x < -1$ або $-1 < x \\le 0$.\n4) $\\sqrt{x} + \\sqrt{-x}$: $x \\ge 0$ і $-x \\ge 0 \\Leftrightarrow x = 0$.",
           "slug": "s33-13"
         },
         {
           "number": "14",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $a\\sqrt{x} = 0$: якщо $a = 0$, то $x \\ge 0$; якщо $a \\ne 0$, то $x = 0$.\n2) $a\\sqrt{x} = 1$: якщо $a \\le 0$, то коренів немає; якщо $a > 0$, то $\\sqrt{x} = \\frac{1}{a} \\Rightarrow x = \\frac{1}{a^2}$.\n3) $a\\sqrt{x - 1} = 5$: якщо $a \\le 0$, то коренів немає; якщо $a > 0$, то $\\sqrt{x - 1} = \\frac{5}{a} \\Rightarrow x = \\frac{25}{a^2} + 1$.\n4) $\\sqrt{ax} = 0 \\Leftrightarrow ax = 0$: якщо $a = 0$, то $x$ — будь-яке число; якщо $a \\ne 0$, то $x = 0$.",
           "slug": "s33-14"
         },
         {
           "number": "15",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $\\sqrt{9} = 3$ — раціональне.\n2) $\\sqrt{11}$ — ірраціональне.\n3) $-\\sqrt{4} = -2$ — раціональне.\n4) $\\sqrt{13}$ — ірраціональне.",
           "slug": "s33-15"
         },
         {
           "number": "16",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $\\frac{1}{3} = 0{,}(3)$.\n2) $-29 = -29{,}(0)$.\n3) $5{,}17 = 5{,}17(0)$.\n4) $\\frac{7}{27} = 0{,}(259)$.",
           "slug": "s33-16"
         },
         {
           "number": "17",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $1 < \\sqrt{2} < 2$ (між $1$ і $2$).\n2) $2 < \\sqrt{7} < 3$ (між $2$ і $3$).\n3) $9 < \\sqrt{99} < 10$ (між $9$ і $10$).\n4) $4 < \\sqrt{20} < 5$ (між $4$ і $5$).",
           "slug": "s33-17"
         },
         {
           "number": "18",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) Ні (наприклад, $(-2) - (-5) = 3 > 0$).\n2) Так.\n3) Ні (наприклад, $(-1)^3 + 0^3 = -1 \\notin \\mathbb{N}$).\n4) Так (квадрат цілого числа — ціле невід'ємне, сума двох невід'ємних цілих — ціле невід'ємне).",
           "slug": "s33-18"
         },
         {
           "number": "19",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $\\sqrt{5} \\approx 2{,}236$ і $\\sqrt{7} \\approx 2{,}646$ — наприклад, $2{,}3$ і $2{,}5$.\n2) $-\\sqrt{13} \\approx -3{,}606$ і $-\\sqrt{11} \\approx -3{,}317$ — наприклад, $-3{,}5$ і $-3{,}4$.",
           "slug": "s33-19"
         },
         {
           "number": "20",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "Припустимо, що $x = \\frac{m}{n}$ (нескоротний дріб, $m \\in \\mathbb{Z},\\; n \\in \\mathbb{N}$) задовольняє $x^2 = 7$.\nТоді $m^2 = 7n^2 \\Rightarrow 7 \\mid m^2 \\Rightarrow 7 \\mid m \\Rightarrow m = 7k$.\nПідставимо: $49k^2 = 7n^2 \\Rightarrow n^2 = 7k^2 \\Rightarrow 7 \\mid n$.\nОтримали, що дріб $\\frac{m}{n}$ скоротний на $7$ — суперечність. Отже, раціонального розв'язку не існує.",
           "slug": "s33-20"
         },
         {
           "number": "21",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $\\frac{2}{3} - \\frac{1}{2} = \\frac{4 - 3}{6} = \\frac{1}{6} = 0{,}1666\\ldots = 0{,}1(6) \\Rightarrow \\frac{1}{2} + 0{,}1(6) = \\frac{2}{3}$.\n2) $\\frac{3}{4} + \\frac{1}{12} = \\frac{9 + 1}{12} = \\frac{10}{12} = \\frac{5}{6} = 0{,}8333\\ldots = 0{,}8(3) \\Rightarrow 0{,}8(3) - \\frac{1}{12} = \\frac{3}{4}$.",
           "slug": "s33-21"
         },
         {
           "number": "22",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $(\\sqrt{19})^2 = 19$ — **правильна**.\n2) $(\\sqrt{17})^2 = 17^2$ — **неправильна** ($17 \\ne 289$).\n3) $(\\sqrt{5})^2 = \\sqrt{5}$ — **неправильна** ($5 \\ne \\sqrt{5}$).\n4) $(\\sqrt{0{,}1})^2 = 0{,}1$ — **правильна**.",
           "slug": "s33-22"
         },
         {
           "number": "23",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $(-\\sqrt{8})^2 = 8$.\n2) $\\sqrt{13} \\cdot (-\\sqrt{13}) = -13$.\n3) $\\left(\\frac{1}{8}\\sqrt{2}\\right)^2 = \\frac{1}{64} \\cdot 2 = \\frac{1}{32}$.\n4) $(-0{,}1\\sqrt{10})^2 = 0{,}01 \\cdot 10 = 0{,}1$.\n5) $\\left(\\frac{\\sqrt{7}}{\\sqrt{3}}\\right)^2 = \\frac{7}{3} = 2\\frac{1}{3}$.\n6) $\\left(-\\frac{\\sqrt{5}}{3}\\right)^2 = \\frac{5}{9}$.\n7) $\\left(-2\\sqrt{\\frac{1}{2}}\\right)^2 = 4 \\cdot \\frac{1}{2} = 2$.\n8) $\\left(\\frac{2\\sqrt{3}}{5}\\right)^2 = \\frac{4 \\cdot 3}{25} = \\frac{12}{25} = 0{,}48$.",
           "slug": "s33-23"
         },
         {
           "number": "24",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $\\frac{1}{2}x^2 = 32 \\Leftrightarrow x^2 = 64 \\Leftrightarrow x = \\pm 8$.\n2) $x^2 - 5 = 0 \\Leftrightarrow x^2 = 5 \\Leftrightarrow x = \\pm\\sqrt{5}$.\n3) $2x^2 = 18 \\Leftrightarrow x^2 = 9 \\Leftrightarrow x = \\pm 3$.\n4) $49x^2 = 1 \\Leftrightarrow x^2 = \\frac{1}{49} \\Leftrightarrow x = \\pm\\frac{1}{7}$.",
           "slug": "s33-24"
         },
         {
           "number": "25",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $x^2 = 25$.\n2) $x^2 = 0{,}01$.\n3) $x^2 = \\frac{1}{16}$.\n4) $x^2 = \\frac{9}{49}$.\n5) $x^2 = 7$.\n6) $x^2 = \\frac{5}{4}$.",
           "slug": "s33-25"
         },
         {
           "number": "26",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $\\frac{\\sqrt{3}\\sqrt{3}\\sqrt{3}}{9} = \\frac{3\\sqrt{3}}{9} = \\frac{\\sqrt{3}}{3}$.\n2) $(\\sqrt{\\sqrt{7}})^2 = \\sqrt{7}$.\n3) $(\\sqrt{3\\sqrt{2}})^2 = 3\\sqrt{2}$.\n4) $(\\sqrt{\\sqrt{5}})^4 = ((\\sqrt{\\sqrt{5}})^2)^2 = (\\sqrt{5})^2 = 5$.",
           "slug": "s33-26"
         },
         {
           "number": "27",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $\\frac{1}{8}(x - 1)^2 = \\frac{1}{2} \\Leftrightarrow (x - 1)^2 = 4 \\Leftrightarrow x - 1 = \\pm 2 \\Leftrightarrow x = 3$ або $x = -1$.\n2) $\\frac{(x + 2)^2}{5} = \\frac{16}{5} \\Leftrightarrow (x + 2)^2 = 16 \\Leftrightarrow x + 2 = \\pm 4 \\Leftrightarrow x = 2$ або $x = -6$.",
           "slug": "s33-27"
         },
         {
           "number": "28",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "$$(x + y)^2 = x^2 + 2xy + y^2 = 41 + 2 \\cdot 20 = 81 \\Rightarrow x + y = \\pm 9.$$\n**Відповідь:** $9$ або $-9$.",
           "slug": "s33-28"
         },
         {
           "number": "29",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "Рівняння $x^2 = m - 1$:\n1) два корені: $m - 1 > 0 \\Leftrightarrow m > 1$;\n2) один корінь: $m - 1 = 0 \\Leftrightarrow m = 1$;\n3) немає коренів: $m - 1 < 0 \\Leftrightarrow m < 1$.",
           "slug": "s33-29"
         },
         {
           "number": "30",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $\\sqrt{m \\cdot n} = \\sqrt{m} \\cdot \\sqrt{n}$: при $m \\ge 0,\\; n \\ge 0$.\n2) $\\sqrt{\\frac{p}{q}} = \\frac{\\sqrt{p}}{\\sqrt{q}}$: при $p \\ge 0,\\; q > 0$.",
           "slug": "s33-30"
         },
         {
           "number": "31",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $\\sqrt{\\frac{0{,}36 \\cdot 49}{121}} = \\frac{0{,}6 \\cdot 7}{11} = \\frac{4{,}2}{11} = \\frac{21}{55}$.\n2) $\\sqrt{\\frac{25 \\cdot 100}{81}} = \\frac{5 \\cdot 10}{9} = \\frac{50}{9} = 5\\frac{5}{9}$.\n3) $\\sqrt{\\frac{1}{16} \\cdot \\frac{9}{25}} = \\frac{1}{4} \\cdot \\frac{3}{5} = \\frac{3}{20} = 0{,}15$.\n4) $\\sqrt{\\frac{64}{9} \\cdot \\frac{4}{289}} = \\frac{8}{3} \\cdot \\frac{2}{17} = \\frac{16}{51}$.",
           "slug": "s33-31"
         },
         {
           "number": "32",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $\\sqrt{a^2} = |a|$: при $a = 13 \\Rightarrow 13$; при $a = -17 \\Rightarrow 17$.\n2) $-2\\sqrt{x^2} = -2|x|$: при $x = 0{,}5 \\Rightarrow -1$; при $x = -2{,}1 \\Rightarrow -4{,}2$.",
           "slug": "s33-32"
         },
         {
           "number": "33",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $\\sqrt{136\\,900} = \\sqrt{1369 \\cdot 100} = 37 \\cdot 10 = 370$.\n2) $\\sqrt{13{,}69} = \\sqrt{\\frac{1369}{100}} = 3{,}7$.\n3) $\\sqrt{0{,}1369} = \\sqrt{\\frac{1369}{10\\,000}} = 0{,}37$.",
           "slug": "s33-33"
         },
         {
           "number": "34",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "Відношення сторін дорівнює $\\frac{\\sqrt{12}}{\\sqrt{3}} = \\sqrt{\\frac{12}{3}} = \\sqrt{4} = 2$.\n**Відповідь:** у $2$ рази.",
           "slug": "s33-34"
         },
         {
           "number": "35",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $\\sqrt{4\\frac{1}{20}} \\cdot \\sqrt{2\\frac{2}{9}} - (\\sqrt{7})^2 = \\sqrt{\\frac{81}{20} \\cdot \\frac{20}{9}} - 7 = \\sqrt{9} - 7 = 3 - 7 = -4$.\n2) $\\sqrt{1 - \\left(\\frac{8}{17}\\right)^2} + \\left(-\\sqrt{\\frac{2}{17}}\\right)^2 = \\sqrt{\\frac{289 - 64}{289}} + \\frac{2}{17} = \\frac{15}{17} + \\frac{2}{17} = 1$.\n3) $\\sqrt{1 - \\left(-\\frac{3}{5}\\right)^2} - \\left(-\\frac{\\sqrt{2}}{\\sqrt{5}}\\right)^2 = \\sqrt{\\frac{16}{25}} - \\frac{2}{5} = \\frac{4}{5} - \\frac{2}{5} = \\frac{2}{5} = 0{,}4$.\n4) $\\sqrt{2\\frac{1}{5}} \\cdot \\sqrt{1\\frac{1}{11}} \\cdot \\sqrt{2\\frac{2}{5}} + \\left(\\sqrt{\\frac{3}{5}}\\right)^2 - (\\sqrt{3})^2 = \\sqrt{\\frac{11}{5} \\cdot \\frac{12}{11} \\cdot \\frac{12}{5}} + \\frac{3}{5} - 3 = \\frac{12}{5} + \\frac{3}{5} - 3 = 3 - 3 = 0$.",
           "slug": "s33-35"
         },
         {
           "number": "36",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "Оскільки $S = \\pi R^2$, то $\\frac{S_1}{S_2} = \\frac{R_1^2}{R_2^2} = \\frac{4}{9} \\Rightarrow \\frac{R_1}{R_2} = \\frac{2}{3}$.\n- Якщо $R_1 = 10\\text{ см}$, то $R_2 = 10 \\cdot \\frac{3}{2} = 15\\text{ см}$.\n- Якщо $R_2 = 10\\text{ см}$, то $R_1 = 10 \\cdot \\frac{2}{3} = 6\\frac{2}{3}\\text{ см}$.\n**Відповідь:** $15\\text{ см}$ або $6\\frac{2}{3}\\text{ см}$.",
           "slug": "s33-36"
         },
         {
           "number": "37",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $\\sqrt{3{,}6 \\cdot 10^5} = \\sqrt{36 \\cdot 10^4} = 6 \\cdot 100 = 600$.\n2) $\\sqrt{8{,}1 \\cdot 0{,}1^3} = \\sqrt{81 \\cdot 10^{-4}} = 9 \\cdot 0{,}01 = 0{,}09$.\n3) $3\\sqrt{15} \\cdot 2\\sqrt{30} \\cdot \\sqrt{8} = 6\\sqrt{15 \\cdot 15 \\cdot 2 \\cdot 8} = 6 \\cdot 15 \\cdot 4 = 360$.\n4) $\\sqrt{3^5 \\cdot 12^3} = \\sqrt{3^5 \\cdot 3^3 \\cdot 4^3} = \\sqrt{3^8 \\cdot 2^6} = 3^4 \\cdot 2^3 = 81 \\cdot 8 = 648$.",
           "slug": "s33-37"
         },
         {
           "number": "38",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $\\sqrt{p^4c^8a^{12}} = p^2c^4a^6$.\n2) $\\sqrt{49(-x)^2y^6} = 7|x|\\cdot|y^3| = -7xy^3$ ($x < 0,\\; y > 0$).\n3) $\\sqrt{\\frac{m^{20}}{n^{24}}} = \\frac{m^{10}}{n^{12}}$.\n4) $\\sqrt{\\frac{a^{10}}{b^{14}}} = \\frac{|a^5|}{|b^7|} = \\frac{-a^5}{-b^7} = \\frac{a^5}{b^7}$ ($a < 0,\\; b < 0$).",
           "slug": "s33-38"
         },
         {
           "number": "39",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $\\sqrt{\\sqrt{0{,}16^2}} = \\sqrt{0{,}16} = 0{,}4$.\n2) $\\sqrt{\\sqrt{(-0{,}09)^2}} = \\sqrt{0{,}09} = 0{,}3$.\n3) $\\sqrt{(\\sqrt{5} - \\sqrt{2})^2} = |\\sqrt{5} - \\sqrt{2}| = \\sqrt{5} - \\sqrt{2}$.\n4) $\\sqrt{(\\sqrt{11} - \\sqrt{13})^2} = |\\sqrt{11} - \\sqrt{13}| = \\sqrt{13} - \\sqrt{11}$.",
           "slug": "s33-39"
         },
         {
           "number": "40",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $\\frac{x^2 - 14x + 49}{(x + 2)^2}\\sqrt{\\frac{x^2 + 4x + 4}{(x - 7)^2}} = \\frac{(x - 7)^2}{(x + 2)^2} \\cdot \\frac{|x + 2|}{|x - 7|} = \\frac{(x - 7)^2}{(x + 2)^2} \\cdot \\frac{x + 2}{x - 7} = \\frac{x - 7}{x + 2}$ ($x > 7$).\n2) $\\frac{p^2 - 4}{(p + 3)^2}\\sqrt{\\frac{p^2 + 6p + 9}{(p + 2)^2}} = \\frac{(p - 2)(p + 2)}{(p + 3)^2} \\cdot \\frac{|p + 3|}{|p + 2|} = \\frac{(p - 2)(p + 2)}{(p + 3)^2} \\cdot \\frac{-(p + 3)}{-(p + 2)} = \\frac{p - 2}{p + 3}$ ($p < -3$).",
           "slug": "s33-40"
         },
         {
           "number": "41",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $\\sqrt{16 + 6\\sqrt{7}} + \\sqrt{23 - 8\\sqrt{7}} = \\sqrt{(3 + \\sqrt{7})^2} + \\sqrt{(4 - \\sqrt{7})^2} = (3 + \\sqrt{7}) + (4 - \\sqrt{7}) = 7$ (оскільки $4 > \\sqrt{7}$).\n2) $\\sqrt{15 + 4\\sqrt{11}} - \\sqrt{20 - 6\\sqrt{11}} = \\sqrt{(2 + \\sqrt{11})^2} - \\sqrt{(\\sqrt{11} - 3)^2} = (2 + \\sqrt{11}) - (\\sqrt{11} - 3) = 5$ (оскільки $\\sqrt{11} > 3$).",
           "slug": "s33-41"
         },
         {
           "number": "42",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $3\\sqrt{7} + 2\\sqrt{7} = 5\\sqrt{7}$.\n2) $5\\sqrt{11} - \\sqrt{11} = 4\\sqrt{11}$.\n3) $\\sqrt{3} \\cdot \\sqrt{11} = \\sqrt{33}$.\n4) $\\frac{\\sqrt{7}}{\\sqrt{15}} = \\sqrt{\\frac{7}{15}} = \\frac{\\sqrt{105}}{15}$.",
           "slug": "s33-42"
         },
         {
           "number": "43",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $(\\sqrt{7} - \\sqrt{12})(\\sqrt{7} + 3\\sqrt{3}) = (\\sqrt{7} - 2\\sqrt{3})(\\sqrt{7} + 3\\sqrt{3}) = 7 + 3\\sqrt{21} - 2\\sqrt{21} - 18 = \\sqrt{21} - 11$.\n2) $(\\sqrt{3} - \\sqrt{11})(\\sqrt{33} + 1) = \\sqrt{99} + \\sqrt{3} - \\sqrt{363} - \\sqrt{11} = 3\\sqrt{11} + \\sqrt{3} - 11\\sqrt{3} - \\sqrt{11} = 2\\sqrt{11} - 10\\sqrt{3}$.\n3) $4\\sqrt{2}(2 - 7\\sqrt{8}) - 7\\sqrt{2} = 8\\sqrt{2} - 28\\sqrt{16} - 7\\sqrt{2} = \\sqrt{2} - 112$.\n4) $(\\sqrt{5} + 1)(2 - \\sqrt{5}) - \\sqrt{5} = 2\\sqrt{5} - 5 + 2 - \\sqrt{5} - \\sqrt{5} = -3$.\n5) $(\\sqrt{3} - 7)(4 - \\sqrt{3}) - 11\\sqrt{3} = 4\\sqrt{3} - 3 - 28 + 7\\sqrt{3} - 11\\sqrt{3} = -31$.\n6) $(2 + \\sqrt{3})(1 - \\sqrt{3}) + 1 = 2 - 2\\sqrt{3} + \\sqrt{3} - 3 + 1 = -\\sqrt{3}$.",
           "slug": "s33-43"
         },
         {
           "number": "44",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $\\sqrt{28x^9} = \\sqrt{4x^8 \\cdot 7x} = 2x^4\\sqrt{7x}$ ($x \\ge 0$).\n2) $\\sqrt{\\frac{7m^3}{36}} = \\frac{m\\sqrt{7m}}{6}$ ($m \\ge 0$).\n3) $\\sqrt{25a^2b^5} = 5|a|b^2\\sqrt{b} = -5ab^2\\sqrt{b}$ ($a < 0,\\; b \\ge 0$).\n4) $\\sqrt{8x^3y^{10}} = 2xy^5\\sqrt{2x}$ ($x \\ge 0,\\; y > 0$).\n5) $\\sqrt{-8p^7} = \\sqrt{4p^6 \\cdot (-2p)} = 2|p^3|\\sqrt{-2p} = -2p^3\\sqrt{-2p}$ (за ОДЗ $p \\le 0 \\Rightarrow p^3 \\le 0$).\n6) $\\sqrt{x^3y^3} = \\sqrt{x^2y^2 \\cdot xy} = |xy|\\sqrt{xy} = xy\\sqrt{xy}$ ($x < 0,\\; y < 0 \\Rightarrow xy > 0$).",
           "slug": "s33-44"
         },
         {
           "number": "45",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $\\sqrt{\\frac{1}{7}} = \\sqrt{\\frac{7}{49}} = \\frac{1}{7}\\sqrt{7}$.\n2) $\\sqrt{\\frac{2}{3}} = \\sqrt{\\frac{6}{9}} = \\frac{1}{3}\\sqrt{6}$.\n3) $\\sqrt{4\\frac{1}{3}} = \\sqrt{\\frac{13}{3}} = \\sqrt{\\frac{39}{9}} = \\frac{1}{3}\\sqrt{39}$.\n4) $\\sqrt{5\\frac{1}{2}} = \\sqrt{\\frac{11}{2}} = \\sqrt{\\frac{22}{4}} = \\frac{1}{2}\\sqrt{22}$.",
           "slug": "s33-45"
         },
         {
           "number": "46",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $(\\sqrt{7 + 2\\sqrt{6}} + \\sqrt{7 - 2\\sqrt{6}})^2 = (7 + 2\\sqrt{6}) + 2\\sqrt{49 - 24} + (7 - 2\\sqrt{6}) = 14 + 2 \\cdot 5 = 24$.\n2) $\\sqrt{\\frac{2}{3}} - \\sqrt{\\frac{3}{8}} = \\frac{\\sqrt{6}}{3} - \\frac{\\sqrt{6}}{4} = \\frac{4\\sqrt{6} - 3\\sqrt{6}}{12} = \\frac{\\sqrt{6}}{12}$.",
           "slug": "s33-46"
         },
         {
           "number": "47",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $\\sqrt{8 - 4\\sqrt{3}} = \\sqrt{6 - 2\\sqrt{12} + 2} = \\sqrt{(\\sqrt{6} - \\sqrt{2})^2} = |\\sqrt{6} - \\sqrt{2}| = \\sqrt{6} - \\sqrt{2}$.\n2) $\\sqrt{27 + 10\\sqrt{2}} = \\sqrt{25 + 10\\sqrt{2} + 2} = \\sqrt{(5 + \\sqrt{2})^2} = 5 + \\sqrt{2} = \\sqrt{2} + 5$.",
           "slug": "s33-47"
         },
         {
           "number": "48",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $\\frac{\\sqrt{x} - \\sqrt{2}}{2\\sqrt{2} - x\\sqrt{x}} = \\frac{\\sqrt{x} - \\sqrt{2}}{(\\sqrt{2})^3 - (\\sqrt{x})^3} = \\frac{-(\\sqrt{2} - \\sqrt{x})}{(\\sqrt{2} - \\sqrt{x})(2 + \\sqrt{2x} + x)} = -\\frac{1}{2 + \\sqrt{2x} + x}$.\n2) $\\frac{x + y + \\sqrt{x + y}}{\\sqrt{x + y}} = \\frac{\\sqrt{x + y}(\\sqrt{x + y} + 1)}{\\sqrt{x + y}} = \\sqrt{x + y} + 1$.",
           "slug": "s33-48"
         },
         {
           "number": "49",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "$$\\frac{4}{(1 + \\sqrt{2}) - \\sqrt{3}} = \\frac{4(1 + \\sqrt{2} + \\sqrt{3})}{(1 + \\sqrt{2})^2 - 3} = \\frac{4(1 + \\sqrt{2} + \\sqrt{3})}{1 + 2\\sqrt{2} + 2 - 3} = \\frac{4(1 + \\sqrt{2} + \\sqrt{3})}{2\\sqrt{2}} = \\sqrt{2}(1 + \\sqrt{2} + \\sqrt{3}).$$\n**Відповідь:** $\\sqrt{2}(1 + \\sqrt{2} + \\sqrt{3})$.",
           "slug": "s33-49"
         },
         {
           "number": "50",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "Позначимо $x = \\sqrt{7 + 2\\sqrt{6}} - \\sqrt{7 - 2\\sqrt{6}}$. Оскільки $7 + 2\\sqrt{6} > 7 - 2\\sqrt{6}$, маємо $x > 0$.\nПіднесемо до квадрата:\n$$x^2 = (7 + 2\\sqrt{6}) - 2\\sqrt{49 - 24} + (7 - 2\\sqrt{6}) = 14 - 2 \\cdot 5 = 4.$$\nОскільки $x > 0$, то $x = \\sqrt{4} = 2 \\in \\mathbb{N}$ — натуральне число (доведено).",
           "slug": "s33-50"
         },
         {
           "number": "51",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $(x + 2)\\sqrt{\\frac{3}{(x + 2)^2}} = \\sqrt{(x + 2)^2 \\cdot \\frac{3}{(x + 2)^2}} = \\sqrt{3}$ ($x > -2 \\Rightarrow x + 2 > 0$).\n2) $(a - b)\\sqrt{\\frac{1}{(a - b)^2}} = -\\sqrt{(a - b)^2 \\cdot \\frac{1}{(a - b)^2}} = -1$ ($a < b \\Rightarrow a - b < 0$).\n3) $p(p + 1)\\sqrt{\\frac{7}{(p + 1)^2}}$: при $p < -1$ маємо $p < 0$ і $p + 1 < 0$, тому $p(p + 1) > 0$. Вносимо під корінь:\n   $$\\sqrt{p^2(p + 1)^2 \\cdot \\frac{7}{(p + 1)^2}} = \\sqrt{7p^2}.$$\n4) $(b - 3)\\sqrt{\\frac{1}{6 - 2b}}$: за ОДЗ $6 - 2b > 0 \\Rightarrow b < 3 \\Rightarrow b - 3 < 0$. Вносимо зі знаком «$-$»:\n   $$-\\sqrt{\\frac{(b - 3)^2}{2(3 - b)}} = -\\sqrt{\\frac{3 - b}{2}}.$$",
           "slug": "s33-51"
         },
         {
           "number": "52",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "Для $y = \\sqrt{x}$:\n- при $x = 4$: **можна** ($y = 2$);\n- при $x = -1$: **не можна** ($-1 < 0$);\n- при $x = 100$: **можна** ($y = 10$);\n- при $x = -9$: **не можна** ($-9 < 0$).",
           "slug": "s33-52"
         },
         {
           "number": "53",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "Графік $y = \\sqrt{x}$ на відрізках:\n1) $0 \\le x \\le 4$: крива від $(0; 0)$ через $(1; 1)$ до $(4; 2)$.\n2) $1 \\le x \\le 9$: крива від $(1; 1)$ через $(4; 2)$ до $(9; 3)$.\n3) $4 \\le x \\le 16$: крива від $(4; 2)$ через $(9; 3)$ до $(16; 4)$.",
           "slug": "s33-53"
         },
         {
           "number": "54",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "Перетин $y = \\sqrt{x}$ із горизонтальною прямою $y = c$:\n1) $y = 1$: $\\sqrt{x} = 1 \\Rightarrow x = 1$ — **так**, у точці $(1; 1)$.\n2) $y = 8$: $\\sqrt{x} = 8 \\Rightarrow x = 64$ — **так**, у точці $(64; 8)$.\n3) $y = 0$: $\\sqrt{x} = 0 \\Rightarrow x = 0$ — **так**, у точці $(0; 0)$.\n4) $y = -1$: $\\sqrt{x} = -1$ не має коренів — **ні**.",
           "slug": "s33-54"
         },
         {
           "number": "55",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $3 = \\sqrt{9},\\; 4 = \\sqrt{16}$. У порядку зростання: $3;\\; \\sqrt{14};\\; 4;\\; \\sqrt{16{,}2};\\; \\sqrt{19{,}1}$.\n2) $0{,}2 = \\sqrt{0{,}04};\\; \\frac{1}{4} = \\sqrt{\\frac{1}{16}} = \\sqrt{0{,}0625};\\; \\sqrt{\\frac{1}{11}} \\approx \\sqrt{0{,}0909};\\; \\sqrt{0{,}1}$. У порядку зростання: $0{,}2;\\; \\frac{1}{4};\\; \\sqrt{\\frac{1}{11}};\\; \\sqrt{0{,}1}$.",
           "slug": "s33-55"
         },
         {
           "number": "56",
-          "bookPage": 0,
+          "bookPage": 155,
           "textMarkdown": "1) $\\sqrt{x} \\ge 1 \\Leftrightarrow x \\ge 1$.\n2) $\\sqrt{x} < 2 \\Leftrightarrow 0 \\le x < 4$.\n3) $1 < \\sqrt{x} \\le 4 \\Leftrightarrow 1 < x \\le 16$.\n4) $9 \\le \\sqrt{x} < 100 \\Leftrightarrow 81 \\le x < 10\\,000$.\n5) $\\sqrt{x} > -1$: виконується на всій ОДЗ $x \\ge 0$.\n6) $\\sqrt{x} \\le -2{,}5$: **таких значень $x$ немає** (бо $\\sqrt{x} \\ge 0$).",
           "slug": "s33-56"
         }

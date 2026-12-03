@@ -5,6 +5,7 @@ import { Breadcrumbs } from "@/components/public/breadcrumbs";
 export const metadata: Metadata = {
   title: "Умови використання (ToS)",
   description: "Правила користування освітньою платформою Параграф (Paragraf).",
+  alternates: { canonical: "/terms" },
 };
 
 export default function TermsPage() {
@@ -26,6 +27,13 @@ export default function TermsPage() {
             <Link href="/pravovlasnykam" className="text-[var(--accent)] hover:underline">
               Правовласникам
             </Link>
+            .
+          </li>
+          <li>
+            Зв&apos;язок із адміністрацією та запити щодо персональних даних:{" "}
+            <a href="mailto:privacy@parahraf.ua" className="font-semibold text-[var(--accent)] hover:underline">
+              privacy@parahraf.ua
+            </a>
             .
           </li>
         </ul>
