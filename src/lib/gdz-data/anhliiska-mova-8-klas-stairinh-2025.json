@@ -1,0 +1,280 @@
+{
+  "bookSlug": "anhliiska-mova-8-klas-stairinh-2025",
+  "sections": [
+    {
+      "title": "Unit 1. All About Me",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "u1",
+          "bookPage": 11,
+          "textMarkdown": "Розбір граматики та лексики **Unit 1 (Describing people; Prefixes un-, in-, im-; Present Simple vs Present Continuous)**:\n\n1. **Prefixes (антоніми):** *friendly — unfriendly, kind — unkind, polite — impolite, patient — impatient, visible — invisible, correct — incorrect*.\n2. **Present Simple** — факти, звички, розклад (*She usually plays tennis on Fridays*).\n3. **Present Continuous** — дії в момент мовлення або тимчасові ситуації (*I am reading an interesting profile right now*).\n\n**Відповідь:** *un-* (unfriendly, unkind), *im-* (impolite, impatient), *in-* (incorrect); Present Simple — регулярні дії, Present Continuous — дії зараз."
+        }
+      ]
+    },
+    {
+      "title": "Unit 2. In Fashion",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "u2",
+          "bookPage": 15,
+          "textMarkdown": "Розбір граматики та лексики **Unit 2 (Clothes: adjectives; Adverbs; Past Simple)**:\n\n1. **Past Simple:** для правильних дієслів додаємо *-ed* (*wore* — неправильне від *wear*, *designed, bought*), у питаннях і запереченнях використовуємо *did / didn't + V1* (*Did you buy that vintage jacket?*).\n2. **Adverbs:** утворюються додаванням *-ly* до прикметників (*quick $\\to$ quickly, careful $\\to$ carefully*), винятки: *good $\\to$ well, fast $\\to$ fast, hard $\\to$ hard*.\n\n**Відповідь:** Past Simple ($V_2$ / *did + V1*) описує завершені дії в минулому; прислівники способу дії утворюються за допомогою *-ly* (*well, fast, hard* — винятки)."
+        }
+      ]
+    },
+    {
+      "title": "Unit 3. My Way of Life",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "u3",
+          "bookPage": 21,
+          "textMarkdown": "Розбір **Unit 3 (Life events; too / enough / not enough; Comparatives & Superlatives; not as ... as)**:\n\n1. **Comparatives / Superlatives:** *tall — taller — the tallest*; *modern — more modern — the most modern*; винятки: *good — better — the best, bad — worse — the worst*.\n2. **not as + adj + as:** *Teenage life in the past wasn't as digital as it is today.*\n3. **too + adj** (*too expensive*), **adj + enough** (*old enough*), **not + adj + enough** (*not fast enough*).\n\n**Відповідь:** короткі прикметники утворюють ступені з *-er/-est*, довгі — з *more/the most*; *too* ставиться перед прикметником, *enough* — після нього."
+        }
+      ]
+    },
+    {
+      "title": "Unit 4. Champions",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "u4",
+          "bookPage": 25,
+          "textMarkdown": "Розбір **Unit 4 (Sports; Past Continuous)**:\n\n1. **Past Continuous** утворюється за формулою *was / were + V-ing* і позначає тривалу дію в певний момент у минулому.\n2. *Приклади:* *At 5 p.m. yesterday, the BMX riders were practising new tricks. She wasn't watching the match; she was training.*\n\n**Відповідь:** Past Continuous (*was/were + V-ing*) описує тривалий процес у конкретний момент минулого."
+        }
+      ]
+    },
+    {
+      "title": "Review 1 (Units 1–4)",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "rev-1",
+          "bookPage": 31,
+          "textMarkdown": "Ключ до завдань **Review 1 (Units 1–4, PDF p. 31)**:\n\n1. **Vocabulary Ex. 1 (Opposite adjectives):**\n   - 1) miserable — **cheerful**;\n   - 2) polite — **rude**;\n   - 3) confident — **shy**;\n   - 4) careless — **careful**;\n   - 5) friendly — **unfriendly**.\n2. **Grammar повторення:** Present Simple vs Continuous, Past Simple vs Past Continuous, ступені порівняння прикметників та *too/enough*.\n\n**Відповідь:** Ex. 1: 1) cheerful, 2) rude, 3) shy, 4) careful, 5) unfriendly."
+        }
+      ]
+    },
+    {
+      "title": "Unit 5. Call the Police!",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "u5",
+          "bookPage": 33,
+          "textMarkdown": "Розбір **Unit 5 (Crimes and criminals; Reflexive pronouns; Past Simple and Past Continuous)**:\n\n1. **Поєднання часів:** *Past Continuous* описує фонову тривалу дію (*while*), а *Past Simple* — коротку дію, що її перервала (*when*): *While the thief was running away, the police caught him.*\n2. **Зворотні займенники:** *ourselves, yourselves, themselves* (*They locked themselves out*).\n\n**Відповідь:** *when* + Past Simple (перервана дія), *while* + Past Continuous (тривала фонова дія)."
+        }
+      ]
+    },
+    {
+      "title": "Unit 6. City Life",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "u6",
+          "bookPage": 37,
+          "textMarkdown": "Розбір **Unit 6 (City problems; Compound nouns; Quantifiers: some/any, much/many, a lot of, a few/a little)**:\n\n1. **Злічувані іменники:** *many, a few* (*many traffic jams, a few green spaces*).\n2. **Незлічувані іменники:** *much, a little* (*much pollution, a little noise*).\n3. **Універсальні:** *a lot of* (ствердження), *some* (ствердження/прохання), *any* (питання/заперечення).\n\n**Відповідь:** *many / a few* — зі злічуваними іменниками, *much / a little* — з незлічуваними, *some* — у ствердженнях, *any* — у питаннях і запереченнях."
+        }
+      ]
+    },
+    {
+      "title": "Unit 7. Getting On",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "u7",
+          "bookPage": 43,
+          "textMarkdown": "Розбір **Unit 7 (be, do, have, make; Phrasal verbs: relationships; have to, must, should)**:\n\n1. **must / have to** — обов'язок (*You must respect others; I have to finish my project*).\n2. **mustn't** — сувора заборона, а **don't have to** — відсутність необхідності.\n3. **should / shouldn't** — порада (*You should talk openly to your friend*).\n\n**Відповідь:** *must/have to* — обов'язок, *mustn't* — заборона, *don't have to* — необов'язковість, *should* — порада."
+        }
+      ]
+    },
+    {
+      "title": "Unit 8. Going Away",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "u8",
+          "bookPage": 47,
+          "textMarkdown": "Розбір **Unit 8 (International travel; Phrasal verbs: travel; Future: be going to and Present Continuous)**:\n\n1. **be going to + V1** — наміри й плани (*We're going to visit Tokyo next summer*).\n2. **Present Continuous** — чіткі домовленості із зазначеним часом/місцем (*Our flight is leaving at 8 a.m. tomorrow*).\n3. **Phrasal verbs:** *set off* (вирушати), *check in* (реєструватися), *take off* (злітати), *get back* (повертатися).\n\n**Відповідь:** *be going to* — особисті плани й наміри, Present Continuous — узгоджені домовленості на майбутнє."
+        }
+      ]
+    },
+    {
+      "title": "Review 2 (Units 5–8)",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "rev-2",
+          "bookPage": 53,
+          "textMarkdown": "Узагальнення **Review 2 (Units 5–8)**:\n\n1. Узгодження *Past Simple / Past Continuous* (*when / while*).\n2. Квантифікатори (*some/any, much/many, a few/a little*).\n3. Модальні дієслова (*must, have to, don't have to, mustn't, should*) та майбутні плани (*be going to / Present Continuous*).\n\n**Відповідь:** систематизовано правила вживання минулих часів, квантифікаторів, модальних дієслів і майбутніх планів для Units 5–8."
+        }
+      ]
+    },
+    {
+      "title": "Unit 9. Shop Till You Drop",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "u9",
+          "bookPage": 55,
+          "textMarkdown": "Розбір **Unit 9 (Money and shopping; pay/charge/cost; Present Perfect; been and gone)**:\n\n1. **Present Perfect** (*have/has + V3*): життєвий досвід або результат у теперішньому (*I have bought new trainers*).\n2. **been vs gone:** *She has **been** to London* (побувала й повернулася); *She has **gone** to the shop* (пішла й досі там).\n3. **pay / charge / cost:** *The jacket costs £40. They charged me £40. I paid £40 for it.*\n\n**Відповідь:** Present Perfect (*have/has + V3*); *been* — повернувся, *gone* — ще перебуває там."
+        }
+      ]
+    },
+    {
+      "title": "Unit 10. Taste This!",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "u10",
+          "bookPage": 59,
+          "textMarkdown": "Розбір **Unit 10 (Food and drink; Present Perfect vs Past Simple; How long? / for / since)**:\n\n1. **Present Perfect** — без точного часу в минулому або триває досі (*How long have you lived here?*).\n2. **Past Simple** — точний час у минулому (*yesterday, last week, in 2023*).\n3. **for + період** (*for two years*), **since + точка відліку** (*since 2022, since Monday*).\n\n**Відповідь:** *for* вживається з тривалістю періоду, *since* — із початковим моментом; Past Simple — із завершеним часом у минулому."
+        }
+      ]
+    },
+    {
+      "title": "Unit 11. A Healthy Future",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "u11",
+          "bookPage": 65,
+          "textMarkdown": "Розбір **Unit 11 (Body and health; will and be going to)**:\n\n1. **will / won't** — передбачення на основі думки (*People will live longer in the future*) та спонтанні рішення.\n2. **be going to** — плани та прогнози на основі очевидних фактів (*Look at those dark clouds — it's going to rain*).\n\n**Відповідь:** *will* — загальні прогнози й миттєві рішення, *be going to* — плани й прогнози за видимими ознаками."
+        }
+      ]
+    },
+    {
+      "title": "Unit 12. Incredible Wildlife",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "u12",
+          "bookPage": 69,
+          "textMarkdown": "Розбір **Unit 12 (Animals; Modals of probability: must, might/may/could, can't)**:\n\n1. **must + V1** — упевненість, що це правда (*It has eight legs — it must be a spider*).\n2. **might / may / could + V1** — припущення (*It might live in the jungle*).\n3. **can't + V1** — упевненість, що це неможливо (*It can't be a bird — it has no wings*).\n\n**Відповідь:** *must* (майже 100% так), *might/could* (можливо), *can't* (точно ні)."
+        }
+      ]
+    },
+    {
+      "title": "Review 3 (Units 9–12)",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "rev-3",
+          "bookPage": 75,
+          "textMarkdown": "Узагальнення **Review 3 (Units 9–12)**:\n\n1. *Present Perfect* (*been/gone, for/since*) vs *Past Simple*.\n2. Майбутній час (*will* vs *be going to*) та модальні дієслова ймовірності (*must, might, could, can't*).\n\n**Відповідь:** закріплено часи Present Perfect/Past Simple, форми майбутнього часу та модальні дієслова припущення."
+        }
+      ]
+    },
+    {
+      "title": "Unit 13. Mixed Feelings",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "u13",
+          "bookPage": 77,
+          "textMarkdown": "Розбір **Unit 13 (Moods and feelings; -ed vs -ing adjectives; just, already, yet)**:\n\n1. **-ed** описує почуття людини (*I am excited / bored*), **-ing** — те, що викликає це почуття (*The film is exciting / boring*).\n2. **just** (щойно) і **already** (вже) — у ствердженнях перед $V_3$; **yet** (ще ні / вже?) — у кінці заперечень і питань.\n\n**Відповідь:** *-ed* — емоція людини, *-ing* — характеристика предмета; *just/already* — у ствердженнях, *yet* — у питаннях і запереченнях."
+        }
+      ]
+    },
+    {
+      "title": "Unit 14. On Screen",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "u14",
+          "bookPage": 81,
+          "textMarkdown": "Розбір **Unit 14 (TV and film; Relative clauses: who, which, that, where)**:\n\n1. **who / that** — для людей (*The director who made this film*).\n2. **which / that** — для предметів і явищ (*The movie which won the Oscar*).\n3. **where** — для місць (*The studio where they filmed it*).\n\n**Відповідь:** *who/that* — люди, *which/that* — речі, *where* — місця."
+        }
+      ]
+    },
+    {
+      "title": "Unit 15. Digital Life",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "u15",
+          "bookPage": 87,
+          "textMarkdown": "Розбір **Unit 15 (Computer phrases; Present Simple Passive)**:\n\n1. **Present Simple Passive:** *am / is / are + V3* (*Millions of apps are downloaded every day. English is spoken worldwide.*).\n2. Використовується, коли важлива сама дія, а не її виконавець (виконавця додаємо через *by*).\n\n**Відповідь:** Present Simple Passive утворюється за формулою *am / is / are + V3*."
+        }
+      ]
+    },
+    {
+      "title": "Unit 16. Amazing Science",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "u16",
+          "bookPage": 91,
+          "textMarkdown": "Розбір **Unit 16 (Doing experiments; Zero and First Conditional)**:\n\n1. **Zero Conditional** (наукові факти, закони природи): *If + Present Simple, Present Simple* (*If you heat ice, it melts*).\n2. **First Conditional** (реальні умови в майбутньому): *If + Present Simple, will + V1* (*If we do the experiment carefully, we will get accurate results*).\n\n**Відповідь:** Zero Conditional — *If + Present Simple, Present Simple*; First Conditional — *If + Present Simple, will + V1*."
+        }
+      ]
+    },
+    {
+      "title": "Review 4 (Units 13–16)",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "rev-4",
+          "bookPage": 97,
+          "textMarkdown": "Узагальнення **Review 4 (Units 13–16)**: *just/already/yet*, відносні речення (*who/which/where*), Present Simple Passive (*is/are + V3*) та умовні речення Zero/First Conditional.\n\n**Відповідь:** повторено конструкції Units 13–16 (Present Perfect, Relative Clauses, Passive, Conditionals 0 & 1)."
+        }
+      ]
+    },
+    {
+      "title": "Unit 17. Talented",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "u17",
+          "bookPage": 99,
+          "textMarkdown": "Розбір **Unit 17 (Arts and entertainment; Adjectives -al/-ful; Reported commands)**:\n\n1. **Reported commands (непрямі накази й прохання):** *told / asked + someone + (not) to + V1*.\n2. *Приклади:* *«Sit down!» $\\to$ The teacher told us to sit down. «Don't touch the painting!» $\\to$ The guard told them not to touch the painting.*\n\n**Відповідь:** стверджувальні накази передаються через *told/asked + obj + to V1*, заперечні — через *not to V1*."
+        }
+      ]
+    },
+    {
+      "title": "Unit 18. The World of Work",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "u18",
+          "bookPage": 103,
+          "textMarkdown": "Розбір **Unit 18 (Jobs; Suffixes -er, -or, -ist, -ian; Second Conditional)**:\n\n1. **Second Conditional** (уявні/малоймовірні ситуації тепер або в майбутньому): *If + Past Simple, would + V1* (*If I were a manager, I would give longer holidays*).\n2. **Професії:** *teacher, actor, scientist, musician*.\n\n**Відповідь:** Second Conditional — *If + Past Simple, would + V1*; суфікси професій: *-er, -or, -ist, -ian*."
+        }
+      ]
+    },
+    {
+      "title": "Unit 19. The Written Word",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "u19",
+          "bookPage": 109,
+          "textMarkdown": "Розбір **Unit 19 (Things that you read; say/speak/talk/tell; Reported speech)**:\n\n1. **Узгодження часів у Reported Speech:** Present Simple $\\to$ Past Simple; Present Continuous $\\to$ Past Continuous; *will $\\to$ would*; *can $\\to$ could*.\n2. **say vs tell:** *say (that)...* (без особи), *tell someone (that)...* (з особою).\n\n**Відповідь:** у непрямій мові часи зсуваються на крок у минуле; *tell* потребує додатка-особи, *say* — ні."
+        }
+      ]
+    },
+    {
+      "title": "Unit 20. Seeing Is Believing",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "u20",
+          "bookPage": 113,
+          "textMarkdown": "Розбір **Unit 20 (Optical illusions; look at / see / watch; Past Simple Passive)**:\n\n1. **Past Simple Passive:** *was / were + V3* (*The illusion was created in 1892. These photos were taken last year.*).\n2. **look at** (подивитися на), **see** (бачити очима), **watch** (спостерігати за рухом/фільмом).\n\n**Відповідь:** Past Simple Passive утворюється за формулою *was / were + V3*."
+        }
+      ]
+    },
+    {
+      "title": "Review 5 (Units 17–20)",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "rev-5",
+          "bookPage": 119,
+          "textMarkdown": "Узагальнення **Review 5 (Units 17–20)**: непрямі накази (*told/asked (not) to*), Second Conditional (*If + Past Simple, would + V1*), непряма мова (*Reported Speech*) та Past Simple Passive (*was/were + V3*).\n\n**Відповідь:** систематизовано граматику завершального блоку Units 17–20."
+        }
+      ]
+    }
+  ]
+}

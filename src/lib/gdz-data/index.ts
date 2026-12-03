@@ -3,6 +3,7 @@ import { ALHEBRA_MERZLIAK_2025_GDZ } from "./alhebra-8-klas-merzliak-2025";
 import { ALHEBRA_TARASENKOVA_2025_GDZ } from "./alhebra-8-klas-tarasenkova-2025";
 import { ANHLIISKA_MOVA_8_KLAS_KARPIUK_2025_GDZ } from "./anhliiska-mova-8-klas-karpiuk-2025";
 import { ANHLIISKA_MOVA_8_KLAS_MITCHELL_2025_GDZ } from "./anhliiska-mova-8-klas-mitchell-2025";
+import { ANHLIISKA_MOVA_8_KLAS_STAIRINH_2025_GDZ } from "./anhliiska-mova-8-klas-stairinh-2025";
 import { BIOLOHIIA_BALAN_2025_GDZ } from "./biolohiia-8-klas-balan-2025";
 import { BIOLOHIIA_HOROBETS_2025_GDZ } from "./biolohiia-8-klas-horobets-2025";
 import { BIOLOHIIA_TAHLINA_2025_GDZ } from "./biolohiia-8-klas-tahlina-2025";
@@ -22,6 +23,7 @@ import { HEOMETRIIA_ISTER_2025_GDZ } from "./heometriia-8-klas-ister-2025-z-vsho
 import { HEOMETRIIA_MERZLIAK_2025_GDZ } from "./heometriia-8-klas-merzliak-2025";
 import { HROMADIANSKA_OSVITA_POMETUN_2025_GDZ } from "./hromadianska-osvita-8-klas-pometun-2025";
 import { HROMADIANSKA_OSVITA_VASYLKIV_2025_GDZ } from "./hromadianska-osvita-8-klas-vasylkiv-2025";
+import { INFORMATYKA_8_KLAS_BIOS_2025_GDZ } from "./informatyka-8-klas-bios-2025";
 import { INFORMATYKA_8_KLAS_BONDARENKO_2025_GDZ } from "./informatyka-8-klas-bondarenko-2025";
 import { INFORMATYKA_8_KLAS_MORZE_2025_GDZ } from "./informatyka-8-klas-morze-2025";
 import { INFORMATYKA_8_KLAS_RYVKIND_2025_GDZ } from "./informatyka-8-klas-ryvkind-2025";
@@ -29,6 +31,7 @@ import { ISTORIIA_UKRAINA_I_SVIT_SHCHUPAK_2025_GDZ } from "./istoriia-ukraina-i-
 import { ISTORIIA_UKRAINA_I_SVIT_VASYLKIV_2025_GDZ } from "./istoriia-ukraina-i-svit-8-klas-vasylkiv-2025";
 import { ISTORIIA_UKRAINY_HALIMOV_2025_GDZ } from "./istoriia-ukrainy-8-klas-halimov-2025";
 import { ISTORIIA_UKRAINY_KHLIBOVSKA_2025_GDZ } from "./istoriia-ukrainy-8-klas-khlibovska-2025";
+import { ISTORIIA_UKRAINY_PANARIN_2025_GDZ } from "./istoriia-ukrainy-8-klas-panarin-2025";
 import { ISTORIIA_UKRAINY_SHCHUPAK_2025_GDZ } from "./istoriia-ukrainy-8-klas-shchupak-2025";
 import { ISTORIIA_UKRAINY_VLASOV_2025_GDZ } from "./istoriia-ukrainy-8-klas-vlasov-2025";
 import { KHIMIIA_HRYHOROVYCH_2025_GDZ } from "./khimiia-8-klas-hryhorovych-2025";
@@ -37,6 +40,8 @@ import { KHIMIIA_POPEL_2025_GDZ } from "./khimiia-8-klas-popel-2025";
 import { KHIMIIA_YAROSHENKO_2025_GDZ } from "./khimiia-8-klas-yaroshenko-2025";
 import { LIT_UKR_ZAR_YATSENKO_2025_CH1_GDZ } from "./literatura-ukrainska-ta-zarubizhna-8-klas-yatsenko-2025-ch-1";
 import { LIT_UKR_ZAR_YATSENKO_2025_CH2_GDZ } from "./literatura-ukrainska-ta-zarubizhna-8-klas-yatsenko-2025-ch-2";
+import { MATEMATYKA_ISTER_2025_CH1_GDZ } from "./matematyka-8-klas-ister-2025-ch-1";
+import { MATEMATYKA_ISTER_2025_CH2_GDZ } from "./matematyka-8-klas-ister-2025-ch-2";
 import { MYSTETSTVO_HAIDAMAKA_2025_GDZ } from "./mystetstvo-8-klas-haidamaka-2025";
 import { MYSTETSTVO_KIZILOVA_2025_GDZ } from "./mystetstvo-8-klas-kizilova-2025";
 import { MYSTETSTVO_KOMAROVSKA_2025_GDZ } from "./mystetstvo-8-klas-komarovska-2025";
@@ -55,6 +60,7 @@ import { UKR_LIT_YATSENKO_2025_GDZ } from "./ukrainska-literatura-8-klas-yatsenk
 import { UKR_LIT_ZABOLOTNYI_2025_GDZ } from "./ukrainska-literatura-8-klas-zabolotnyi-2025";
 import { UKR_MOVA_AVRAMENKO_2025_GDZ } from "./ukrainska-mova-8-klas-avramenko-2025";
 import { UKR_MOVA_HOLUB_2025_GDZ } from "./ukrainska-mova-8-klas-holub-2025";
+import { UKR_MOVA_LITVINOVA_2025_GDZ } from "./ukrainska-mova-8-klas-litvinova-2025";
 import { UKR_MOVA_ONATII_2025_GDZ } from "./ukrainska-mova-8-klas-onatii-2025";
 import { UKR_MOVA_ZABOLOTNYI_2025_GDZ } from "./ukrainska-mova-8-klas-zabolotnyi-2025";
 import { UKR_MOVA_LIT_STARAHINA_2025_CH1_GDZ } from "./ukrainska-mova-ta-literatury-8-klas-starahina-2025-ch-1";
@@ -80,6 +86,7 @@ export const REAL_GDZ_BOOKS: RealGdzBookData[] = [
   ALHEBRA_TARASENKOVA_2025_GDZ,
   ANHLIISKA_MOVA_8_KLAS_KARPIUK_2025_GDZ,
   ANHLIISKA_MOVA_8_KLAS_MITCHELL_2025_GDZ,
+  ANHLIISKA_MOVA_8_KLAS_STAIRINH_2025_GDZ,
   BIOLOHIIA_BALAN_2025_GDZ,
   BIOLOHIIA_HOROBETS_2025_GDZ,
   BIOLOHIIA_TAHLINA_2025_GDZ,
@@ -99,6 +106,7 @@ export const REAL_GDZ_BOOKS: RealGdzBookData[] = [
   HEOMETRIIA_MERZLIAK_2025_GDZ,
   HROMADIANSKA_OSVITA_POMETUN_2025_GDZ,
   HROMADIANSKA_OSVITA_VASYLKIV_2025_GDZ,
+  INFORMATYKA_8_KLAS_BIOS_2025_GDZ,
   INFORMATYKA_8_KLAS_BONDARENKO_2025_GDZ,
   INFORMATYKA_8_KLAS_MORZE_2025_GDZ,
   INFORMATYKA_8_KLAS_RYVKIND_2025_GDZ,
@@ -106,6 +114,7 @@ export const REAL_GDZ_BOOKS: RealGdzBookData[] = [
   ISTORIIA_UKRAINA_I_SVIT_VASYLKIV_2025_GDZ,
   ISTORIIA_UKRAINY_HALIMOV_2025_GDZ,
   ISTORIIA_UKRAINY_KHLIBOVSKA_2025_GDZ,
+  ISTORIIA_UKRAINY_PANARIN_2025_GDZ,
   ISTORIIA_UKRAINY_SHCHUPAK_2025_GDZ,
   ISTORIIA_UKRAINY_VLASOV_2025_GDZ,
   KHIMIIA_HRYHOROVYCH_2025_GDZ,
@@ -114,6 +123,8 @@ export const REAL_GDZ_BOOKS: RealGdzBookData[] = [
   KHIMIIA_YAROSHENKO_2025_GDZ,
   LIT_UKR_ZAR_YATSENKO_2025_CH1_GDZ,
   LIT_UKR_ZAR_YATSENKO_2025_CH2_GDZ,
+  MATEMATYKA_ISTER_2025_CH1_GDZ,
+  MATEMATYKA_ISTER_2025_CH2_GDZ,
   MYSTETSTVO_HAIDAMAKA_2025_GDZ,
   MYSTETSTVO_KIZILOVA_2025_GDZ,
   MYSTETSTVO_KOMAROVSKA_2025_GDZ,
@@ -132,6 +143,7 @@ export const REAL_GDZ_BOOKS: RealGdzBookData[] = [
   UKR_LIT_ZABOLOTNYI_2025_GDZ,
   UKR_MOVA_AVRAMENKO_2025_GDZ,
   UKR_MOVA_HOLUB_2025_GDZ,
+  UKR_MOVA_LITVINOVA_2025_GDZ,
   UKR_MOVA_ONATII_2025_GDZ,
   UKR_MOVA_ZABOLOTNYI_2025_GDZ,
   UKR_MOVA_LIT_STARAHINA_2025_CH1_GDZ,
