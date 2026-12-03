@@ -1,0 +1,128 @@
+{
+  "bookSlug": "nimetska-mova-8-klas-sotnykova-2025-4-y-rik",
+  "sections": [
+    {
+      "title": "Основні завдання",
+      "tasks": [
+        {
+          "number": "8",
+          "slug": "t-1",
+          "bookPage": 4,
+          "textMarkdown": "**Пояснення до підручника:** підручник призначений для учнів 8 класу загальноосвітніх шкіл (4-й рік навчання німецької як другої іноземної мови, з аудіосупроводом)."
+        }
+      ]
+    },
+    {
+      "title": "Розділ 1. Родина й повсякденне життя",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "t-2",
+          "bookPage": 13,
+          "textMarkdown": "**Переклад і лексика (Родина):** *Der Sohn meiner Tante ist mein Cousin.* — «Син моєї тітки — мій двоюрідний брат (кузен)»."
+        }
+      ]
+    },
+    {
+      "title": "Lektion 1. Familie und Alltag",
+      "tasks": [
+        {
+          "number": "6",
+          "slug": "t-3",
+          "bookPage": 14,
+          "textMarkdown": "**Зразок відповіді про братів і сестер:**\n*Hast du Geschwister?* — *Ja, ich habe einen Bruder und eine Schwester.* (Або: *Nein, ich bin Einzelkind.* — Ні, я єдина дитина в сім’ї.)"
+        }
+      ]
+    },
+    {
+      "title": "Lektion 1. Familie und Alltag",
+      "tasks": [
+        {
+          "number": "12",
+          "slug": "t-4",
+          "bookPage": 22,
+          "textMarkdown": "**Читання дати й часу:** *am ... September um 15.12* — «... вересня о 15:12 (*fünfzehn Uhr zwölf*)»."
+        }
+      ]
+    },
+    {
+      "title": "Lektion 1. Familie und Alltag",
+      "tasks": [
+        {
+          "number": "4",
+          "slug": "t-5",
+          "bookPage": 28,
+          "textMarkdown": "**Доповнення речення (Щоденні справи):** *Alle müssen sich jeden Tag die **Zähne putzen** / **Hände waschen**.* — «Усі мають щодня чистити зуби / мити руки» (зворотне дієслово *sich putzen / sich waschen*)."
+        }
+      ]
+    },
+    {
+      "title": "Lektion 1. Familie und Alltag",
+      "tasks": [
+        {
+          "number": "2",
+          "slug": "t-6",
+          "bookPage": 30,
+          "textMarkdown": "**Складання речення за схемою:** *Lea ist die Tochter meiner Cousine Ana.* — «Леа — донька моєї двоюрідної сестри Ани»."
+        },
+        {
+          "number": "3",
+          "slug": "t-7",
+          "bookPage": 30,
+          "textMarkdown": "**Складання речення за схемою:** *Jan ist der Onkel meiner Mutter.* — «Ян — дядько моєї мами»."
+        },
+        {
+          "number": "5",
+          "slug": "t-8",
+          "bookPage": 30,
+          "textMarkdown": "**Складання речення за схемою:** *Tim ist der Sohn unserer Nachbarn.* — «Тім — син наших сусідів»."
+        },
+        {
+          "number": "7",
+          "slug": "t-9",
+          "bookPage": 30,
+          "textMarkdown": "**Складання речення за схемою:** *Greg ist der Cousin meines Freundes.* — «Грег — двоюрідний брат мого друга» (Родовий відмінок *Genitiv*: *meines Freundes*)."
+        }
+      ]
+    },
+    {
+      "title": "Розділ 3. Засоби масової інформації",
+      "tasks": [
+        {
+          "number": "9",
+          "slug": "t-10",
+          "bookPage": 53,
+          "textMarkdown": "**Загадка про ЗМІ:** *Sie ist meist dick und hat mehrere Seiten.* → **eine Zeitschrift** (журнал) або **eine Zeitung** (газета)."
+        },
+        {
+          "number": "10",
+          "slug": "t-11",
+          "bookPage": 53,
+          "textMarkdown": "**Загадка про ЗМІ:** *Sie kann sich auf ein bestimmtes Thema spezialisieren.* → **eine Fachzeitschrift** (спеціалізований журнал, наприклад про спорт, музику чи техніку)."
+        }
+      ]
+    },
+    {
+      "title": "Lektion 3. Massenmedien",
+      "tasks": [
+        {
+          "number": "18",
+          "slug": "t-12",
+          "bookPage": 62,
+          "textMarkdown": "**Читання дати й часу:** *am ... November um 16.42* — «... листопада о 16:42 (*sechzehn Uhr zweiundvierzig*)»."
+        }
+      ]
+    },
+    {
+      "title": "Lektion 6. Sporttreiben",
+      "tasks": [
+        {
+          "number": "22",
+          "slug": "t-13",
+          "bookPage": 126,
+          "textMarkdown": "**Читання дати:** *im November 1967 (neunzehnhundertsiebenundsechzig)* — «у листопаді 1967 року»."
+        }
+      ]
+    }
+  ]
+}

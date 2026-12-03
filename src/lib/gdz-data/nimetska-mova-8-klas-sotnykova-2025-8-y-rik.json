@@ -1,0 +1,197 @@
+{
+  "bookSlug": "nimetska-mova-8-klas-sotnykova-2025-8-y-rik",
+  "sections": [
+    {
+      "title": "Lektion 1",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "t-1",
+          "bookPage": 11,
+          "textMarkdown": "**Переклад речення (Канікули):** *Während der Ferien kann man wandern und tolle Ausflüge machen.* — «Під час канікул можна ходити в походи й здійснювати чудові екскурсії» (прийменник *während* керує родовим відмінком *Genitiv*)."
+        }
+      ]
+    },
+    {
+      "title": "Lektion 1. Die Jugend und ihre Lebensweise",
+      "tasks": [
+        {
+          "number": "2",
+          "slug": "t-2",
+          "bookPage": 12,
+          "textMarkdown": "**Переклад (Подорожі):** *Carla ist mit ihrer Oma nach Griechenland geflogen...* — «Карла полетіла зі своєю бабусею до Греції...» (*Perfekt*: *ist geflogen*, оскільки *fliegen* — дієслово руху)."
+        },
+        {
+          "number": "3",
+          "slug": "t-3",
+          "bookPage": 12,
+          "textMarkdown": "**Переклад (Велопохід):** *Jans Familie hat eine Radwanderung gemacht...* — «Родина Яна здійснила велопохід. Протягом тижневої подорожі...» (*innerhalb + Genitiv*)."
+        }
+      ]
+    },
+    {
+      "title": "Lektion 1. Die Jugend und ihre Lebensweise",
+      "tasks": [
+        {
+          "number": "6",
+          "slug": "t-4",
+          "bookPage": 18,
+          "textMarkdown": "**Переклад (Екстремальний спорт):** *Ein weiterer Grund, Extremsport zu machen, ist das Stolz- und Glücksgefühl...* — «Ще однією причиною займатися екстремальним спортом є почуття гордості та щастя...»."
+        }
+      ]
+    },
+    {
+      "title": "Lektion 1",
+      "tasks": [
+        {
+          "number": "4",
+          "slug": "t-5",
+          "bookPage": 23,
+          "textMarkdown": "**Переклад (Здорове харчування):** *Die Hälfte der Deutschen isst die empfohlenen fünf Portionen Obst und Gemüse pro Tag.* — «Половина німців з’їдає рекомендовані п’ять порцій фруктів та овочів на день»."
+        }
+      ]
+    },
+    {
+      "title": "Lektion 1. Die Jugend und ihre Lebensweise",
+      "tasks": [
+        {
+          "number": "5",
+          "slug": "t-6",
+          "bookPage": 26,
+          "textMarkdown": "**Зразок доповнення:** *Sie machen selbst **Musik / Videos / Sport / Projekte**.* — «Вони самі створюють музику / відео / займаються спортом»."
+        },
+        {
+          "number": "7",
+          "slug": "t-7",
+          "bookPage": 26,
+          "textMarkdown": "**Зразок доповнення:** *Jan und Markus interessieren sich **für Informatik / für Fußball / für Musik**.* — Дієслово *sich interessieren* вживається з прийменником **für + Akkusativ**."
+        }
+      ]
+    },
+    {
+      "title": "Lektion 2. Meine Freunde und ich",
+      "tasks": [
+        {
+          "number": "9",
+          "slug": "t-8",
+          "bookPage": 32,
+          "textMarkdown": "**Доповнення речення:** *Ich mag meinen Kater und sorge gern **für ihn**.* — Дієслово *sorgen* вимагає прийменника **für + Akkusativ** («піклуватися про нього»)."
+        }
+      ]
+    },
+    {
+      "title": "Lektion 2. Meine Freunde und ich",
+      "tasks": [
+        {
+          "number": "8",
+          "slug": "t-9",
+          "bookPage": 40,
+          "textMarkdown": "**Підказка до діалогу/інтерв’ю:** сформулюйте запитання до відповіді *«In diesem Beitrag...»*, наприклад: *Worum geht es in diesem Beitrag?* («Про що йдеться в цій публікації?»)."
+        }
+      ]
+    },
+    {
+      "title": "Lektion 3. Wer liest, lebt doppelt!",
+      "tasks": [
+        {
+          "number": "10",
+          "slug": "t-10",
+          "bookPage": 48,
+          "textMarkdown": "**Доповнення речення:** *Die Bibliothek bietet viel **Neues** (viele neue Bücher).* — «Бібліотека пропонує багато нового» (після *viel* прикметник субстантивується: *viel Neues*)."
+        }
+      ]
+    },
+    {
+      "title": "Lektion 4",
+      "tasks": [
+        {
+          "number": "11",
+          "slug": "t-11",
+          "bookPage": 71,
+          "textMarkdown": "**Музичні інструменти (переклад і рід):** *das Saxophon* — саксофон (середній рід)."
+        },
+        {
+          "number": "13",
+          "slug": "t-12",
+          "bookPage": 71,
+          "textMarkdown": "**Музичні інструменти:** *die Trompete* — труба (жіночий рід)."
+        },
+        {
+          "number": "14",
+          "slug": "t-13",
+          "bookPage": 71,
+          "textMarkdown": "**Музичні інструменти:** *die Violine / die Geige* — скрипка (жіночий рід)."
+        },
+        {
+          "number": "15",
+          "slug": "t-14",
+          "bookPage": 71,
+          "textMarkdown": "**Музичні інструменти:** *das Violoncello* — віолончель (середній рід)."
+        }
+      ]
+    },
+    {
+      "title": "Lektion 4. Ohne Musik wär’ alles nichts",
+      "tasks": [
+        {
+          "number": "20",
+          "slug": "t-15",
+          "bookPage": 80,
+          "textMarkdown": "**Читання дати:** *im Februar 1955 (neunzehnhundertfünfundfünfzig)* — «у лютому 1955 року»."
+        }
+      ]
+    },
+    {
+      "title": "Lektion 4",
+      "tasks": [
+        {
+          "number": "24",
+          "slug": "t-16",
+          "bookPage": 81,
+          "textMarkdown": "**Читання дати:** *im Oktober 1939 (neunzehnhundertneununddreißig)* — «у жовтні 1939 року»."
+        }
+      ]
+    },
+    {
+      "title": "Lektion 5",
+      "tasks": [
+        {
+          "number": "1.1",
+          "slug": "t-17",
+          "bookPage": 115,
+          "textMarkdown": "**Зразок відповіді (Lektion 5):** *Nenne deine Lieblingsfächer / Hobbys.* — *Meine Lieblingsfächer sind Deutsch und Informatik.*"
+        },
+        {
+          "number": "12",
+          "slug": "t-18",
+          "bookPage": 115,
+          "textMarkdown": "**Зразок відповіді (завдання 12):** опишіть, які саме предмети або явища ви обираєте, використовуючи конструкцію *Ich finde..., dass...* або *Meiner Meinung nach...*."
+        },
+        {
+          "number": "16",
+          "slug": "t-19",
+          "bookPage": 115,
+          "textMarkdown": "**Зразок відповіді (завдання 16):** зазначте, які якості чи правила є найважливішими (*Besonders wichtig sind...*)."
+        },
+        {
+          "number": "17",
+          "slug": "t-20",
+          "bookPage": 115,
+          "textMarkdown": "**Зразок відповіді (завдання 17):** назвіть основні поняття теми (3–5 ключових слів з артиклями та формою множини)."
+        },
+        {
+          "number": "18",
+          "slug": "t-21",
+          "bookPage": 115,
+          "textMarkdown": "**Зразок відповіді (завдання 18):** перелічіть приклади з прочитаних текстів модуля (*Zum Beispiel...*)."
+        },
+        {
+          "number": "19",
+          "slug": "t-22",
+          "bookPage": 115,
+          "textMarkdown": "**Зразок відповіді (завдання 19):** підсумуйте власні враження від теми (*Ich habe gelernt, dass...*)."
+        }
+      ]
+    }
+  ]
+}

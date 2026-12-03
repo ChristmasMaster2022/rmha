@@ -1,0 +1,71 @@
+{
+  "bookSlug": "anhliiska-mova-8-klas-karpiuk-2025",
+  "sections": [
+    {
+      "title": "Розділ 1 (стор. 5)",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "t-1",
+          "bookPage": 5,
+          "textMarkdown": "**Приклад листівки про літні канікули (Writing a postcard):**\n> Dear Olena,\n> I’m having a great time in the Carpathians! The weather is sunny and warm. Yesterday we went hiking in the mountains and took lots of photos. See you at school soon!\n> Best wishes, Taras."
+        }
+      ]
+    },
+    {
+      "title": "Розділ 2 (стор. 10)",
+      "tasks": [
+        {
+          "number": "2",
+          "slug": "t-2",
+          "bookPage": 10,
+          "textMarkdown": "**Приклади речень із новою лексикою (шкільні правила та навчання):**\n1. Students must follow all **school rules** and respect teachers.\n2. In our school, wearing a **uniform** is compulsory.\n3. If you break the rules, you may get **detention**."
+        }
+      ]
+    },
+    {
+      "title": "Розділ 3 (стор. 15)",
+      "tasks": [
+        {
+          "number": "3",
+          "slug": "t-3",
+          "bookPage": 15,
+          "textMarkdown": "**Опис шкільних кабінетів та обладнання:**\n- *Microscopes and test tubes* can be found in the **Science / Chemistry lab**.\n- *Bookshelves and reading tables* can be found in the **school library**.\n- *Sports mats and basketball hoops* can be found in the **gym**.\n- *Interactive whiteboards and desks* are in every **classroom**."
+        }
+      ]
+    },
+    {
+      "title": "Розділ 4 (стор. 20)",
+      "tasks": [
+        {
+          "number": "4",
+          "slug": "t-4",
+          "bookPage": 20,
+          "textMarkdown": "**Аргументи до дискусії «Шкільна форма: за і проти»:**\n- **За (Pros):** формує відчуття рівності, дисциплінує, економить час уранці.\n- **Проти (Cons):** обмежує самовираження, не завжди зручна чи модна (*old-fashioned*).\n- **Зразок висловлювання:** *In my opinion, school uniforms help students focus on studying, though they should be comfortable and modern.*"
+        }
+      ]
+    },
+    {
+      "title": "Розділ 5 (стор. 25)",
+      "tasks": [
+        {
+          "number": "5",
+          "slug": "t-5",
+          "bookPage": 25,
+          "textMarkdown": "**Приклад допису в блог про школу мрії (My Dream School):**\n> My dream school is a modern eco-friendly building surrounded by a green park. There are bright classrooms with interactive boards, a big swimming pool, and a cosy library. Students can choose extra clubs like robotics or drama, and there is no homework on weekends!"
+        }
+      ]
+    },
+    {
+      "title": "Розділ 6 (стор. 30)",
+      "tasks": [
+        {
+          "number": "6",
+          "slug": "t-6",
+          "bookPage": 30,
+          "textMarkdown": "**Самоперевірка (Now I can) — граматична підказка:**\n- **Adverbs of degree:** *very, really, quite, extremely, a bit* (ставляться перед прикметником: *quite modern*).\n- **Modal verbs:** *have to / had to* (обов’язок), *can / could* (вміння або дозвіл), *may / might* (ймовірність)."
+        }
+      ]
+    }
+  ]
+}

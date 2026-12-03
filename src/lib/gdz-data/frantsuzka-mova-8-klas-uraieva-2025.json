@@ -1,0 +1,82 @@
+{
+  "bookSlug": "frantsuzka-mova-8-klas-uraieva-2025",
+  "sections": [
+    {
+      "title": "Основні завдання",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "t-1",
+          "bookPage": 12,
+          "textMarkdown": "**Доповнення речення:** *Le document présente les réponses des adolescents qui habitent **en France** (dans différentes régions / villes).* — Документ містить відповіді підлітків, які мешкають у Франції."
+        },
+        {
+          "number": "2",
+          "slug": "t-2",
+          "bookPage": 12,
+          "textMarkdown": "**Доповнення речення:** *Les adolescents ont répondu à **un sondage / une enquête (des questions)** sur leur vie quotidienne.* — Підлітки відповіли на опитування про своє повсякденне життя."
+        },
+        {
+          "number": "3",
+          "slug": "t-3",
+          "bookPage": 13,
+          "textMarkdown": "**Доповнення за змістом тексту:** *Les conflits avec des parents **sont fréquents / les inquiètent**.* — Конфлікти з батьками є поширеною проблемою підлітків."
+        },
+        {
+          "number": "4",
+          "slug": "t-4",
+          "bookPage": 13,
+          "textMarkdown": "**Доповнення за змістом тексту:** *L’obsession des notes **provoque du stress**.* — Надмірна зацикленість на оцінках викликає стрес."
+        },
+        {
+          "number": "5",
+          "slug": "t-5",
+          "bookPage": 13,
+          "textMarkdown": "**Доповнення за змістом тексту:** *Trop peu d’argent de poche **ne permet pas de sortir avec des amis**.* — Нестача кишенькових грошей обмежує можливості дозвілля."
+        },
+        {
+          "number": "6",
+          "slug": "t-6",
+          "bookPage": 15,
+          "textMarkdown": "**Переклад і приклад доповнення:** *Elle a envie de **partir en vacances / voyager / se reposer**.* — Вона хоче поїхати на канікули / відпочити."
+        },
+        {
+          "number": "7",
+          "slug": "t-7",
+          "bookPage": 15,
+          "textMarkdown": "**Переклад і приклад доповнення:** *Sur son bureau, il y a beaucoup de **livres, cahiers et stylos**.* — На її/його письмовому столі багато книжок, зошитів і ручок."
+        },
+        {
+          "number": "8",
+          "slug": "t-8",
+          "bookPage": 15,
+          "textMarkdown": "**Приклад доповнення:** *Les vacances commenceront dans **deux semaines / quelques jours**.* — Канікули почнуться за два тижні / кілька днів."
+        },
+        {
+          "number": "9",
+          "slug": "t-9",
+          "bookPage": 67,
+          "textMarkdown": "**Відповідь на запитання (Електронна книга):**\n*Oui, j’ai déjà lu un livre électronique sur une liseuse (ou sur ma tablette). C’est très pratique en voyage.* / *Non, je n’ai jamais lu sur une liseuse, je préfère les livres en papier.*"
+        },
+        {
+          "number": "10",
+          "slug": "t-10",
+          "bookPage": 67,
+          "textMarkdown": "**Відповідь на запитання (Купівля книжок):**\n*Oui, j’achète parfois des livres, surtout des romans d’aventures ou des bandes dessinées.*"
+        },
+        {
+          "number": "11",
+          "slug": "t-11",
+          "bookPage": 67,
+          "textMarkdown": "**Відповідь на запитання (Книгарня):**\n*Oui, je vais souvent à la librairie avec mes amis ou mes parents pour choisir de nouveaux livres.*"
+        },
+        {
+          "number": "12",
+          "slug": "t-12",
+          "bookPage": 67,
+          "textMarkdown": "**Відповідь на запитання (Порада продавця):**\n*Oui, je demande parfois conseil au libraire quand je cherche un livre intéressant pour un cadeau ou pour moi.*"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "bookSlug": "nimetska-mova-8-klas-basai-2025",
+  "sections": [
+    {
+      "title": "Lektion 1",
+      "tasks": [
+        {
+          "number": "1",
+          "slug": "t-1",
+          "bookPage": 10,
+          "textMarkdown": "**Відповідь:** *Die Schülerinnen und Schüler sind in der Schule (im Klassenzimmer).* — Учні та учениці перебувають у школі (у класі)."
+        },
+        {
+          "number": "2",
+          "slug": "t-2",
+          "bookPage": 10,
+          "textMarkdown": "**Відповідь:** *Sie sind etwa 6–7 Jahre alt. Sie besuchen die 1. Klasse (Schulanfänger).* — Їм приблизно 6–7 років, вони йдуть до 1-го класу (першокласники у Німеччині)."
+        },
+        {
+          "number": "3",
+          "slug": "t-3",
+          "bookPage": 10,
+          "textMarkdown": "**Відповідь:** *Auf den Tischen liegen Schultüten, Hefte, Bücher und Buntstifte.* — На партах лежать святкові шкільні конуси (*Schultüten*), зошити, підручники та кольорові олівці."
+        },
+        {
+          "number": "4",
+          "slug": "t-4",
+          "bookPage": 10,
+          "textMarkdown": "**Культурна довідка (*die Schultüte*):** *Ja, das ist eine Schultüte (Zuckertüte). In Deutschland bekommen Erstklässler am ersten Schultag eine bunte Tüte mit Süßigkeiten und Schulsachen.* — Так, це «шкільний кульок», який першокласники в Німеччині отримують у перший день школи."
+        },
+        {
+          "number": "5",
+          "slug": "t-5",
+          "bookPage": 10,
+          "textMarkdown": "**Відповідь:** *Drinnen können Süßigkeiten, Schokolade, kleine Spielzeuge, Stifte, Radiergummis und ein Stundenplan sein.* — Усередині можуть бути солодощі, маленькі іграшки, ручки, гумки та розклад уроків."
+        },
+        {
+          "number": "6",
+          "slug": "t-6",
+          "bookPage": 12,
+          "textMarkdown": "**Робота з текстом про Лізу (Richtig/Falsch):**\n*Lisas Mama holte sie um halb zwölf Uhr ab.* — Перевіряйте точний час у тексті: *halb zwölf* означає **11:30**."
+        },
+        {
+          "number": "7",
+          "slug": "t-7",
+          "bookPage": 12,
+          "textMarkdown": "**Робота з текстом про Лізу:**\n*Lisa öffnete ihre Schultüte in der Schule.* — Зверніть увагу, чи відкрила вона конус у школі, чи вже вдома разом із родиною."
+        },
+        {
+          "number": "8",
+          "slug": "t-8",
+          "bookPage": 12,
+          "textMarkdown": "**Робота з текстом про Лізу:**\n*In der Schultüte fand Lisa nur ein Kuscheltier.* — Твердження зазвичай **Falsch**, оскільки в *Schultüte* кладуть не лише м’яку іграшку, а й солодощі та шкільне приладдя."
+        },
+        {
+          "number": "10",
+          "slug": "t-9",
+          "bookPage": 18,
+          "textMarkdown": "**Переклад і граматика:** «У [цьому] класі він має вивчати хімію. Крім того, він вивчає іноземну мову: англійську...» (модальне дієслово *sollen* виражає обов’язок за навчальним планом)."
+        },
+        {
+          "number": "9",
+          "slug": "t-10",
+          "bookPage": 19,
+          "textMarkdown": "**Шкільні правила (Schulordnung):** *Nach Schulschluss verlassen die Schülerinnen und Schüler das Schulgebäude ordentlich.* — Після закінчення уроків учні організовано залишають приміщення школи."
+        },
+        {
+          "number": "11",
+          "slug": "t-11",
+          "bookPage": 19,
+          "textMarkdown": "**Шкільні правила:** *Jeder Schüler ist für die Sauberkeit der Klasse (seines Arbeitsplatzes) verantwortlich.* — Кожен учень відповідає за чистоту в класі (на своєму робочому місці)."
+        },
+        {
+          "number": "12",
+          "slug": "t-12",
+          "bookPage": 19,
+          "textMarkdown": "**Шкільні правила:** *Besucher melden sich bei der Sekretärin (im Sekretariat) an.* — Відвідувачі реєструються в секретаря (у приймальні)."
+        }
+      ]
+    },
+    {
+      "title": "Lektion 2",
+      "tasks": [
+        {
+          "number": "27",
+          "slug": "t-13",
+          "bookPage": 33,
+          "textMarkdown": "**Лексика (Спорт / Олімпійські ігри):** *die Olympischen Spiele* — Олімпійські ігри (прикметник *olympisch* після означеного артикля у множині має закінчення **-en**)."
+        }
+      ]
+    },
+    {
+      "title": "Lektion 7",
+      "tasks": [
+        {
+          "number": "19",
+          "slug": "t-14",
+          "bookPage": 139,
+          "textMarkdown": "**Країнознавство (Архітектура):** *Das Gebäude stammt aus dem 19. Jahrhundert (Klassizismus). Der Bahnhof wurde im klassischen Stil gebaut.* — Класицизм (XIX ст.) характеризується симетрією, колонами та строгими пропорціями."
+        }
+      ]
+    }
+  ]
+}
