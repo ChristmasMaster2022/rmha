@@ -4,6 +4,7 @@ import { verifySameOrigin } from "@/lib/auth/rate-limit";
 import { prepareSearchFields, scorePreparedQuery } from "@/lib/fuzzy-search";
 import { deriveHintFromMarkdown, getBookGdzTask } from "@/lib/catalog";
 import { detectDiagramKind } from "@/components/public/gdz-diagram";
+import { normalizeGdzMarkdown } from "@/components/public/gdz-markdown";
 import { REAL_GDZ_BOOKS } from "@/lib/gdz-data";
 import algebraGdz from "@/lib/gdz-data/alhebra-8-klas-ister-2025.json";
 import geometryGdz from "@/lib/gdz-data/heometriia-8-klas-ister-2025-z-vsho.json";
@@ -86,12 +87,20 @@ describe("Security, GDZ quality & performance improvements", () => {
     expect(detail?.task.hintMarkdown).toBeTruthy();
   });
 
-  it("GDZ datasets have all positive bookPage numbers from PDF anchors", () => {
+  it("GDZ datasets have all positive bookPage numbers from PDF anchors and clean Geometry section names", () => {
     const algTasks = algebraGdz.sections.flatMap((s) => s.tasks);
     const geomTasks = geometryGdz.sections.flatMap((s) => s.tasks);
     const algBad = algTasks.filter((t) => typeof t.bookPage !== "number" || t.bookPage <= 0);
     const geomBad = geomTasks.filter((t) => typeof t.bookPage !== "number" || t.bookPage <= 0);
     expect(algBad).toHaveLength(0);
     expect(geomBad).toHaveLength(0);
+    expect(
+      geometryGdz.sections.some((s) => s.title.includes("до §§ 1") && s.title.includes("§ 6"))
+    ).toBe(false);
+  });
+
+  it("normalizeGdzMarkdown splits inline 1) ...; 2) ... lists while preserving math blocks", () => {
+    const res = normalizeGdzMarkdown("1) $a = 2$; 2) $b = 3$; 3) $c = 4$.");
+    expect(res).toBe("1. $a = 2$\n2. $b = 3$\n3. $c = 4$.");
   });
 });

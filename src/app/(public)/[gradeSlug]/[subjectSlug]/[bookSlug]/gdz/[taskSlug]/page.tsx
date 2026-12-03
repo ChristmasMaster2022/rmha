@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { Breadcrumbs } from "@/components/public/breadcrumbs";
 import { GdzTaskViewer } from "@/components/public/gdz-task-viewer";
 import { SubjectPageBackdrop } from "@/components/public/subject-page-backdrop";
@@ -27,6 +27,9 @@ export async function generateMetadata({
   return {
     title: `ГДЗ ${data.book.subjectName} ${primaryGrade} клас ${author} ${data.book.year} — завдання ${data.task.number}`,
     description: `Готове домашнє завдання №${data.task.number} до підручника ${data.book.title}.`,
+    alternates: {
+      canonical: `/${gradeSlug}/${subjectSlug}/${data.book.urlSlug}/gdz/${data.task.slug}`,
+    },
   };
 }
 
@@ -43,6 +46,9 @@ export default async function BookGdzTaskPage({
   const { gradeSlug, subjectSlug, bookSlug, taskSlug } = await params;
   const data = await getBookGdzTask(gradeSlug, subjectSlug, bookSlug, taskSlug);
   if (!data) notFound();
+  if (bookSlug !== data.book.urlSlug) {
+    permanentRedirect(`/${gradeSlug}/${subjectSlug}/${data.book.urlSlug}/gdz/${data.task.slug}`);
+  }
 
   const { book, task, prevTask, nextTask } = data;
   const primaryGrade = book.gradeNumbers[0] ?? 8;

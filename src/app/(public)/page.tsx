@@ -52,7 +52,7 @@ export default async function HomePage() {
         <div className="mb-4 flex items-center justify-between gap-2">
           <h2 className="inline-flex items-center gap-2 text-lg sm:text-xl font-extrabold tracking-tight">
             <Sparkles className="h-5 w-5 text-[var(--accent)]" aria-hidden="true" />
-            Нове в каталозі (2025)
+            Нове в каталозі
           </h2>
           <Link
             href="/poshuk"

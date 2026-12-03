@@ -24,7 +24,7 @@ describe("Real GDZ data integration (8th grade 2025)", () => {
     const task7 = await getBookGdzTask("8-klas", "alhebra", "ister-2025", "7");
     expect(task7).not.toBeNull();
     expect(task7!.task.number).toBe("7");
-    expect(task7!.task.bookPage).toBe(5);
+    expect(task7!.task.bookPage).toBe(8);
     expect(task7!.task.textMarkdown).toContain("18");
     expect(task7!.prevTask?.number).toBe("6");
     expect(task7!.nextTask?.number).toBe("8");
